@@ -615,7 +615,8 @@ export function verifyCheckpoints(parsed, withheld) {
         .map((s) => s.digest);
 
       if (presentDigests.length === pred.statementCount) {
-        const computed = sha256Hex(Buffer.from([...presentDigests].sort().join("\n"), "utf8"));
+        const sortedDigests = [...presentDigests].sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
+        const computed = sha256Hex(Buffer.from(sortedDigests.join("\n"), "utf8"));
         if (computed !== pred.digestsHash) {
           throw new Error(`Checkpoint digestsHash mismatch for ${party} at sequence ${pred.sequence}`);
         }
@@ -669,7 +670,10 @@ function runAllChecks() {
 
       const checkRefsAndRegex = (obj) => {
         if (!obj || typeof obj !== "object") return;
-        if (typeof obj.pattern === "string") new RegExp(obj.pattern);
+        if (typeof obj.pattern === "string") {
+          const compiled = new RegExp(obj.pattern);
+          if (!compiled.source) throw new Error(`Empty pattern in ${fullKind}`);
+        }
         if (typeof obj.$ref === "string") {
           const def = obj.$ref.replace(/^#\/\$defs\//, "");
           if (!s.$defs?.[def]) throw new Error(`Missing $defs.${def} in ${fullKind}`);
