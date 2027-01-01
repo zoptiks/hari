@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/hari/core/genesis/v0.1",
+  "title": "core/genesis",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "nonce": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{32,}$",
+          "description": "Random characters, new for each statement, so nobody can guess a statement that was left out."
+        },
+        "recordedAt": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$",
+          "description": "When it was written down, by the signer's own clock."
+        },
+        "method": {
+          "type": "string",
+          "enum": ["observed", "reported", "device", "laboratory", "imported"],
+          "description": "How the signer came to know it."
+        },
+        "vocabulary": {
+          "type": "string",
+          "const": "animal",
+          "description": "What the record is about, which decides the kinds of statement it can hold."
+        },
+        "subjectKind": {
+          "type": "string",
+          "enum": ["individual", "group"],
+          "description": "What sort of animal, property or case record this is."
+        }
+      },
+      "required": [
+        "nonce",
+        "recordedAt",
+        "method",
+        "vocabulary",
+        "subjectKind"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "nonce": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{32,}$",
+          "description": "Random characters, new for each statement, so nobody can guess a statement that was left out."
+        },
+        "recordedAt": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$",
+          "description": "When it was written down, by the signer's own clock."
+        },
+        "method": {
+          "type": "string",
+          "enum": ["observed", "reported", "device", "laboratory", "imported"],
+          "description": "How the signer came to know it."
+        },
+        "vocabulary": {
+          "type": "string",
+          "const": "property",
+          "description": "What the record is about, which decides the kinds of statement it can hold."
+        },
+        "subjectKind": {
+          "type": "string",
+          "enum": ["property", "building", "unit", "land"],
+          "description": "What sort of animal, property or case record this is."
+        }
+      },
+      "required": [
+        "nonce",
+        "recordedAt",
+        "method",
+        "vocabulary",
+        "subjectKind"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "nonce": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{32,}$",
+          "description": "Random characters, new for each statement, so nobody can guess a statement that was left out."
+        },
+        "recordedAt": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$",
+          "description": "When it was written down, by the signer's own clock."
+        },
+        "method": {
+          "type": "string",
+          "enum": ["observed", "reported", "device", "laboratory", "imported"],
+          "description": "How the signer came to know it."
+        },
+        "vocabulary": {
+          "type": "string",
+          "const": "case",
+          "description": "What the record is about, which decides the kinds of statement it can hold."
+        },
+        "subjectKind": {
+          "type": "string",
+          "enum": ["matter"],
+          "description": "What sort of animal, property or case record this is."
+        }
+      },
+      "required": [
+        "nonce",
+        "recordedAt",
+        "method",
+        "vocabulary",
+        "subjectKind"
+      ],
+      "additionalProperties": false
+    }
+  ],
+  "description": "The first statement, which starts a record. Its fingerprint is the record's id, for good."
+}

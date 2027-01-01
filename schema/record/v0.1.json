@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/hari/record/v0.1",
+  "title": "record",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "description": "Where the JSON Schema is, so an editor can check the file.",
+      "type": "string",
+      "const": "https://w3id.org/hari/record/v0.1"
+    },
+    "format": {
+      "type": "string",
+      "const": "hari",
+      "description": "Says that this is a .hari record."
+    },
+    "specVersion": {
+      "type": "string",
+      "const": "0.1",
+      "description": "The version of the format it was written in."
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^urn:hari:sha256:[0-9a-f]{64}$",
+      "description": "The record's id: the fingerprint of its first statement."
+    },
+    "statements": {
+      "minItems": 1,
+      "maxItems": 50000,
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/signed"
+      },
+      "description": "The signed statements. The first is always core/genesis."
+    },
+    "withheld": {
+      "description": "Fingerprints of statements left out of this copy.",
+      "maxItems": 50000,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    }
+  },
+  "required": ["format", "specVersion", "id", "statements"],
+  "additionalProperties": false,
+  "description": "A whole record: every statement about one subject.",
+  "$defs": {
+    "signed": {
+      "type": "object",
+      "properties": {
+        "statement": {
+          "type": "object",
+          "description": "The fact itself, as an in-toto statement: whose record it belongs to, its kind, and what it says."
+        },
+        "signatures": {
+          "maxItems": 8,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "keyid": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200,
+                "description": "Which key signed it."
+              },
+              "sig": {
+                "type": "string",
+                "format": "base64",
+                "contentEncoding": "base64",
+                "pattern": "^$|^(?:[0-9a-zA-Z+/]{4})*(?:(?:[0-9a-zA-Z+/]{2}==)|(?:[0-9a-zA-Z+/]{3}=))?$",
+                "description": "The Ed25519 signature, in base64."
+              }
+            },
+            "required": ["keyid", "sig"],
+            "additionalProperties": false
+          },
+          "description": "One signature for each key that signed it. Empty for a fact nobody has signed, which reads as level 0."
+        }
+      },
+      "required": ["statement", "signatures"],
+      "additionalProperties": false,
+      "description": "One statement, and the signatures on it."
+    }
+  }
+}

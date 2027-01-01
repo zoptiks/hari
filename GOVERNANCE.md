@@ -7,8 +7,8 @@ others build on it.
 
 A **reader** must:
 
-1. Check every signature over the exact bytes received, never over JSON it
-   has written out again.
+1. Check every signature over the canonical form of the statement as
+   received, unknown fields included, and refuse a repeated key.
 2. Check that the record id is the digest of the first statement, and that
    every other statement is about that id.
 3. Work out trust levels from its own trust policy, and never accept a level
@@ -27,6 +27,7 @@ A **writer** must:
 3. Keep names out of every kind except `core/party`.
 4. Withhold everything that refers to a withheld statement, and leave out
    attachments that only withheld statements name.
+5. Write a `.hari` as plain JSON, and never put an attachment inside it.
 
 A **converter** must list what it could not carry across.
 

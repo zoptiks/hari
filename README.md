@@ -2,7 +2,7 @@
 
 One signed record for the whole life of an animal, a property or a legal
 case. It holds facts, who stands behind each one, and the files that back them
-up, in a single file any program can open.
+up, in a JSON file that people can read and any program can load.
 
 **Status: v0.1, a draft.** Anything may change before v1, including the
 addresses inside the file. No released app uses it yet, and it has had no
@@ -21,10 +21,11 @@ outside security review.
 
 ## In short
 
-- A `.hari` file is a ZIP with one JSON record and its attachments.
-- Each fact is its own statement, signed with Ed25519 in a
-  [DSSE](https://github.com/secure-systems-lab/dsse) envelope, in the
-  [in-toto](https://github.com/in-toto/attestation) format.
+- A `.hari` file is plain JSON. Open it in any text editor and read it. Photos
+  and documents can travel beside it, in a `.hari.zip`.
+- Each fact is its own [in-toto](https://github.com/in-toto/attestation)
+  statement, signed with Ed25519. Saving the file again in another layout
+  doesn't break a signature.
 - Nothing is edited. A mistake is taken back and said again.
 - Each reader decides whom to trust, and works out a level from 0 to 4 for
   each fact. A file can't claim a level for itself.

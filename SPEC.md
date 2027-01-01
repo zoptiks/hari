@@ -3,8 +3,9 @@
 One signed record for the whole life of an animal, a property or a legal
 case, in a file any program can read and check. One reader opens all three.
 
-This is a draft. Anything in it may change before v1, the addresses on
-`zoptiks.com` included, so don't rely on a v0.1 file lasting.
+This is a draft. Anything in it may change before v1, so don't rely on a v0.1
+file lasting. It takes its approach to JSON from
+[CycloneDX](https://cyclonedx.org): one readable file, signed where it stands.
 
 - [REFERENCE.md](REFERENCE.md): every kind and field, written from the code.
 - [GLOSSARY.md](GLOSSARY.md): the words used here, in plain language.
@@ -27,58 +28,106 @@ statement at a time.
 
 ## The file
 
-A `.hari` file is a ZIP, like `.epub` and `.docx`, so any system can open it:
-
-```
-mimetype               application/vnd.zoptiks.hari+zip, first and uncompressed
-record.json            the signed record
-attachments/<sha256>   photos, certificates and filings the record names
-```
-
-A statement names its attachments by SHA-256, so the signature covers them
-too: swap a photo and it no longer matches. Names for people to read live in
-the statement, never in the ZIP. A reader ignores any other path, and refuses
-a file that would unpack to more than 250 MB.
-
-A system that only wants the data can exchange `record.json` by itself.
-
-## The record
+A `.hari` file is a JSON file. Open it in a text editor and read it, or load
+it with any JSON library. It is UTF-8, and its media type is
+`application/vnd.zoptiks.hari+json`.
 
 ```json
 {
+  "$schema": "https://w3id.org/hari/record/v0.1",
   "format": "hari",
   "specVersion": "0.1",
   "id": "urn:hari:sha256:<64 hex digits>",
-  "statements": [{ "payloadType": "…", "payload": "…", "signatures": [] }],
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          { "name": "urn:hari:sha256:…", "digest": { "sha256": "…" } }
+        ],
+        "predicateType": "https://w3id.org/hari/animal/health/v0.1",
+        "predicate": {
+          "nonce": "5f0c…",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "occurredOn": "2026-12-30",
+          "method": "observed",
+          "category": "vaccination",
+          "title": "Rabies",
+          "batch": "A1234",
+          "nextDueOn": "2027-12-30",
+          "identifierChecked": {
+            "scheme": "iso11784",
+            "value": "985112003456789"
+          }
+        }
+      },
+      "signatures": [{ "keyid": "example-vet", "sig": "<base64>" }]
+    }
+  ],
   "withheld": ["<digest of a statement not shared here>"]
 }
 ```
 
-Each entry in `statements` is a [DSSE](https://github.com/secure-systems-lab/dsse)
-envelope holding an [in-toto Statement v1](https://github.com/in-toto/attestation/blob/main/spec/v1/statement.md),
-signed with Ed25519. Decoded, one reads:
+Each `statement` is an
+[in-toto Statement v1](https://github.com/in-toto/attestation/blob/main/spec/v1/statement.md):
+`subject` says whose record it belongs to, `predicateType` says what kind of
+fact it is, and `predicate` holds the fact. `$schema` is optional, and lets an
+editor check the file as you type.
 
-```json
-{
-  "_type": "https://in-toto.io/Statement/v1",
-  "subject": [{ "name": "urn:hari:sha256:…", "digest": { "sha256": "…" } }],
-  "predicateType": "https://zoptiks.com/spec/hari/animal/health/v0.1",
-  "predicate": {
-    "nonce": "5f0c…",
-    "recordedAt": "2027-01-01T12:00:00Z",
-    "occurredOn": "2026-12-30",
-    "method": "observed",
-    "category": "vaccination",
-    "title": "Rabies",
-    "batch": "A1234",
-    "nextDueOn": "2027-12-30",
-    "identifierChecked": { "scheme": "iso11784", "value": "985112003456789" }
-  }
-}
+`signatures` can be empty. A system with no keys can still export a record:
+its facts are read at level 0 until someone who can sign takes them in.
+
+### Photos and documents
+
+A statement names its attachments by SHA-256, so the signature covers them
+too: swap a photo and it no longer matches. The files themselves stay out of
+the JSON. To send them along, pack a `.hari.zip`, which any computer opens:
+
+```
+mimetype               application/vnd.zoptiks.hari+zip, first and uncompressed
+record.hari            the record
+attachments/<sha256>   photos, certificates and filings the record names
 ```
 
-A statement is named by its digest: the SHA-256 of its payload, signatures
-not included.
+Names for people to read live in the statement, never in the ZIP. A reader
+ignores any other path, and refuses a file that would unpack to more than
+250 MB. Given a `.hari` alone, it says which attachments it doesn't have.
+
+### Signing
+
+JSON can be written many ways, and a signature needs exactly one. So both the
+signature and the digest are over the statement's canonical form, as
+[RFC 8785](https://www.rfc-editor.org/rfc/rfc8785) (JCS) defines it: keys in
+order, no spaces. A file can be indented, reordered or saved again by another
+program and still check out. To check a statement:
+
+1. Write `statement`, as received, in canonical form. Those UTF-8 bytes are
+   the payload. Include any field you don't know.
+2. Its digest is the SHA-256 of the payload. That names the statement.
+3. What was signed is `DSSEv1 28 application/vnd.in-toto+json`, a space, the
+   payload's length in bytes, a space, and the payload.
+4. Check each `sig` against that with Ed25519.
+
+That is how [DSSE](https://github.com/secure-systems-lab/dsse) signs, so a
+statement turns into a DSSE envelope for in-toto tools with no new signature:
+the payload in base64, the type above and the same signatures.
+
+**A reader must refuse a file in which an object repeats a key.** Programs
+differ on which value they keep, so a person could read one answer while the
+signature covers another. Most JSON libraries let it through unless told not
+to. Text with half a surrogate pair, and numbers too large for JSON, have no
+canonical form, so a statement holding one is refused. So is a statement with a
+field named `__proto__`, which many programs drop without saying so.
+
+### Taking a record in
+
+Two copies with the same `id` are the same record. To bring an app's copy up
+to date, keep every statement from both, by digest, and every signature on
+each. Drop from `withheld` what has now arrived. Importing a file twice then
+changes nothing.
+
+Never match on a name or a microchip alone, and never treat a file as true
+because it opened: read the levels first.
 
 ### The id
 
@@ -93,7 +142,7 @@ v0.1.
 ## Vocabularies
 
 A kind of statement is written `<vocabulary>/<kind>`, and its predicate type
-is `https://zoptiks.com/spec/hari/<vocabulary>/<kind>/v0.1`. Each kind has
+is `https://w3id.org/hari/<vocabulary>/<kind>/v0.1`. Each kind has
 its own version, so one can change without touching the rest.
 
 | Vocabulary | About                              | Kinds                                                                                                           |
@@ -116,7 +165,7 @@ the case's file only: the house's file, which a buyer will read, says nothing
 of the case.
 
 To hand over the other record as well, attach its `.hari` file like any
-other file.
+other file, or send the two side by side.
 
 ### Property
 
@@ -231,8 +280,8 @@ Pack only the files that the statements left in the copy name.
 
 ## Writing another reader
 
-Anything that can unzip a file, parse JSON and check SHA-256 and Ed25519 can
-read a record. `test/vectors` holds an animal, a property and a case with the
+Anything that can parse JSON and check SHA-256 and Ed25519 can read a record.
+There are JCS libraries for most languages. `test/vectors` holds an animal, a property and a case with the
 public keys, and the facts and levels a reader should find in each. `schema/`
 checks the shape of each statement; REFERENCE.md lists the rules a JSON Schema
 can't express.
@@ -253,8 +302,7 @@ can't express.
 
 ## Open before v1
 
-1. A neutral home for the namespace now on `zoptiks.com`, and registering the
-   media type with IANA.
+1. Registering the media types with IANA.
 2. Key handling: replacing a lost key, ending a stolen one, and a trusted
    time for each signature. Without that time, a stolen key can backdate.
 3. A way to show that nothing was dropped, such as a signed count of the

@@ -12,7 +12,7 @@ Kinds that any record can hold, whatever it is about.
 
 The first statement, which starts a record. Its fingerprint is the record's id, for good.
 
-[JSON Schema](schema/core/genesis.schema.json) · `https://zoptiks.com/spec/hari/core/genesis/v0.1`
+[JSON Schema](schema/core/genesis/v0.1.json) · `https://w3id.org/hari/core/genesis/v0.1`
 
 | Field         | Type                | Required | Allowed                                                                 | What it holds                                                                                 |
 | ------------- | ------------------- | -------- | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
@@ -28,7 +28,7 @@ These are all its fields: it takes none of the shared ones below. Which `subject
 
 A number that tells the subject apart: a chip, tag, parcel or docket number.
 
-[JSON Schema](schema/core/identifier.schema.json) · `https://zoptiks.com/spec/hari/core/identifier/v0.1`
+[JSON Schema](schema/core/identifier/v0.1.json) · `https://w3id.org/hari/core/identifier/v0.1`
 
 | Field        | Type                      | Required | Allowed                      | What it holds                                                   |
 | ------------ | ------------------------- | -------- | ---------------------------- | --------------------------------------------------------------- |
@@ -39,7 +39,7 @@ A number that tells the subject apart: a chip, tag, parcel or docket number.
 
 Something measured, with its unit.
 
-[JSON Schema](schema/core/measurement.schema.json) · `https://zoptiks.com/spec/hari/core/measurement/v0.1`
+[JSON Schema](schema/core/measurement/v0.1.json) · `https://w3id.org/hari/core/measurement/v0.1`
 
 | Field      | Type           | Required | Allowed | What it holds                                        |
 | ---------- | -------------- | -------- | ------- | ---------------------------------------------------- |
@@ -51,7 +51,7 @@ Something measured, with its unit.
 
 Says who an id stands for, apart from everything else.
 
-[JSON Schema](schema/core/party.schema.json) · `https://zoptiks.com/spec/hari/core/party/v0.1`
+[JSON Schema](schema/core/party/v0.1.json) · `https://w3id.org/hari/core/party/v0.1`
 
 | Field      | Type            | Required | Allowed | What it holds                                                                       |
 | ---------- | --------------- | -------- | ------- | ----------------------------------------------------------------------------------- |
@@ -63,7 +63,7 @@ Says who an id stands for, apart from everything else.
 
 Points at another record: the home a case is about, say.
 
-[JSON Schema](schema/core/link.schema.json) · `https://zoptiks.com/spec/hari/core/link/v0.1`
+[JSON Schema](schema/core/link/v0.1.json) · `https://w3id.org/hari/core/link/v0.1`
 
 | Field        | Type                                    | Required | Allowed                                       | What it holds                                                                         |
 | ------------ | --------------------------------------- | -------- | --------------------------------------------- | ------------------------------------------------------------------------------------- |
@@ -75,7 +75,7 @@ Points at another record: the home a case is about, say.
 
 Someone's word on a statement already made.
 
-[JSON Schema](schema/core/endorsement.schema.json) · `https://zoptiks.com/spec/hari/core/endorsement/v0.1`
+[JSON Schema](schema/core/endorsement/v0.1.json) · `https://w3id.org/hari/core/endorsement/v0.1`
 
 | Field               | Type                      | Required | Allowed              | What it holds                                                            |
 | ------------------- | ------------------------- | -------- | -------------------- | ------------------------------------------------------------------------ |
@@ -87,7 +87,7 @@ Someone's word on a statement already made.
 
 Takes back the signer's own statement. The original stays in the record.
 
-[JSON Schema](schema/core/retraction.schema.json) · `https://zoptiks.com/spec/hari/core/retraction/v0.1`
+[JSON Schema](schema/core/retraction/v0.1.json) · `https://w3id.org/hari/core/retraction/v0.1`
 
 | Field        | Type                | Required | Allowed | What it holds                                                                   |
 | ------------ | ------------------- | -------- | ------- | ------------------------------------------------------------------------------- |
@@ -102,7 +102,7 @@ An animal's life. In a zoo, on a farm, with a breeder or at home.
 
 What the animal is: species, breed, sex, birth and looks. It states at least one of these.
 
-[JSON Schema](schema/animal/identity.schema.json) · `https://zoptiks.com/spec/hari/animal/identity/v0.1`
+[JSON Schema](schema/animal/identity/v0.1.json) · `https://w3id.org/hari/animal/identity/v0.1`
 
 | Field            | Type               | Required | Allowed                                      | What it holds                                              |
 | ---------------- | ------------------ | -------- | -------------------------------------------- | ---------------------------------------------------------- |
@@ -118,7 +118,7 @@ What the animal is: species, breed, sex, birth and looks. It states at least one
 
 Who one of its parents is. It names the parent in at least one way.
 
-[JSON Schema](schema/animal/parentage.schema.json) · `https://zoptiks.com/spec/hari/animal/parentage/v0.1`
+[JSON Schema](schema/animal/parentage/v0.1.json) · `https://w3id.org/hari/animal/parentage/v0.1`
 
 | Field              | Type                      | Required | Allowed                 | What it holds                                                   |
 | ------------------ | ------------------------- | -------- | ----------------------- | --------------------------------------------------------------- |
@@ -131,7 +131,7 @@ Who one of its parents is. It names the parent in at least one way.
 
 Something a vet, owner or keeper did or found about its health.
 
-[JSON Schema](schema/animal/health.schema.json) · `https://zoptiks.com/spec/hari/animal/health/v0.1`
+[JSON Schema](schema/animal/health/v0.1.json) · `https://w3id.org/hari/animal/health/v0.1`
 
 | Field                   | Type                      | Required | Allowed                                                                                             | What it holds                                                      |
 | ----------------------- | ------------------------- | -------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
@@ -151,7 +151,7 @@ Something a vet, owner or keeper did or found about its health.
 
 A DNA test and its result.
 
-[JSON Schema](schema/animal/genetic.schema.json) · `https://zoptiks.com/spec/hari/animal/genetic/v0.1`
+[JSON Schema](schema/animal/genetic/v0.1.json) · `https://w3id.org/hari/animal/genetic/v0.1`
 
 | Field               | Type                      | Required | Allowed | What it holds                                   |
 | ------------------- | ------------------------- | -------- | ------- | ----------------------------------------------- |
@@ -163,7 +163,7 @@ A DNA test and its result.
 
 How it is looked after day to day.
 
-[JSON Schema](schema/animal/care.schema.json) · `https://zoptiks.com/spec/hari/animal/care/v0.1`
+[JSON Schema](schema/animal/care/v0.1.json) · `https://w3id.org/hari/animal/care/v0.1`
 
 | Field      | Type            | Required | Allowed                                              | What it holds                             |
 | ---------- | --------------- | -------- | ---------------------------------------------------- | ----------------------------------------- |
@@ -174,7 +174,7 @@ How it is looked after day to day.
 
 How well it is doing, judged by a named method.
 
-[JSON Schema](schema/animal/welfare.schema.json) · `https://zoptiks.com/spec/hari/animal/welfare/v0.1`
+[JSON Schema](schema/animal/welfare/v0.1.json) · `https://w3id.org/hari/animal/welfare/v0.1`
 
 | Field       | Type             | Required | Allowed | What it holds                                   |
 | ----------- | ---------------- | -------- | ------- | ----------------------------------------------- |
@@ -185,7 +185,7 @@ How well it is doing, judged by a named method.
 
 Mating, pregnancy, birth and birth control.
 
-[JSON Schema](schema/animal/reproduction.schema.json) · `https://zoptiks.com/spec/hari/animal/reproduction/v0.1`
+[JSON Schema](schema/animal/reproduction/v0.1.json) · `https://w3id.org/hari/animal/reproduction/v0.1`
 
 | Field       | Type         | Required | Allowed                                                                               | What it holds                      |
 | ----------- | ------------ | -------- | ------------------------------------------------------------------------------------- | ---------------------------------- |
@@ -196,7 +196,7 @@ Mating, pregnancy, birth and birth control.
 
 The animal came to, or went from, whoever looks after it.
 
-[JSON Schema](schema/animal/custody.schema.json) · `https://zoptiks.com/spec/hari/animal/custody/v0.1`
+[JSON Schema](schema/animal/custody/v0.1.json) · `https://w3id.org/hari/animal/custody/v0.1`
 
 | Field   | Type            | Required | Allowed                                                     | What it holds                                              |
 | ------- | --------------- | -------- | ----------------------------------------------------------- | ---------------------------------------------------------- |
@@ -208,7 +208,7 @@ The animal came to, or went from, whoever looks after it.
 
 The animal died.
 
-[JSON Schema](schema/animal/death.schema.json) · `https://zoptiks.com/spec/hari/animal/death/v0.1`
+[JSON Schema](schema/animal/death/v0.1.json) · `https://w3id.org/hari/animal/death/v0.1`
 
 | Field    | Type             | Required | Allowed                                                     | What it holds              |
 | -------- | ---------------- | -------- | ----------------------------------------------------------- | -------------------------- |
@@ -223,7 +223,7 @@ A home, building or piece of land. There is nowhere to put a tenant's name, rent
 
 Where it is. Kept apart, so a copy can leave it out.
 
-[JSON Schema](schema/property/location.schema.json) · `https://zoptiks.com/spec/hari/property/location/v0.1`
+[JSON Schema](schema/property/location/v0.1.json) · `https://w3id.org/hari/property/location/v0.1`
 
 | Field        | Type            | Required | Allowed      | What it holds                                   |
 | ------------ | --------------- | -------- | ------------ | ----------------------------------------------- |
@@ -238,7 +238,7 @@ Where it is. Kept apart, so a copy can leave it out.
 
 What the place is like. It states at least one thing.
 
-[JSON Schema](schema/property/description.schema.json) · `https://zoptiks.com/spec/hari/property/description/v0.1`
+[JSON Schema](schema/property/description/v0.1.json) · `https://w3id.org/hari/property/description/v0.1`
 
 | Field       | Type               | Required | Allowed                                                       | What it holds                                                    |
 | ----------- | ------------------ | -------- | ------------------------------------------------------------- | ---------------------------------------------------------------- |
@@ -253,7 +253,7 @@ What the place is like. It states at least one thing.
 
 Something done to the place. What it cost has no place here.
 
-[JSON Schema](schema/property/work.schema.json) · `https://zoptiks.com/spec/hari/property/work/v0.1`
+[JSON Schema](schema/property/work/v0.1.json) · `https://w3id.org/hari/property/work/v0.1`
 
 | Field           | Type               | Required | Allowed                                                                          | What it holds                       |
 | --------------- | ------------------ | -------- | -------------------------------------------------------------------------------- | ----------------------------------- |
@@ -267,7 +267,7 @@ Something done to the place. What it cost has no place here.
 
 An official permission for work or use.
 
-[JSON Schema](schema/property/permit.schema.json) · `https://zoptiks.com/spec/hari/property/permit/v0.1`
+[JSON Schema](schema/property/permit/v0.1.json) · `https://w3id.org/hari/property/permit/v0.1`
 
 | Field        | Type                      | Required | Allowed                                             | What it holds                   |
 | ------------ | ------------------------- | -------- | --------------------------------------------------- | ------------------------------- |
@@ -279,7 +279,7 @@ An official permission for work or use.
 
 Someone looked it over and wrote down what they found.
 
-[JSON Schema](schema/property/inspection.schema.json) · `https://zoptiks.com/spec/hari/property/inspection/v0.1`
+[JSON Schema](schema/property/inspection/v0.1.json) · `https://w3id.org/hari/property/inspection/v0.1`
 
 | Field      | Type             | Required | Allowed                                                                                                                   | What it holds                       |
 | ---------- | ---------------- | -------- | ------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- |
@@ -292,7 +292,7 @@ Someone looked it over and wrote down what they found.
 
 Something the next owner should be told.
 
-[JSON Schema](schema/property/disclosure.schema.json) · `https://zoptiks.com/spec/hari/property/disclosure/v0.1`
+[JSON Schema](schema/property/disclosure/v0.1.json) · `https://w3id.org/hari/property/disclosure/v0.1`
 
 | Field     | Type             | Required | Allowed                                                                                                                 | What it holds                                    |
 | --------- | ---------------- | -------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ |
@@ -304,7 +304,7 @@ Something the next owner should be told.
 
 The property changed owners. The price has no place here.
 
-[JSON Schema](schema/property/transfer.schema.json) · `https://zoptiks.com/spec/hari/property/transfer/v0.1`
+[JSON Schema](schema/property/transfer/v0.1.json) · `https://w3id.org/hari/property/transfer/v0.1`
 
 | Field        | Type                      | Required | Allowed                                               | What it holds                    |
 | ------------ | ------------------------- | -------- | ----------------------------------------------------- | -------------------------------- |
@@ -317,7 +317,7 @@ The property changed owners. The price has no place here.
 
 A claim or limit on the property, such as a mortgage. Amounts have no place here.
 
-[JSON Schema](schema/property/encumbrance.schema.json) · `https://zoptiks.com/spec/hari/property/encumbrance/v0.1`
+[JSON Schema](schema/property/encumbrance/v0.1.json) · `https://w3id.org/hari/property/encumbrance/v0.1`
 
 | Field        | Type                      | Required | Allowed                                             | What it holds                              |
 | ------------ | ------------------------- | -------- | --------------------------------------------------- | ------------------------------------------ |
@@ -330,7 +330,7 @@ A claim or limit on the property, such as a mortgage. Amounts have no place here
 
 Whether someone lives there. Never who.
 
-[JSON Schema](schema/property/occupancy.schema.json) · `https://zoptiks.com/spec/hari/property/occupancy/v0.1`
+[JSON Schema](schema/property/occupancy/v0.1.json) · `https://w3id.org/hari/property/occupancy/v0.1`
 
 | Field    | Type | Required | Allowed                           | What it holds                                    |
 | -------- | ---- | -------- | --------------------------------- | ------------------------------------------------ |
@@ -344,7 +344,7 @@ A legal matter and its evidence.
 
 What the case is called, and where it is heard. Its docket number is a core/identifier.
 
-[JSON Schema](schema/case/caption.schema.json) · `https://zoptiks.com/spec/hari/case/caption/v0.1`
+[JSON Schema](schema/case/caption/v0.1.json) · `https://w3id.org/hari/case/caption/v0.1`
 
 | Field          | Type            | Required | Allowed                                                                                       | What it holds                                 |
 | -------------- | --------------- | -------- | --------------------------------------------------------------------------------------------- | --------------------------------------------- |
@@ -357,7 +357,7 @@ What the case is called, and where it is heard. Its docket number is a core/iden
 
 Someone joined or left the case.
 
-[JSON Schema](schema/case/participant.schema.json) · `https://zoptiks.com/spec/hari/case/participant/v0.1`
+[JSON Schema](schema/case/participant/v0.1.json) · `https://w3id.org/hari/case/participant/v0.1`
 
 | Field        | Type            | Required | Allowed                                                                                                                                              | What it holds                                              |
 | ------------ | --------------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
@@ -370,7 +370,7 @@ Someone joined or left the case.
 
 A document filed with the court, or issued by it.
 
-[JSON Schema](schema/case/filing.schema.json) · `https://zoptiks.com/spec/hari/case/filing/v0.1`
+[JSON Schema](schema/case/filing/v0.1.json) · `https://w3id.org/hari/case/filing/v0.1`
 
 | Field        | Type                      | Required | Allowed                                                                          | What it holds                     |
 | ------------ | ------------------------- | -------- | -------------------------------------------------------------------------------- | --------------------------------- |
@@ -383,7 +383,7 @@ A document filed with the court, or issued by it.
 
 A hearing, trial, deposition or meeting.
 
-[JSON Schema](schema/case/hearing.schema.json) · `https://zoptiks.com/spec/hari/case/hearing/v0.1`
+[JSON Schema](schema/case/hearing/v0.1.json) · `https://w3id.org/hari/case/hearing/v0.1`
 
 | Field      | Type                | Required | Allowed                                                              | What it holds                                     |
 | ---------- | ------------------- | -------- | -------------------------------------------------------------------- | ------------------------------------------------- |
@@ -397,7 +397,7 @@ A hearing, trial, deposition or meeting.
 
 An item of evidence. This statement's fingerprint is how others point to the item.
 
-[JSON Schema](schema/case/evidence.schema.json) · `https://zoptiks.com/spec/hari/case/evidence/v0.1`
+[JSON Schema](schema/case/evidence/v0.1.json) · `https://w3id.org/hari/case/evidence/v0.1`
 
 | Field           | Type                      | Required | Allowed                                                               | What it holds                                                   |
 | --------------- | ------------------------- | -------- | --------------------------------------------------------------------- | --------------------------------------------------------------- |
@@ -411,7 +411,7 @@ An item of evidence. This statement's fingerprint is how others point to the ite
 
 One entry in an item's chain of custody: who has it and where it is.
 
-[JSON Schema](schema/case/custody.schema.json) · `https://zoptiks.com/spec/hari/case/custody/v0.1`
+[JSON Schema](schema/case/custody/v0.1.json) · `https://w3id.org/hari/case/custody/v0.1`
 
 | Field       | Type                | Required | Allowed                                                                                                                               | What it holds                                               |
 | ----------- | ------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
@@ -426,7 +426,7 @@ One entry in an item's chain of custody: who has it and where it is.
 
 A stored file was checked against its first fingerprint.
 
-[JSON Schema](schema/case/check.schema.json) · `https://zoptiks.com/spec/hari/case/check/v0.1`
+[JSON Schema](schema/case/check/v0.1.json) · `https://w3id.org/hari/case/check/v0.1`
 
 | Field       | Type                | Required | Allowed | What it holds                                           |
 | ----------- | ------------------- | -------- | ------- | ------------------------------------------------------- |
@@ -438,7 +438,7 @@ A stored file was checked against its first fingerprint.
 
 Something that happened, for the timeline.
 
-[JSON Schema](schema/case/event.schema.json) · `https://zoptiks.com/spec/hari/case/event/v0.1`
+[JSON Schema](schema/case/event/v0.1.json) · `https://w3id.org/hari/case/event/v0.1`
 
 | Field         | Type             | Required | Allowed | What it holds                  |
 | ------------- | ---------------- | -------- | ------- | ------------------------------ |
@@ -449,7 +449,7 @@ Something that happened, for the timeline.
 
 How the case, or a part of it, ended.
 
-[JSON Schema](schema/case/outcome.schema.json) · `https://zoptiks.com/spec/hari/case/outcome/v0.1`
+[JSON Schema](schema/case/outcome/v0.1.json) · `https://w3id.org/hari/case/outcome/v0.1`
 
 | Field      | Type            | Required | Allowed                                                                 | What it holds               |
 | ---------- | --------------- | -------- | ----------------------------------------------------------------------- | --------------------------- |
@@ -502,29 +502,29 @@ A file carried beside the record, such as a photo.
 | `mediaType` | text                | yes      | `^[a-z]+\/[a-z0-9.+-]+$` | What sort of file it is, such as image/png.                                           |
 | `name`      | text, up to 200     | yes      |                          | The file's name for people to read. It may be seen by anyone who gets this statement. |
 
-### envelope
+### signed
 
-One signed statement, in a DSSE envelope.
+One statement, and the signatures on it.
 
-| Field                | Type                              | Required | Allowed                        | What it holds                                                  |
-| -------------------- | --------------------------------- | -------- | ------------------------------ | -------------------------------------------------------------- |
-| `payloadType`        | word                              | yes      | `application/vnd.in-toto+json` | What is inside the payload: always an in-toto statement.       |
-| `payload`            | base64                            | yes      |                                | The statement's exact JSON, in base64. This is what is signed. |
-| `signatures`         | list of groups of fields, up to 8 | yes      |                                | One signature for each key that signed it.                     |
-| `signatures[].keyid` | text, up to 200                   | yes      |                                | Which key signed it.                                           |
-| `signatures[].sig`   | base64                            | yes      |                                | The Ed25519 signature, in base64.                              |
+| Field                | Type                              | Required | Allowed | What it holds                                                                                          |
+| -------------------- | --------------------------------- | -------- | ------- | ------------------------------------------------------------------------------------------------------ |
+| `statement`          | group of fields                   | yes      |         | The fact itself, as an in-toto statement: whose record it belongs to, its kind, and what it says.      |
+| `signatures`         | list of groups of fields, up to 8 | yes      |         | One signature for each key that signed it. Empty for a fact nobody has signed, which reads as level 0. |
+| `signatures[].keyid` | text, up to 200                   | yes      |         | Which key signed it.                                                                                   |
+| `signatures[].sig`   | base64                            | yes      |         | The Ed25519 signature, in base64.                                                                      |
 
 ## The record
 
-What `record.json` holds. [JSON Schema](schema/record.schema.json).
+What a `.hari` file holds. [JSON Schema](schema/record/v0.1.json).
 
-| Field         | Type                                       | Required | Allowed | What it holds                                            |
-| ------------- | ------------------------------------------ | -------- | ------- | -------------------------------------------------------- |
-| `format`      | word                                       | yes      | `hari`  | Says that this is a .hari record.                        |
-| `specVersion` | word                                       | yes      | `0.1`   | The version of the format it was written in.             |
-| `id`          | record id                                  | yes      |         | The record's id: the fingerprint of its first statement. |
-| `statements`  | list of [envelope](#envelope), up to 50000 | yes      |         | The signed statements. The first is always core/genesis. |
-| `withheld`    | list of SHA-256 fingerprints, up to 50000  | no       |         | Fingerprints of statements left out of this copy.        |
+| Field         | Type                                      | Required | Allowed                             | What it holds                                              |
+| ------------- | ----------------------------------------- | -------- | ----------------------------------- | ---------------------------------------------------------- |
+| `$schema`     | word                                      | no       | `https://w3id.org/hari/record/v0.1` | Where the JSON Schema is, so an editor can check the file. |
+| `format`      | word                                      | yes      | `hari`                              | Says that this is a .hari record.                          |
+| `specVersion` | word                                      | yes      | `0.1`                               | The version of the format it was written in.               |
+| `id`          | record id                                 | yes      |                                     | The record's id: the fingerprint of its first statement.   |
+| `statements`  | list of [signed](#signed), up to 50000    | yes      |                                     | The signed statements. The first is always core/genesis.   |
+| `withheld`    | list of SHA-256 fingerprints, up to 50000 | no       |                                     | Fingerprints of statements left out of this copy.          |
 
 ## What the JSON Schemas can't check
 
@@ -541,8 +541,8 @@ A statement can fit its JSON Schema and still be refused. These rules are in the
 
 These are about the record as a whole, and `readRecord` checks them:
 
-- The record's `id` is the SHA-256 of the first statement's payload, and the first statement is `core/genesis`. No later one is.
+- The record's `id` is the SHA-256 of the first statement in canonical form, and the first statement is `core/genesis`. No later one is.
 - Every other statement's `subject` is that `id`.
 - A statement's kind is in `core` or in the vocabulary its genesis names.
-- No statement appears twice.
+- No statement appears twice, and no JSON object repeats a key.
 - A retraction counts only when the party that made the statement signed it.

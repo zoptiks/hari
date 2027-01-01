@@ -7,15 +7,15 @@ the specification wins.
 
 ## The file
 
-| Term             | Meaning                                                                                                                      |
-| ---------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| **`.hari` file** | One record and the files it names, packed as a ZIP so any system can open it.                                                |
-| **Record**       | Everything signed about one subject. It only grows: nothing in it is ever edited.                                            |
-| **Subject**      | The one thing a record is about: an animal, a property, a legal case.                                                        |
-| **Record id**    | The subject's permanent name, `urn:hari:sha256:…`. It is the fingerprint of the first statement, so no company hands it out. |
-| **Attachment**   | A photo, certificate or document carried in the file. A statement names it by fingerprint, so a swapped file is noticed.     |
-| **Media type**   | The label software uses to recognize the file: `application/vnd.zoptiks.hari+zip`.                                           |
-| **Container**    | The ZIP itself, as opposed to the record inside it.                                                                          |
+| Term             | Meaning                                                                                                                        |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| **`.hari` file** | One record, as a plain JSON file. Any text editor or JSON program opens it.                                                    |
+| **`.hari.zip`**  | A `.hari` file packed together with the photos and documents it names.                                                         |
+| **Record**       | Everything signed about one subject. It only grows: nothing in it is ever edited.                                              |
+| **Subject**      | The one thing a record is about: an animal, a property, a legal case.                                                          |
+| **Record id**    | The subject's permanent name, `urn:hari:sha256:…`. It is the fingerprint of the first statement, so no company hands it out.   |
+| **Attachment**   | A photo, certificate or document that goes with the record. A statement names it by fingerprint, so a swapped file is noticed. |
+| **Media type**   | The label software uses to recognize the file: `application/vnd.zoptiks.hari+json`, or `+zip` for a `.hari.zip`.               |
 
 ## Statements
 
@@ -41,8 +41,9 @@ the specification wins.
 | Term                 | Meaning                                                                                                                       |
 | -------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | **Fingerprint**      | A SHA-256 digest: 64 characters worked out from some data. Change one letter of the data and the fingerprint changes.         |
-| **Signature**        | Proof that the holder of a key signed exactly these bytes. `.hari` uses Ed25519.                                              |
-| **Envelope**         | The wrapper that holds a statement and its signatures. It follows DSSE, an existing open format.                              |
+| **Signature**        | Proof that the holder of a key signed exactly this statement. `.hari` uses Ed25519.                                           |
+| **Canonical form**   | The one exact way to write a statement before signing it: keys in order, no spaces. Layout can change; this never does.       |
+| **Envelope**         | A statement together with its signatures. It can be turned into DSSE, an existing open format.                                |
 | **Key**              | A matched pair: a private half that signs and a public half that checks.                                                      |
 | **Key id**           | A short name saying which key made a signature. It is a hint for finding the key, and proves nothing by itself.               |
 | **Signer**           | Whoever holds the private key. It may be an app signing for an account.                                                       |

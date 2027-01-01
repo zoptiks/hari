@@ -1,5 +1,5 @@
 {
-  "id": "urn:hari:sha256:cbe1eda5911e6dbd617a72b89fcb205a7dffd2421893817527a1d3c52de44060",
+  "id": "urn:hari:sha256:b82ff5257a65b4e3905d498fc4b476c02d33da07191228ffc017a66aa9fd8beb",
   "vocabulary": "animal",
   "withheld": 0,
   "attachments": [
@@ -8,7 +8,7 @@
   "facts": [
     {
       "kind": "core/genesis",
-      "digest": "cbe1eda5911e6dbd617a72b89fcb205a7dffd2421893817527a1d3c52de44060",
+      "digest": "b82ff5257a65b4e3905d498fc4b476c02d33da07191228ffc017a66aa9fd8beb",
       "level": 1,
       "signedBy": ["example-farm"],
       "isDisputed": false,
@@ -16,7 +16,7 @@
     },
     {
       "kind": "animal/identity",
-      "digest": "49319fe862347f9396914f4a3104a7c40274320955b0abdd3fea1457a14e3204",
+      "digest": "0b5ff3a40d61962d6b16ac3ece701f132bf00121be1fec059f12679588372e7c",
       "level": 1,
       "signedBy": ["example-farm"],
       "isDisputed": false,
@@ -24,7 +24,7 @@
     },
     {
       "kind": "core/identifier",
-      "digest": "2d727be6e061b1c7f87f3129025ff0e4ee3d49587cbc257d8bf3ccfff341d7c9",
+      "digest": "58442f713763144b0368d8ab1ca1410ef8dd4c986b55c3448910c5fbe5885521",
       "level": 1,
       "signedBy": ["example-farm"],
       "isDisputed": false,
@@ -32,7 +32,7 @@
     },
     {
       "kind": "animal/health",
-      "digest": "f7cfb80553d53ba259b7091d2f12d97799820e876acd749f5054cb82fa6f9c07",
+      "digest": "718792071f261219c67fc90c3ce3357237c781dd219dd2177e247b2b41204d05",
       "level": 3,
       "signedBy": ["example-vet"],
       "isDisputed": false,

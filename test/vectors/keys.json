@@ -1,36 +1,36 @@
 {
   "example-farm": {
-    "publicKey": "fNFzDZJrcKAnPumWa36upJ+ajFOaedeIvxmd2VgvoII=",
+    "publicKey": "Lry2atJF12qCwsUqeZ9jMcvyKrNvaxDQD6Lr4GXACGs=",
     "party": "example-farm",
     "roles": []
   },
   "example-vet": {
-    "publicKey": "aRRB/h2jnqYViOuGcPx/5ZoJOmFVuhcnd6dSD77Qq5c=",
+    "publicKey": "VVKk2AxuJ1dd7S/nLPaJw2xgaiqjOlUmNvGfV0x/A3I=",
     "party": "example-vet",
     "roles": ["vet"]
   },
   "example-owner": {
-    "publicKey": "RwcIuQWu4yPCKmOh0D92GknsXtLslXXfnuIViavNVrM=",
+    "publicKey": "D02TBC6mSE/pXwGYAYyDqhU5/5ZgyS3mNUApe7Eo59w=",
     "party": "example-owner",
     "roles": []
   },
   "example-inspector": {
-    "publicKey": "uNRvzCzYMqSYisBeOGRvl52Zl+zc0bNrdw8Iup/PW9Y=",
+    "publicKey": "a+BvTs7DLHaYVxNh37/PySxtEs0Of2uV+iW8YeS2nLM=",
     "party": "example-inspector",
     "roles": ["inspector"]
   },
   "example-recorder": {
-    "publicKey": "PmXlli5UPWpQacS0Jd/NETbx8krxsqSmRN+tXpRxNck=",
+    "publicKey": "Lxyqfh/K4Yqx+kyaUDPtiW1WvyR5z1izGFSJHYk0bjw=",
     "party": "example-recorder",
     "roles": ["registry"]
   },
   "example-firm": {
-    "publicKey": "TiNrraDv10CoFVYtBeKd4rbaS7T/HNu7jmEEyj9GrTc=",
+    "publicKey": "6PZnljsbJ3l0aQjb5gl0wdU6I67uXSnzeok3zgZ20h8=",
     "party": "example-firm",
     "roles": []
   },
   "example-court": {
-    "publicKey": "dw7ZTvshd0aLMLwoQ0G2wb4pOA1D6ejXK8l+KOQDIVU=",
+    "publicKey": "K+vYNa8tJYbkcmXS9+acfsDyEl39elvQBK9GM7tN8uY=",
     "party": "example-court",
     "roles": ["court"]
   }
