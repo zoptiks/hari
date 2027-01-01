@@ -17,7 +17,13 @@
     },
     "method": {
       "type": "string",
-      "enum": ["observed", "reported", "device", "laboratory", "imported"],
+      "enum": [
+        "observed",
+        "reported",
+        "device",
+        "laboratory",
+        "imported"
+      ],
       "description": "How the signer came to know it."
     },
     "occurredOn": {
@@ -44,7 +50,11 @@
       "type": "array",
       "items": {
         "type": "string",
-        "enum": ["privileged", "confidential", "work_product"]
+        "enum": [
+          "privileged",
+          "confidential",
+          "work_product"
+        ]
       }
     },
     "attachments": {
@@ -54,6 +64,15 @@
       "type": "array",
       "items": {
         "$ref": "#/$defs/attachment"
+      }
+    },
+    "codes": {
+      "description": "Optional standardized classification codes (such as ISCED, GIA, UNSPSC or ISO codes) alongside the plain-language fields.",
+      "minItems": 1,
+      "maxItems": 20,
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/identifier"
       }
     },
     "identifier": {
@@ -68,7 +87,13 @@
     },
     "status": {
       "type": "string",
-      "enum": ["applied", "issued", "closed", "expired", "refused"],
+      "enum": [
+        "applied",
+        "issued",
+        "closed",
+        "expired",
+        "refused"
+      ],
       "description": "Where the permit stands."
     }
   },
@@ -103,7 +128,11 @@
           "description": "The file's name for people to read. It may be seen by anyone who gets this statement."
         }
       },
-      "required": ["sha256", "mediaType", "name"],
+      "required": [
+        "sha256",
+        "mediaType",
+        "name"
+      ],
       "additionalProperties": false,
       "description": "A file carried beside the record, such as a photo."
     },
@@ -129,7 +158,10 @@
           "maxLength": 200
         }
       },
-      "required": ["scheme", "value"],
+      "required": [
+        "scheme",
+        "value"
+      ],
       "additionalProperties": false,
       "description": "A number or code given by some outside system."
     }

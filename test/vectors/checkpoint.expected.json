@@ -1,0 +1,48 @@
+{
+  "id": "urn:hari:sha256:bf59aed48a3cfbfd57d6758bdbaaed9d6154b85a1c3ee369edcaa446160f26c7",
+  "vocabulary": "machinery",
+  "withheld": 0,
+  "attachments": [],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "bf59aed48a3cfbfd57d6758bdbaaed9d6154b85a1c3ee369edcaa446160f26c7",
+      "level": 1,
+      "signedBy": [
+        "example-checkpoint-oem"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "machinery/specification",
+      "digest": "be3d44faf2edd5d1dee2267cbb23f9f8dec7759ada64ff8927a60611b30da587",
+      "level": 3,
+      "signedBy": [
+        "example-checkpoint-oem"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "machinery/encumbrance",
+      "digest": "97b36cb98e55ce6daa3fb9de719c9ebdae271b823d09903321dfe828a3c1ab31",
+      "level": 1,
+      "signedBy": [
+        "example-checkpoint-oem"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/checkpoint",
+      "digest": "9cb3cb80b580c22e2dca542e0d9ef2c2183d582630f51b08a28040d38af35f33",
+      "level": 1,
+      "signedBy": [
+        "example-checkpoint-oem"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

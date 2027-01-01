@@ -1,0 +1,80 @@
+{
+  "id": "urn:hari:sha256:34d41317830008f3d2d99c22223bdb354d87b7bf9d9a1bd8f55bd731daa80490",
+  "vocabulary": "creative",
+  "withheld": 0,
+  "attachments": [
+    "158d83e4b57c0c890bbd5c8246ecfcaf0d6e92ebae5bbdaf7f3014cca4b039a6"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "34d41317830008f3d2d99c22223bdb354d87b7bf9d9a1bd8f55bd731daa80490",
+      "level": 1,
+      "signedBy": [
+        "example-artist"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "creative/work",
+      "digest": "357b1a5d24523fb7c3857d6177fa9706d108416996b35e8451b73b6c6e76bfac",
+      "level": 1,
+      "signedBy": [
+        "example-artist"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "creative/contributor",
+      "digest": "da52266941f02faa6dc77e580e12a207af5ac3837aa3b451049abe6edaf9410e",
+      "level": 1,
+      "signedBy": [
+        "example-artist"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "creative/edition",
+      "digest": "5261c3c5384593bc5d8809fd8c5bcddb022792b8bd1074d906e26fcba651c506",
+      "level": 1,
+      "signedBy": [
+        "example-artist"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "creative/rights",
+      "digest": "bb31918a8b58fcb94d6e07d4f020f479c1226524dfd38331ea24ea65b96fbd8d",
+      "level": 1,
+      "signedBy": [
+        "example-artist"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "creative/exhibition",
+      "digest": "01d8b8a8346c50fb3c9e1d0323502b4d38c82ef7aa77cc767a848e481eb7cc5b",
+      "level": 1,
+      "signedBy": [
+        "example-artist"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "creative/attribution",
+      "digest": "6f82b6bac1745bdf04da57394d2fb6e7d4b77a0a292a36845b5e12ab553cc62b",
+      "level": 3,
+      "signedBy": [
+        "example-archive"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

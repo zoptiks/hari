@@ -1,0 +1,70 @@
+{
+  "id": "urn:hari:sha256:b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149",
+  "vocabulary": "supply",
+  "withheld": 0,
+  "attachments": [
+    "85f38f5fe718e927389a602dba5ce7dcb6877900623ee5de932166a1a83b956e"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149",
+      "level": 1,
+      "signedBy": [
+        "example-producer"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "supply/origin",
+      "digest": "142dbfb797967a9477a2aa8032a4fb5b4aecee4ca802a271999ef21e29948aab",
+      "level": 3,
+      "signedBy": [
+        "example-producer"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "supply/specification",
+      "digest": "3b0ee34aba7039e21ced96cb22ec7c341e1ab4f4058193c724a54214ab2b2e46",
+      "level": 3,
+      "signedBy": [
+        "example-producer"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "supply/testing",
+      "digest": "cb65f4cae2ee2aa43f692677d66f20cccbd3f7e358e359e577b9741c78bf0771",
+      "level": 3,
+      "signedBy": [
+        "example-supply-lab"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "supply/certification",
+      "digest": "4f7c4e4998b381f499aa06960c9879300f3990d794b8001203e6f1924328500f",
+      "level": 3,
+      "signedBy": [
+        "example-certifier"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "supply/custody",
+      "digest": "5df56e85093802b48fd7e59c4f361b23f7c878f12a019913df0dac1201efa51f",
+      "level": 1,
+      "signedBy": [
+        "example-producer"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

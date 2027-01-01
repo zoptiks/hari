@@ -1,0 +1,180 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "c44a0507bab47d987d1269776af6af79",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "vocabulary": "curriculum",
+          "subjectKind": "program"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-curriculum-u",
+          "sig": "bVB1BrVuxR2EnBNt1tnM3MKW+P13XCLgxpP0SZ2Qb4uiEQUqpFkg3bggukm3St9uxWmH5NYLvTKAngA7tUqDDw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a",
+            "digest": {
+              "sha256": "0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/curriculum/overview/v0.1",
+        "predicate": {
+          "nonce": "f976eb97dfd402f2a2d848a9cf547b2e",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "title": "Bachelor of Science in Civil Engineering",
+          "code": "BS-CE-2025",
+          "provider": {
+            "id": "example-curriculum-u",
+            "kind": "organization"
+          },
+          "field": "Civil Engineering",
+          "level": "bachelor",
+          "language": "en",
+          "credits": 128,
+          "creditSystem": "US semester",
+          "codes": [
+            {
+              "scheme": "isced-f",
+              "value": "0732"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-curriculum-u",
+          "sig": "RKrY8yXBSi+RWRYGzu4IYno9/0zfb4PaKhs0h1JBo+hk+r9BSGnVrwUnrlv/cNx1vsk8a4t05rlBV8B3R3QRDQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a",
+            "digest": {
+              "sha256": "0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/curriculum/outcome/v0.1",
+        "predicate": {
+          "nonce": "3a5ccada76f0b2da4b046f4170fd07c7",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "code": "SO-1",
+          "category": "competency",
+          "title": "Solve complex structural engineering problems",
+          "description": "Apply mathematics, science and mechanics to design safe civil structures."
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-curriculum-u",
+          "sig": "SQKBif1DPtrduF7TJlN+gRGK68yjSVr3QpPxOi2ykBPXjScEG8c8myQRaRsd/Gw3jiYtT8vvmp83UA/80ENfAA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a",
+            "digest": {
+              "sha256": "0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/curriculum/material/v0.1",
+        "predicate": {
+          "nonce": "ed2e17954a1f780673d36deecbf44369",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "category": "syllabus",
+          "title": "2025-2026 Program Handbook and Course Map",
+          "requirement": "required",
+          "license": "CC-BY-4.0",
+          "attachments": [
+            {
+              "sha256": "096c91a49b7df80c9c95b3692dc37d472bf23adedb45d4ffbdbfe280dc3e95cd",
+              "mediaType": "text/plain",
+              "name": "syllabus.txt"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-curriculum-u",
+          "sig": "GME3wr4UsOZePDklg1CdeZwd2/G1rGlj9tyDSTUARZwxh5UdUNPTj6io0PlDtX1DkV46ldKhnqiTvNBKEqznAw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a",
+            "digest": {
+              "sha256": "0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/curriculum/accreditation/v0.1",
+        "predicate": {
+          "nonce": "da935e7c6dd71eda88d527885fcd8e42",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2025-08-01",
+          "body": {
+            "id": "example-accreditor",
+            "kind": "organization"
+          },
+          "standard": "Engineering Accreditation Criteria 2025",
+          "status": "accredited",
+          "identifier": {
+            "scheme": "accred",
+            "value": "EAC-2025-0881"
+          },
+          "validUntil": "2031-09-30",
+          "statusCheck": "https://accreditor.example/programs/EAC-2025-0881"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-accreditor",
+          "sig": "C4ErK30WbN3To60egU8tPOsu9vIdAYyF+BKBvokA8msvtoMfWIh+5ICr6/NURRxX7XIEt2KYOJwNHqjugo2dDg=="
+        }
+      ]
+    }
+  ]
+}

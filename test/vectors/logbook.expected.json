@@ -1,0 +1,59 @@
+{
+  "id": "urn:hari:sha256:d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25",
+  "vocabulary": "logbook",
+  "withheld": 0,
+  "attachments": [],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25",
+      "level": 1,
+      "signedBy": [
+        "example-pilot"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/party",
+      "digest": "e6638a9bcc356e7c852f881c592bb7a7c6efa60af21044c38e678694d66845ea",
+      "level": 2,
+      "signedBy": [
+        "example-pilot",
+        "example-chief-pilot"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "logbook/profile",
+      "digest": "d73143f77ac745d573824d1caa63161f444060abc0f1cc85281e862653923f9e",
+      "level": 1,
+      "signedBy": [
+        "example-pilot"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "logbook/entry",
+      "digest": "e8be824474654a0262681671d3abbb0c05dd0bd703c1ce26b4004cb4473c8ed7",
+      "level": 1,
+      "signedBy": [
+        "example-pilot"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "logbook/checkride",
+      "digest": "8a772ff97013a42ff3f503c2cdc0ffb8b4cea850cc4255571c0977267f5ba144",
+      "level": 3,
+      "signedBy": [
+        "example-chief-pilot"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

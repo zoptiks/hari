@@ -1,0 +1,173 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "1ffb7959661fc9b976b0155f7d1f5c07",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "vocabulary": "infrastructure",
+          "subjectKind": "bridge"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-engineer",
+          "sig": "pu+e8LR2A4FyE8nTAjiSIZ3NXciPGfA5AJXsbjml1c6FWOuiHw+igKqDn+PjhMPImnRepdX5FgEFHJQNK9d5BA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf",
+            "digest": {
+              "sha256": "6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/infrastructure/design/v0.1",
+        "predicate": {
+          "nonce": "0dcc0462e298a6f97405364bfe1e5e2e",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "category": "bridge",
+          "title": "North Creek Span #14",
+          "standard": "AASHTO LRFD",
+          "engineer": {
+            "id": "example-engineer",
+            "kind": "organization"
+          },
+          "builtOn": "2018-10",
+          "location": "Springfield County, US",
+          "summary": "Single-span 32 m prestressed concrete girder bridge."
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-engineer",
+          "sig": "J+2QB+dcpf1t5P7Qnm3gK8NILe/5wgn3Qaouh8PXga+H4ufuJOPnA51w00wo0BdWmiQuO15CCHI7PyZ+AAw/CA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf",
+            "digest": {
+              "sha256": "6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/infrastructure/load_rating/v0.1",
+        "predicate": {
+          "nonce": "2f280836d670e44527809368157c2b4b",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-09-10",
+          "rating": "40 t legal load (HL-93)",
+          "standard": "AASHTO MBE",
+          "status": "unrestricted",
+          "validUntil": "2028-09-10"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-engineer",
+          "sig": "grmgPWcuENzYCu1Bo1TFZGC2xEH4F8yrza3iqf/7V9d5uCHmNzJUSqmJ0UoIwr0ccmUzCFD/2io46qmG4v2kAA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf",
+            "digest": {
+              "sha256": "6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/infrastructure/inspection/v0.1",
+        "predicate": {
+          "nonce": "1f476d533fb1672c7672599dcbd0263b",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-09-12",
+          "category": "structural",
+          "title": "Biennial NBIS structural inspection",
+          "standard": "NBIS",
+          "condition": "good",
+          "result": "Minor hairline shrinkage cracks on east abutment; no spalling.",
+          "nextDueOn": "2028-09",
+          "attachments": [
+            {
+              "sha256": "d60e94a9827cf0148e826a2e57f0aa76fa7470bcb7705d5d5614e00c0b19ed6b",
+              "mediaType": "text/plain",
+              "name": "bridge-inspection.txt"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-bridge-inspector",
+          "sig": "ZqONnrPTJGh0CXzdpNDj1D8lvVYKZA8utWHwWbGjAzgf5lMbzd25qr9ELPA66xytwQBExOsTARVKEL6ncMjXDw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf",
+            "digest": {
+              "sha256": "6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/infrastructure/permit/v0.1",
+        "predicate": {
+          "nonce": "6784dafc39bdedcdbb27d948a60aaa3f",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-09-20",
+          "identifier": {
+            "scheme": "us.dot.bridge",
+            "value": "BR-0014-2026"
+          },
+          "title": "Unrestricted highway bridge operating certificate",
+          "status": "renewed",
+          "validUntil": "2028-09-30",
+          "statusCheck": "https://dot.example/bridges/BR-0014-2026"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-dot",
+          "sig": "BzmWcAXWrAYVQsxXrPjE3RbBo7MtD5dimUmL7CAtrm4kajzcOWj/5UPYp/9nE5po7M5t6bjNllWejZUKABP9CA=="
+        }
+      ]
+    }
+  ]
+}

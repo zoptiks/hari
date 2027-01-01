@@ -40,8 +40,11 @@ A **converter** must list what it could not carry across.
 - Readers keep reading every version that was ever published at v1 or later.
   Records last as long as the animal or the house does.
 - Until v1, anything may change and no one should rely on a file lasting.
-- A new vocabulary needs a real app using it, two people from that field who
-  have reviewed it, and test vectors.
+- Each vocabulary carries a maturity stage in `vocabularies.json`:
+  - **`proposal`**: open for review and prototyping; may change or be removed without notice.
+  - **`draft`**: backed by active design and test vectors, still pre-v1.
+  - **`stable`**: published at v1 or later; readers keep reading every published version.
+- Moving a vocabulary out of `proposal` requires a real app using it, two people from that field who have reviewed it, and test vectors.
 
 ## What not to claim
 
@@ -49,8 +52,10 @@ A **converter** must list what it could not carry across.
   902(14) lets a qualified person certify a copy by its hash, which the format
   supports. That shows the copy is authentic. Hearsay, relevance and the other
   rules still apply.
-- That it replaces a deed, a pedigree certificate, a studbook or a vet's
-  record. It carries copies, and who said what about them.
+- That it replaces a deed, a pedigree certificate, a studbook, a vet's
+  record, an airworthiness certificate, a gem report, a registrar's
+  transcript, an official clinical EHR, a customs declaration or a statutory
+  engineering certificate. It carries copies, and who said what about them.
 - That it is an "ISO" or "W3C standard", until it is one.
 
 ## Source

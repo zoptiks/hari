@@ -1,0 +1,61 @@
+{
+  "id": "urn:hari:sha256:8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93",
+  "vocabulary": "health",
+  "withheld": 1,
+  "attachments": [
+    "af5697bb2d2581a46f7ebd2eaef57834b451d26ad776112c02120764ac40eff0"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93",
+      "level": 1,
+      "signedBy": [
+        "example-patient"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/party",
+      "digest": "67232706ef57f983ca55dd2effda8b6eca8d0bb3e8a44a09012f15160c953e16",
+      "level": 2,
+      "signedBy": [
+        "example-patient",
+        "example-clinician"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "health/allergy",
+      "digest": "4e4ea816abebdbaf17f460f39e57e2009eca7e8e286b9511c61b9a1e51e31025",
+      "level": 3,
+      "signedBy": [
+        "example-clinician"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "health/immunization",
+      "digest": "bc69ede33b8e730a0524a5f276ba3287956d2a9b1e66fccd344f09e12b736383",
+      "level": 3,
+      "signedBy": [
+        "example-clinician"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "health/observation",
+      "digest": "dc862160eec25e2da6e48b3b2ce66e69281c8dde26434d3ffbb948118253b4cd",
+      "level": 3,
+      "signedBy": [
+        "example-clinlab"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

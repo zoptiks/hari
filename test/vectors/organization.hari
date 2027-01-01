@@ -1,0 +1,141 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "393c32dce0b84c3705b9f115e58e7c55",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "vocabulary": "organization",
+          "subjectKind": "cooperative"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-coop",
+          "sig": "EbpI+RdibRZW2TT4T2s+EXQt2giWl/OVOdXYZ39/a8Ad/DPlogR4lsuuGo/6twXcXWi8JxICFHXBXYnK7QMyAA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e",
+            "digest": {
+              "sha256": "924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/organization/formation/v0.1",
+        "predicate": {
+          "nonce": "6e9ebfe1bff62abb3d2f5e37d54c3b11",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "legalForm": "cooperative",
+          "jurisdiction": "US-VT",
+          "formedOn": "2021-04-15",
+          "identifier": {
+            "scheme": "us.vt.corp",
+            "value": "COOP-04821"
+          }
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-coop",
+          "sig": "N/SZleqjCLMhSbKHpwNyGQtAxNhgxEgB2kTfwBd+DBI9bDc8/HT/NaSODO2/UQOO6rnREyemzSoVJd61gzoLAw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e",
+            "digest": {
+              "sha256": "924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/organization/resolution/v0.1",
+        "predicate": {
+          "nonce": "3fa8ad7f671c294286e2e5f1436376c9",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-06-10",
+          "category": "board",
+          "title": "Adopt 2026 information security policy",
+          "outcome": "passed",
+          "votesFor": 7,
+          "votesAgainst": 0,
+          "votesAbstain": 0
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-coop",
+          "sig": "T3UrtugaAqrZwhUr0In02pKgIlNdTo3JFSm+dq3X01orKlBFbEaQXCYX9EHR5F0ETA+h5G3sU6CtTKetX6XDAg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e",
+            "digest": {
+              "sha256": "924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/organization/audit/v0.1",
+        "predicate": {
+          "nonce": "501bc050c56cd856f807bf87f48c895d",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-12-15",
+          "category": "security",
+          "standard": "SOC 2 Type II",
+          "auditor": {
+            "id": "example-cpa-auditor",
+            "kind": "organization"
+          },
+          "opinion": "unqualified",
+          "period": "FY2026",
+          "validUntil": "2027-12-15",
+          "attachments": [
+            {
+              "sha256": "68963d577be30be7af0d7c38ae9d644c2a9677f93ddcd7f940098364d24e0ce8",
+              "mediaType": "text/plain",
+              "name": "soc2-opinion.txt"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-cpa-auditor",
+          "sig": "cYue+aLfb+sB0goCokXKTPh5j9PIr4poFImZKPFD44FO7zxxLmOUP0eDbCxGv1T3TNWmR3FSoA/aG9+1k38FAQ=="
+        }
+      ]
+    }
+  ]
+}

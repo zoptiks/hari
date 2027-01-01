@@ -1,0 +1,60 @@
+{
+  "id": "urn:hari:sha256:63cba1df1eb333484362c35a99b528f4f450d2739af74861d9ad30ffd96be8f6",
+  "vocabulary": "ai",
+  "withheld": 0,
+  "attachments": [
+    "39b2b16a5d06d11d5ebc566e749aabece65282a7edc7a4d2566081a56f0414dd"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "63cba1df1eb333484362c35a99b528f4f450d2739af74861d9ad30ffd96be8f6",
+      "level": 1,
+      "signedBy": [
+        "example-ai-dev"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "ai/model_card",
+      "digest": "d6430876183a23ced8c7a6f8dc1fee3758b7e12a90f5c2822a7d12f78d75cbba",
+      "level": 3,
+      "signedBy": [
+        "example-ai-dev"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "ai/evaluation",
+      "digest": "e7958f02f010a990182cc75195b865791a2ada8231a9ba407e4b02039c5c8281",
+      "level": 3,
+      "signedBy": [
+        "example-redteam"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "ai/disclosure",
+      "digest": "6e3a3e4e5a42846426c55bcd2a6b2ba7fb814031db723c8df57d47bf0d9c0286",
+      "level": 1,
+      "signedBy": [
+        "example-ai-dev"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "ai/compliance",
+      "digest": "b44859c09fadcc3490c6c404a1bdc6482a33903eab45e4f094238136645bcc59",
+      "level": 3,
+      "signedBy": [
+        "example-redteam"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

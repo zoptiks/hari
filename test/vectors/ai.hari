@@ -1,0 +1,171 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:63cba1df1eb333484362c35a99b528f4f450d2739af74861d9ad30ffd96be8f6",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "35ead286bc0cf1e0d1c6f47a7da16ed5",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "vocabulary": "ai",
+          "subjectKind": "model"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-ai-dev",
+          "sig": "LaepGr+RyBzcwj+jDqcITGUHX34lq7GSylo/7oNcR0A92GQ3miJ/omlViTcsV6WFxGHaWP5SfpAAR+3LrPCZDQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:63cba1df1eb333484362c35a99b528f4f450d2739af74861d9ad30ffd96be8f6",
+            "digest": {
+              "sha256": "63cba1df1eb333484362c35a99b528f4f450d2739af74861d9ad30ffd96be8f6"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/ai/model_card/v0.1",
+        "predicate": {
+          "nonce": "dc3e74c1ece2d8d4c2e29c2ed26ddbf8",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "category": "foundation_model",
+          "name": "ExampleLM-7B",
+          "version": "1.2.0",
+          "developer": {
+            "id": "example-ai-dev",
+            "kind": "organization"
+          },
+          "architecture": "Transformer decoder",
+          "modality": "text",
+          "license": "Apache-2.0"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-ai-dev",
+          "sig": "2kpOUqj/SaQFmYb5TptMN1DAsp0WeeKBmksOVme/v/b4TE4rS1evfAEIPAF2V6XV0vx9tnCJYO27OC808HWgDA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:63cba1df1eb333484362c35a99b528f4f450d2739af74861d9ad30ffd96be8f6",
+            "digest": {
+              "sha256": "63cba1df1eb333484362c35a99b528f4f450d2739af74861d9ad30ffd96be8f6"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/ai/evaluation/v0.1",
+        "predicate": {
+          "nonce": "a211ff915a2cc12046d95071a52c4032",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-11-10",
+          "category": "red_team",
+          "benchmark": "Open Safety Red-Team v2",
+          "standard": "NIST AI RMF",
+          "outcome": "findings_noted",
+          "result": "Strong CBRN refusal; one multi-turn prompt injection bypass reported.",
+          "attachments": [
+            {
+              "sha256": "39b2b16a5d06d11d5ebc566e749aabece65282a7edc7a4d2566081a56f0414dd",
+              "mediaType": "text/plain",
+              "name": "redteam-report.txt"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-redteam",
+          "sig": "YnSlAMDBuwoVwL6EU+DViWWkCdFdF9yxPomD/WUxudlLc3zcMHayo7hDSmbc+BkQHp4TI/R32M94jmKkdr7FAQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:63cba1df1eb333484362c35a99b528f4f450d2739af74861d9ad30ffd96be8f6",
+            "digest": {
+              "sha256": "63cba1df1eb333484362c35a99b528f4f450d2739af74861d9ad30ffd96be8f6"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/ai/disclosure/v0.1",
+        "predicate": {
+          "nonce": "d6328a9c899a5bd84eedeec30150f950",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "subject": "watermarking",
+          "answer": "yes",
+          "details": "Output provenance metadata embedded."
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-ai-dev",
+          "sig": "OD4/2vlblwgPZedgmD1jDc9xhyQzqUU2/1W9fbYcWx+7Ps3fp1Zh0MSAUxDSb/GqTr+lIpSv4JtlTulRtl3RBg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:63cba1df1eb333484362c35a99b528f4f450d2739af74861d9ad30ffd96be8f6",
+            "digest": {
+              "sha256": "63cba1df1eb333484362c35a99b528f4f450d2739af74861d9ad30ffd96be8f6"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/ai/compliance/v0.1",
+        "predicate": {
+          "nonce": "0edf80d813def3e3192869a0296c8ddb",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-12-01",
+          "framework": "EU AI Act",
+          "riskClass": "general_purpose",
+          "status": "conformant",
+          "body": {
+            "id": "example-redteam",
+            "kind": "organization"
+          },
+          "validUntil": "2027-12-01",
+          "statusCheck": "https://auditor.example/ai/examplelm-7b-1-2"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-redteam",
+          "sig": "x9okTPHuv3ZK3hdKTCeU3IW/H8LtvsYMyIKkEvRo3C7OSAaOh6M05DDvluDQAc5uVUGe7UkN5H6aB3plCqb8AQ=="
+        }
+      ]
+    }
+  ]
+}

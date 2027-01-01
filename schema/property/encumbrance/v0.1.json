@@ -17,7 +17,13 @@
     },
     "method": {
       "type": "string",
-      "enum": ["observed", "reported", "device", "laboratory", "imported"],
+      "enum": [
+        "observed",
+        "reported",
+        "device",
+        "laboratory",
+        "imported"
+      ],
       "description": "How the signer came to know it."
     },
     "occurredOn": {
@@ -44,7 +50,11 @@
       "type": "array",
       "items": {
         "type": "string",
-        "enum": ["privileged", "confidential", "work_product"]
+        "enum": [
+          "privileged",
+          "confidential",
+          "work_product"
+        ]
       }
     },
     "attachments": {
@@ -56,14 +66,32 @@
         "$ref": "#/$defs/attachment"
       }
     },
+    "codes": {
+      "description": "Optional standardized classification codes (such as ISCED, GIA, UNSPSC or ISO codes) alongside the plain-language fields.",
+      "minItems": 1,
+      "maxItems": 20,
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/identifier"
+      }
+    },
     "type": {
       "type": "string",
-      "enum": ["mortgage", "lien", "easement", "covenant", "other"],
+      "enum": [
+        "mortgage",
+        "lien",
+        "easement",
+        "covenant",
+        "other"
+      ],
       "description": "What sort of claim or limit it is."
     },
     "status": {
       "type": "string",
-      "enum": ["recorded", "released"],
+      "enum": [
+        "recorded",
+        "released"
+      ],
       "description": "Whether it now applies or has been lifted."
     },
     "title": {
@@ -77,7 +105,14 @@
       "$ref": "#/$defs/identifier"
     }
   },
-  "required": ["nonce", "recordedAt", "method", "type", "status", "title"],
+  "required": [
+    "nonce",
+    "recordedAt",
+    "method",
+    "type",
+    "status",
+    "title"
+  ],
   "additionalProperties": false,
   "description": "A claim or limit on the property, such as a mortgage. Amounts have no place here.",
   "$defs": {
@@ -101,7 +136,11 @@
           "description": "The file's name for people to read. It may be seen by anyone who gets this statement."
         }
       },
-      "required": ["sha256", "mediaType", "name"],
+      "required": [
+        "sha256",
+        "mediaType",
+        "name"
+      ],
       "additionalProperties": false,
       "description": "A file carried beside the record, such as a photo."
     },
@@ -127,7 +166,10 @@
           "maxLength": 200
         }
       },
-      "required": ["scheme", "value"],
+      "required": [
+        "scheme",
+        "value"
+      ],
       "additionalProperties": false,
       "description": "A number or code given by some outside system."
     }

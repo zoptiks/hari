@@ -43,7 +43,12 @@
       }
     }
   },
-  "required": ["format", "specVersion", "id", "statements"],
+  "required": [
+    "format",
+    "specVersion",
+    "id",
+    "statements"
+  ],
   "additionalProperties": false,
   "description": "A whole record: every statement about one subject.",
   "$defs": {
@@ -72,15 +77,54 @@
                 "contentEncoding": "base64",
                 "pattern": "^$|^(?:[0-9a-zA-Z+/]{4})*(?:(?:[0-9a-zA-Z+/]{2}==)|(?:[0-9a-zA-Z+/]{3}=))?$",
                 "description": "The Ed25519 signature, in base64."
+              },
+              "timestamp": {
+                "description": "Optional third-party timestamp proof showing the signature existed at or before this time.",
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "enum": [
+                      "rfc3161",
+                      "rekor"
+                    ],
+                    "description": "The timestamping protocol used."
+                  },
+                  "time": {
+                    "type": "string",
+                    "format": "date-time",
+                    "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$",
+                    "description": "The attested UTC time of the timestamp."
+                  },
+                  "proof": {
+                    "type": "string",
+                    "format": "base64",
+                    "contentEncoding": "base64",
+                    "minLength": 1,
+                    "description": "The base64-encoded RFC 3161 TimeStampToken or Rekor inclusion proof."
+                  }
+                },
+                "required": [
+                  "type",
+                  "time",
+                  "proof"
+                ],
+                "additionalProperties": false
               }
             },
-            "required": ["keyid", "sig"],
+            "required": [
+              "keyid",
+              "sig"
+            ],
             "additionalProperties": false
           },
           "description": "One signature for each key that signed it. Empty for a fact nobody has signed, which reads as level 0."
         }
       },
-      "required": ["statement", "signatures"],
+      "required": [
+        "statement",
+        "signatures"
+      ],
       "additionalProperties": false,
       "description": "One statement, and the signatures on it."
     }

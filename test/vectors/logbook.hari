@@ -1,0 +1,174 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "fafbb03f16bb4e3b65ff027103fde9a4",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "vocabulary": "logbook",
+          "subjectKind": "pilot"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-pilot",
+          "sig": "7Ye7qRcGY8EcqVPDkCLltGRIEwayqF1newnWXZ+s4SsyijSJG6Pe2PvSJnMFNvkXlxctFsPTG3LgMyndEFj9CQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25",
+            "digest": {
+              "sha256": "d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/party/v0.1",
+        "predicate": {
+          "nonce": "747fca6975be9ab9ab4a6f42d48aff76",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "party": {
+            "id": "pilot-1",
+            "kind": "person"
+          },
+          "name": "Jordan Example",
+          "capacity": "pilot"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-pilot",
+          "sig": "VZRVMMaFcp+W7HiCrd94aGsjBq5Rss5K0GxmfQnvgLZN4y6G/jgOmV0lSAs15C8dx5ymOC7Jpp5ecJc2gprLCg=="
+        },
+        {
+          "keyid": "example-chief-pilot",
+          "sig": "oFF76fJr/3o3TwfmpVYmdUivL9muZYJoADjFTPtVtQgmS53D8ju63a2d3jFE0o0bTXNnMf157+Ya8/cU0UKSDA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25",
+            "digest": {
+              "sha256": "d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/logbook/profile/v0.1",
+        "predicate": {
+          "nonce": "142e5a8bdddf40b1d881047230ae2f15",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "profession": "Commercial Pilot",
+          "category": "aviation",
+          "summary": "ASEL / AMEL / Instrument"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-pilot",
+          "sig": "U0oU0ERW439AVb/nhkcMpqHehBNiOP4KTagAc5CK8Awe8Zw0BoB1CsEsxMMJSdcAst6uAo26gOHI/2jpEwnWBQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25",
+            "digest": {
+              "sha256": "d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/logbook/entry/v0.1",
+        "predicate": {
+          "nonce": "cd62e447f8d3c20da7fc23652be81a2a",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-11-04",
+          "category": "flight",
+          "title": "KORD to KMSN IFR cross-country",
+          "craftIdentifier": {
+            "scheme": "icao.reg",
+            "value": "N402EX"
+          },
+          "role": "PIC",
+          "hours": 1.8,
+          "distance": 109,
+          "distanceUnit": "nmi",
+          "locationFrom": "KORD",
+          "locationTo": "KMSN",
+          "holderCommitment": {
+            "alg": "sha256",
+            "value": "8441923f5ae7bc9e2a2b15fb3b975c6028d822e2d263edb185423d2f3f47c9e4"
+          }
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-pilot",
+          "sig": "ZKzdTTRCxHB6S73JKIR99joOPw36ddt6IJsJyI7XGEI9K6GEpaQXPSWDciP3hWdPiXvN4WB28tLVWgMzNUAXCg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25",
+            "digest": {
+              "sha256": "d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/logbook/checkride/v0.1",
+        "predicate": {
+          "nonce": "8c0001184a7067ca16d5f3febfeba445",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-11-12",
+          "category": "proficiency_check",
+          "title": "Instrument Proficiency Check",
+          "examiner": {
+            "id": "example-chief-pilot",
+            "kind": "person"
+          },
+          "outcome": "pass",
+          "validUntil": "2027-05-12"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-chief-pilot",
+          "sig": "XEQti/p6nRHkuCNspLpwEWP8qsJPluUbKArtFN8ytq5cgGLQdeWyLco9BQBDDYC52URKJ4Usbq0q830EP5L9BA=="
+        }
+      ]
+    }
+  ]
+}

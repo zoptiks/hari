@@ -1,0 +1,60 @@
+{
+  "id": "urn:hari:sha256:0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a",
+  "vocabulary": "curriculum",
+  "withheld": 0,
+  "attachments": [
+    "096c91a49b7df80c9c95b3692dc37d472bf23adedb45d4ffbdbfe280dc3e95cd"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a",
+      "level": 1,
+      "signedBy": [
+        "example-curriculum-u"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "curriculum/overview",
+      "digest": "4c506574fef1b2e10eab790b9d7e5298de7a10fcc6e4539922df9fa82906983f",
+      "level": 3,
+      "signedBy": [
+        "example-curriculum-u"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "curriculum/outcome",
+      "digest": "20e67f839450b619aae6ebadb543841df54c308d1c225522e7d184595a0ce03f",
+      "level": 3,
+      "signedBy": [
+        "example-curriculum-u"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "curriculum/material",
+      "digest": "a6e342a61a68b767204d3fbc9c13e1551b8092371c89ab3a1e9c6e77142b9b24",
+      "level": 3,
+      "signedBy": [
+        "example-curriculum-u"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "curriculum/accreditation",
+      "digest": "87186b86ab74e6c7ce074be3952a2f1607900781bbebb11d8d76f5b2273fdf37",
+      "level": 3,
+      "signedBy": [
+        "example-accreditor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

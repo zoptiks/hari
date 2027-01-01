@@ -1,0 +1,28 @@
+{
+  "id": "urn:hari:sha256:f7bcf1560b2f4d6d34b62b20b9713cc7a0961a7f6bc9da44a975b6e88f5c68dc",
+  "vocabulary": "education",
+  "withheld": 0,
+  "attachments": [],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "f7bcf1560b2f4d6d34b62b20b9713cc7a0961a7f6bc9da44a975b6e88f5c68dc",
+      "level": 1,
+      "signedBy": [
+        "example-learner"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "education/credential",
+      "digest": "fb7ed4023d7810b53ba14a2ee6459f7e229778405a0f39ba9d4db35a8e64a0a4",
+      "level": 1,
+      "signedBy": [
+        "example-university"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

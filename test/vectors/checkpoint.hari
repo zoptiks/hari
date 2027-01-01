@@ -1,0 +1,128 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:bf59aed48a3cfbfd57d6758bdbaaed9d6154b85a1c3ee369edcaa446160f26c7",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "4e85ba58875fdcc01739bc62f6c2355a",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "vocabulary": "machinery",
+          "subjectKind": "machine"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-checkpoint-oem",
+          "sig": "KoNW2IZMU69VfWi17gj9sk9M4HuXBtkk8ok4YZUymPASbhO5vPr+lIy7xsUjR4geC/P1QMuz7+kLmBwafDviCQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:bf59aed48a3cfbfd57d6758bdbaaed9d6154b85a1c3ee369edcaa446160f26c7",
+            "digest": {
+              "sha256": "bf59aed48a3cfbfd57d6758bdbaaed9d6154b85a1c3ee369edcaa446160f26c7"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/machinery/specification/v0.1",
+        "predicate": {
+          "nonce": "d8dcd87acb298e85c2cba9b980731d21",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "category": "industrial",
+          "make": "Example Works",
+          "model": "M-500",
+          "builtOn": "2026-01",
+          "originCountry": "DE",
+          "codes": [
+            {
+              "scheme": "unspsc",
+              "value": "23241600"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-checkpoint-oem",
+          "sig": "SGFfbY7bIYB6PxhCDJr6GmOMBwy0SDqUyKIU0zybKO/8QaHAZApmAEtbd+vvTfVLSU3aasx4W0AI6lUb6IGiDA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:bf59aed48a3cfbfd57d6758bdbaaed9d6154b85a1c3ee369edcaa446160f26c7",
+            "digest": {
+              "sha256": "bf59aed48a3cfbfd57d6758bdbaaed9d6154b85a1c3ee369edcaa446160f26c7"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/machinery/encumbrance/v0.1",
+        "predicate": {
+          "nonce": "568e7c7b74de21f4215736d66cef7923",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "type": "lien",
+          "status": "recorded",
+          "title": "Equipment finance lien",
+          "statusCheck": "https://registry.example/liens/EW-M500-009"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-checkpoint-oem",
+          "sig": "LTtqhv/otiWbHCeqiiBe4ck2tdWtCIL7a462lUmiepSWKFpKpRpIuAWOFw4Bb+EPTEwRUv6Wp1mZPNxibYeUDg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:bf59aed48a3cfbfd57d6758bdbaaed9d6154b85a1c3ee369edcaa446160f26c7",
+            "digest": {
+              "sha256": "bf59aed48a3cfbfd57d6758bdbaaed9d6154b85a1c3ee369edcaa446160f26c7"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/checkpoint/v0.1",
+        "predicate": {
+          "nonce": "9b400d73c19fd65ea783061b9f4c141f",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "sequence": 1,
+          "statementCount": 3,
+          "digestsHash": "7901b983799d6ed40ddbdd193846254e1d10dfb5719bc2bd59d0e354ebc21348"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-checkpoint-oem",
+          "sig": "k+7h+EXVKfCJMG5xwaGE1/TvAm/GJ1+bzFVGBjSu33WU1VIC+EInaonVEiQCcH+rM+yOf182SfY5tlHzN2sgBA=="
+        }
+      ]
+    }
+  ]
+}

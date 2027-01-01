@@ -1,0 +1,1747 @@
+{
+  "specVersion": "0.1",
+  "vocabularies": [
+    {
+      "name": "core",
+      "status": "draft",
+      "summary": "Kinds that any record can hold, whatever it is about.",
+      "subjectKinds": [],
+      "kinds": [
+        "genesis",
+        "identifier",
+        "measurement",
+        "party",
+        "link",
+        "endorsement",
+        "retraction",
+        "checkpoint"
+      ]
+    },
+    {
+      "name": "animal",
+      "status": "draft",
+      "summary": "An animal's life. In a zoo, on a farm, with a breeder or at home.",
+      "subjectKinds": [
+        "individual",
+        "group"
+      ],
+      "kinds": [
+        "identity",
+        "parentage",
+        "health",
+        "genetic",
+        "care",
+        "welfare",
+        "reproduction",
+        "custody",
+        "death"
+      ]
+    },
+    {
+      "name": "property",
+      "status": "draft",
+      "summary": "A home, building or piece of land. There is nowhere to put a tenant's name, rent or costs, because the file passes to the next owner.",
+      "subjectKinds": [
+        "property",
+        "building",
+        "unit",
+        "land"
+      ],
+      "kinds": [
+        "location",
+        "description",
+        "work",
+        "permit",
+        "inspection",
+        "disclosure",
+        "transfer",
+        "encumbrance",
+        "occupancy"
+      ]
+    },
+    {
+      "name": "case",
+      "status": "draft",
+      "summary": "A legal matter and its evidence.",
+      "subjectKinds": [
+        "matter"
+      ],
+      "kinds": [
+        "caption",
+        "participant",
+        "filing",
+        "hearing",
+        "evidence",
+        "custody",
+        "check",
+        "event",
+        "outcome"
+      ]
+    },
+    {
+      "name": "machinery",
+      "status": "proposal",
+      "summary": "A machine, vehicle, aircraft, vessel or industrial component. Purchase prices and repair costs have no place here, because the file passes to the next owner.",
+      "subjectKinds": [
+        "machine",
+        "vehicle",
+        "aircraft",
+        "vessel",
+        "component"
+      ],
+      "kinds": [
+        "specification",
+        "service",
+        "calibration",
+        "inspection",
+        "modification",
+        "incident",
+        "transfer",
+        "encumbrance",
+        "retirement"
+      ]
+    },
+    {
+      "name": "valuable",
+      "status": "proposal",
+      "summary": "A piece of jewelry, gemstone, watch, artwork or collectible. Purchase prices have no place here; appraisals live in their own statement so a copy for a buyer can leave them out.",
+      "subjectKinds": [
+        "jewelry",
+        "gemstone",
+        "watch",
+        "artwork",
+        "collectible",
+        "item"
+      ],
+      "kinds": [
+        "description",
+        "creation",
+        "authentication",
+        "condition",
+        "service",
+        "provenance",
+        "disclosure",
+        "encumbrance",
+        "valuation",
+        "loss"
+      ]
+    },
+    {
+      "name": "education",
+      "status": "proposal",
+      "summary": "A learner's education, training and licensing history. The learner is named only in core/party, and credentials can carry a salted holderCommitment so records cannot be swapped between people.",
+      "subjectKinds": [
+        "learner"
+      ],
+      "kinds": [
+        "enrollment",
+        "coursework",
+        "credential",
+        "assessment",
+        "license",
+        "experience",
+        "work",
+        "honor",
+        "standing"
+      ]
+    },
+    {
+      "name": "research",
+      "status": "proposal",
+      "summary": "A scientific study, paper, dataset, clinical trial or research artifact. Pre-registrations, ethics approvals, peer reviews and independent replications stay on the record alongside corrections.",
+      "subjectKinds": [
+        "study",
+        "paper",
+        "dataset",
+        "artifact",
+        "trial"
+      ],
+      "kinds": [
+        "preregistration",
+        "ethics",
+        "funding",
+        "contributor",
+        "artifact",
+        "review",
+        "publication",
+        "replication",
+        "correction"
+      ]
+    },
+    {
+      "name": "curriculum",
+      "status": "proposal",
+      "summary": "A degree program, course, module or competency framework. Learner records in education can link here through core/link to prove what a program required when it was taken.",
+      "subjectKinds": [
+        "program",
+        "course",
+        "module",
+        "framework",
+        "qualification"
+      ],
+      "kinds": [
+        "overview",
+        "outcome",
+        "module",
+        "material",
+        "assessment",
+        "accreditation",
+        "alignment",
+        "revision",
+        "retirement"
+      ]
+    },
+    {
+      "name": "creative",
+      "status": "proposal",
+      "summary": "A creative work such as fine art, photography, music, film, literature or digital art. Focuses on authorship, editions, rights and exhibitions; individual physical copies can also carry a valuable record linked through core/link.",
+      "subjectKinds": [
+        "artwork",
+        "edition",
+        "music",
+        "film",
+        "literature",
+        "photography",
+        "design",
+        "digital_work"
+      ],
+      "kinds": [
+        "work",
+        "contributor",
+        "edition",
+        "rights",
+        "release",
+        "exhibition",
+        "attribution",
+        "derivative"
+      ]
+    },
+    {
+      "name": "supply",
+      "status": "proposal",
+      "summary": "A batch, lot, product or raw material moving through a supply chain. Origin, lab assays, certifications, custody and recalls stay intact without exposing commercial prices.",
+      "subjectKinds": [
+        "batch",
+        "lot",
+        "product",
+        "shipment",
+        "material"
+      ],
+      "kinds": [
+        "origin",
+        "specification",
+        "processing",
+        "testing",
+        "certification",
+        "custody",
+        "recall",
+        "disclosure"
+      ]
+    },
+    {
+      "name": "infrastructure",
+      "status": "proposal",
+      "summary": "A civil structure or building safety system such as a bridge, elevator, boiler, dam or fire-suppression system. Contract costs are omitted so engineering and safety history survives operator handovers.",
+      "subjectKinds": [
+        "bridge",
+        "elevator",
+        "boiler",
+        "utility",
+        "structure",
+        "system"
+      ],
+      "kinds": [
+        "design",
+        "commissioning",
+        "inspection",
+        "load_rating",
+        "maintenance",
+        "incident",
+        "permit",
+        "decommissioning"
+      ]
+    },
+    {
+      "name": "health",
+      "status": "proposal",
+      "summary": "A patient-held longitudinal clinical summary. The patient is named only in core/party, billing has no place here, and statements can carry holderCommitment and clinical codes (SNOMED CT, LOINC, RxNorm, ICD-11).",
+      "subjectKinds": [
+        "patient"
+      ],
+      "kinds": [
+        "condition",
+        "allergy",
+        "immunization",
+        "medication",
+        "procedure",
+        "observation",
+        "encounter",
+        "care_plan",
+        "directive"
+      ]
+    },
+    {
+      "name": "ai",
+      "status": "proposal",
+      "summary": "An AI model, checkpoint, dataset or deployed agent. Developers, independent evaluators, red-teamers and regulators sign facts over the model's lifetime without overwriting earlier claims.",
+      "subjectKinds": [
+        "model",
+        "checkpoint",
+        "dataset",
+        "system",
+        "agent"
+      ],
+      "kinds": [
+        "model_card",
+        "lineage",
+        "training",
+        "evaluation",
+        "compliance",
+        "incident",
+        "disclosure",
+        "deprecation"
+      ]
+    },
+    {
+      "name": "environment",
+      "status": "proposal",
+      "summary": "A conservation site, carbon-credit project, watershed or remediation parcel. Baselines, independent MRV audits, reversals and credit retirements remain on the record.",
+      "subjectKinds": [
+        "project",
+        "site",
+        "credit_batch",
+        "easement",
+        "watershed"
+      ],
+      "kinds": [
+        "site",
+        "baseline",
+        "issuance",
+        "audit",
+        "stewardship",
+        "reversal",
+        "retirement",
+        "restriction"
+      ]
+    },
+    {
+      "name": "media",
+      "status": "proposal",
+      "summary": "A news photograph, video capture, investigative report or public claim. Bridges capture hashes, forensic checks and fact-checks while letting newsrooms withhold confidential sources.",
+      "subjectKinds": [
+        "capture",
+        "report",
+        "broadcast",
+        "claim",
+        "archive"
+      ],
+      "kinds": [
+        "capture",
+        "source",
+        "verification",
+        "fact_check",
+        "publication",
+        "correction",
+        "custody"
+      ]
+    },
+    {
+      "name": "logbook",
+      "status": "proposal",
+      "summary": "A portable professional logbook for pilots, mariners, divers, crane operators or tradespeople. Hours, endorsements and checkrides travel across employers, with the practitioner named only in core/party.",
+      "subjectKinds": [
+        "pilot",
+        "mariner",
+        "operator",
+        "practitioner"
+      ],
+      "kinds": [
+        "profile",
+        "entry",
+        "signoff",
+        "checkride",
+        "currency",
+        "incident",
+        "summary"
+      ]
+    },
+    {
+      "name": "organization",
+      "status": "proposal",
+      "summary": "A company, nonprofit, cooperative, association or HOA minute book and compliance record. Survives board turnover and vendor changes without embedding raw accounting ledgers.",
+      "subjectKinds": [
+        "company",
+        "nonprofit",
+        "cooperative",
+        "association",
+        "hoa"
+      ],
+      "kinds": [
+        "formation",
+        "governance",
+        "resolution",
+        "officer",
+        "audit",
+        "filing",
+        "dissolution"
+      ]
+    },
+    {
+      "name": "hardware",
+      "status": "proposal",
+      "summary": "A regulated or security-critical hardware device such as an HSM, server, voting machine or medical IoT device. Bridges physical custody and seals with firmware and SBOM digests.",
+      "subjectKinds": [
+        "device",
+        "server",
+        "hsm",
+        "voting_machine",
+        "iot",
+        "sensor"
+      ],
+      "kinds": [
+        "build",
+        "attestation",
+        "firmware",
+        "seal",
+        "custody",
+        "vulnerability",
+        "decommission"
+      ]
+    },
+    {
+      "name": "estate",
+      "status": "proposal",
+      "summary": "An estate, trust or family archive record. Links to property, valuable and creative records through core/link, and uses confidential marks so each beneficiary only receives what applies to them.",
+      "subjectKinds": [
+        "estate",
+        "trust",
+        "archive",
+        "heirloom_collection"
+      ],
+      "kinds": [
+        "instrument",
+        "fiduciary",
+        "inventory",
+        "witness",
+        "probate",
+        "distribution",
+        "closure"
+      ]
+    }
+  ],
+  "roles": {
+    "vet": [
+      "animal:core/identifier",
+      "animal:animal/identity",
+      "animal:animal/health",
+      "animal:animal/reproduction",
+      "animal:animal/welfare",
+      "animal:animal/death"
+    ],
+    "registry": [
+      "animal:core/identifier",
+      "animal:animal/identity",
+      "animal:animal/parentage",
+      "animal:animal/custody",
+      "property:core/identifier",
+      "property:property/location",
+      "property:property/transfer",
+      "property:property/encumbrance",
+      "machinery:core/identifier",
+      "machinery:machinery/transfer",
+      "machinery:machinery/encumbrance",
+      "valuable:core/identifier",
+      "valuable:valuable/provenance",
+      "valuable:valuable/encumbrance",
+      "valuable:valuable/loss",
+      "education:core/identifier",
+      "education:education/credential",
+      "education:education/license",
+      "research:core/identifier",
+      "research:research/preregistration",
+      "research:research/publication",
+      "creative:core/identifier",
+      "creative:creative/rights",
+      "creative:creative/attribution",
+      "supply:core/identifier",
+      "supply:supply/origin",
+      "supply:supply/recall",
+      "infrastructure:core/identifier",
+      "infrastructure:infrastructure/permit",
+      "health:health/directive",
+      "environment:core/identifier",
+      "environment:environment/issuance",
+      "environment:environment/retirement",
+      "environment:environment/restriction",
+      "organization:core/identifier",
+      "organization:organization/formation",
+      "organization:organization/filing",
+      "estate:estate/instrument"
+    ],
+    "laboratory": [
+      "animal:animal/parentage",
+      "animal:animal/genetic",
+      "property:property/disclosure",
+      "machinery:machinery/calibration",
+      "valuable:valuable/authentication",
+      "research:research/artifact",
+      "research:research/replication",
+      "supply:supply/testing",
+      "health:health/observation",
+      "ai:ai/evaluation",
+      "environment:environment/baseline",
+      "environment:environment/audit",
+      "media:media/verification",
+      "hardware:hardware/attestation"
+    ],
+    "authority": [
+      "animal:core/identifier",
+      "animal:animal/identity",
+      "animal:animal/welfare",
+      "animal:animal/custody",
+      "animal:animal/death",
+      "property:core/identifier",
+      "property:property/location",
+      "property:property/description",
+      "property:property/work",
+      "property:property/permit",
+      "property:property/inspection",
+      "property:property/disclosure",
+      "machinery:core/identifier",
+      "machinery:machinery/inspection",
+      "machinery:machinery/modification",
+      "machinery:machinery/incident",
+      "machinery:machinery/retirement",
+      "valuable:core/identifier",
+      "valuable:valuable/encumbrance",
+      "valuable:valuable/loss",
+      "education:core/identifier",
+      "education:education/credential",
+      "education:education/license",
+      "research:research/ethics",
+      "curriculum:curriculum/accreditation",
+      "supply:core/identifier",
+      "supply:supply/certification",
+      "supply:supply/recall",
+      "infrastructure:core/identifier",
+      "infrastructure:infrastructure/inspection",
+      "infrastructure:infrastructure/permit",
+      "infrastructure:infrastructure/incident",
+      "infrastructure:infrastructure/decommissioning",
+      "health:health/immunization",
+      "ai:ai/compliance",
+      "ai:ai/incident",
+      "environment:environment/restriction",
+      "logbook:logbook/checkride",
+      "organization:organization/formation",
+      "organization:organization/filing",
+      "organization:organization/dissolution",
+      "hardware:hardware/attestation",
+      "hardware:hardware/vulnerability"
+    ],
+    "inspector": [
+      "property:property/description",
+      "property:property/work",
+      "property:property/inspection",
+      "property:property/disclosure",
+      "machinery:machinery/specification",
+      "machinery:machinery/service",
+      "machinery:machinery/inspection",
+      "machinery:machinery/incident",
+      "infrastructure:infrastructure/inspection",
+      "infrastructure:infrastructure/commissioning",
+      "infrastructure:infrastructure/incident",
+      "supply:supply/origin",
+      "supply:supply/processing"
+    ],
+    "surveyor": [
+      "property:core/identifier",
+      "property:property/location",
+      "property:property/description"
+    ],
+    "court": [
+      "case:core/identifier",
+      "case:case/caption",
+      "case:case/participant",
+      "case:case/filing",
+      "case:case/hearing",
+      "case:case/outcome",
+      "estate:estate/probate",
+      "estate:estate/closure"
+    ],
+    "manufacturer": [
+      "machinery:core/identifier",
+      "machinery:machinery/specification",
+      "machinery:machinery/modification",
+      "valuable:core/identifier",
+      "valuable:valuable/description",
+      "valuable:valuable/creation",
+      "valuable:valuable/service",
+      "supply:core/identifier",
+      "supply:supply/origin",
+      "supply:supply/specification",
+      "supply:supply/processing",
+      "creative:creative/edition",
+      "ai:core/identifier",
+      "ai:ai/model_card",
+      "ai:ai/lineage",
+      "ai:ai/training",
+      "ai:ai/deprecation",
+      "hardware:core/identifier",
+      "hardware:hardware/build",
+      "hardware:hardware/firmware",
+      "hardware:hardware/vulnerability"
+    ],
+    "authenticator": [
+      "valuable:core/identifier",
+      "valuable:valuable/description",
+      "valuable:valuable/creation",
+      "valuable:valuable/authentication",
+      "valuable:valuable/condition",
+      "creative:core/identifier",
+      "creative:creative/work",
+      "creative:creative/attribution"
+    ],
+    "appraiser": [
+      "valuable:valuable/condition",
+      "valuable:valuable/valuation"
+    ],
+    "institution": [
+      "education:core/identifier",
+      "education:education/enrollment",
+      "education:education/coursework",
+      "education:education/credential",
+      "education:education/experience",
+      "education:education/work",
+      "education:education/honor",
+      "education:education/standing",
+      "research:core/identifier",
+      "research:research/preregistration",
+      "research:research/ethics",
+      "research:research/funding",
+      "research:research/contributor",
+      "research:research/artifact",
+      "research:research/correction",
+      "curriculum:core/identifier",
+      "curriculum:curriculum/overview",
+      "curriculum:curriculum/outcome",
+      "curriculum:curriculum/module",
+      "curriculum:curriculum/material",
+      "curriculum:curriculum/assessment",
+      "curriculum:curriculum/alignment",
+      "curriculum:curriculum/revision",
+      "curriculum:curriculum/retirement",
+      "creative:creative/exhibition",
+      "creative:creative/attribution"
+    ],
+    "examiner": [
+      "education:core/identifier",
+      "education:education/assessment",
+      "education:education/credential",
+      "education:education/license",
+      "logbook:logbook/checkride",
+      "logbook:logbook/signoff"
+    ],
+    "publisher": [
+      "research:core/identifier",
+      "research:research/review",
+      "research:research/publication",
+      "research:research/correction",
+      "creative:core/identifier",
+      "creative:creative/release",
+      "creative:creative/rights",
+      "media:core/identifier",
+      "media:media/publication",
+      "media:media/correction"
+    ],
+    "ethics_board": [
+      "research:research/ethics"
+    ],
+    "accreditor": [
+      "curriculum:core/identifier",
+      "curriculum:curriculum/accreditation",
+      "curriculum:curriculum/alignment"
+    ],
+    "certifier": [
+      "supply:core/identifier",
+      "supply:supply/certification",
+      "supply:supply/origin"
+    ],
+    "engineer": [
+      "infrastructure:infrastructure/design",
+      "infrastructure:infrastructure/commissioning",
+      "infrastructure:infrastructure/load_rating",
+      "infrastructure:infrastructure/inspection",
+      "infrastructure:infrastructure/decommissioning"
+    ],
+    "clinician": [
+      "health:health/condition",
+      "health:health/allergy",
+      "health:health/immunization",
+      "health:health/medication",
+      "health:health/procedure",
+      "health:health/observation",
+      "health:health/encounter",
+      "health:health/care_plan"
+    ],
+    "auditor": [
+      "ai:ai/evaluation",
+      "ai:ai/compliance",
+      "environment:environment/audit",
+      "organization:organization/audit",
+      "hardware:hardware/attestation"
+    ],
+    "fact_checker": [
+      "media:media/verification",
+      "media:media/fact_check"
+    ],
+    "notary": [
+      "estate:estate/witness",
+      "estate:estate/instrument"
+    ]
+  },
+  "authorityPartyFields": {
+    "valuable/creation": "maker",
+    "education/enrollment": "institution",
+    "education/coursework": "institution",
+    "education/credential": "issuer",
+    "education/assessment": "body",
+    "education/license": "issuer",
+    "education/work": "institution",
+    "education/honor": "issuer",
+    "education/standing": "institution",
+    "research/ethics": "board",
+    "research/publication": "publisher",
+    "research/correction": "issuer",
+    "curriculum/overview": "provider",
+    "curriculum/accreditation": "body",
+    "supply/certification": "body",
+    "infrastructure/design": "engineer",
+    "ai/model_card": "developer",
+    "ai/compliance": "body",
+    "environment/issuance": "registry",
+    "environment/audit": "body",
+    "media/publication": "publisher",
+    "logbook/signoff": "instructor",
+    "logbook/checkride": "examiner",
+    "organization/audit": "auditor",
+    "estate/witness": "witness"
+  },
+  "nonSchemaRules": [
+    {
+      "where": "`occurredOn`, `bornOn` and other partial dates",
+      "rule": "A full date must be a real one. `2026-02-30` fits the pattern but isn't a day."
+    },
+    {
+      "where": "Every text field",
+      "rule": "Spaces at the ends are dropped first, so text of only spaces is empty. Lengths are counted in UTF-16 units, so an emoji counts as two or more."
+    },
+    {
+      "where": "`animal/identity`",
+      "rule": "Must state at least one of its own fields."
+    },
+    {
+      "where": "`animal/parentage`",
+      "rule": "Must have at least one of `parentId`, `parentIdentifier` and `parentName`."
+    },
+    {
+      "where": "`property/description`",
+      "rule": "Must state at least one of its own fields."
+    },
+    {
+      "where": "`case/custody`",
+      "rule": "`to` is required when `action` is `transferred` or `checked_out`, and `note` when it is `correction`."
+    },
+    {
+      "where": "`machinery/specification`",
+      "rule": "Must state at least one of its own fields."
+    },
+    {
+      "where": "`valuable/description`",
+      "rule": "Must state at least one of its own fields."
+    },
+    {
+      "where": "`valuable/creation`",
+      "rule": "Must state at least one of its own fields."
+    },
+    {
+      "where": "`core/genesis`",
+      "rule": "`vocabulary` and `subjectKind` must be a valid pair in `vocabularies.json` for known vocabularies."
+    },
+    {
+      "where": "`core/checkpoint`",
+      "rule": "`previousCheckpoint` is required when `sequence` is greater than 1; a reader checks `statementCount` and `digestsHash` against the signer's statements present plus `withheld`."
+    },
+    {
+      "where": "`curriculum/overview`",
+      "rule": "Must state at least one of its own fields."
+    },
+    {
+      "where": "`creative/work`",
+      "rule": "Must state at least one of its own fields."
+    },
+    {
+      "where": "`supply/specification`",
+      "rule": "Must state at least one of its own fields."
+    },
+    {
+      "where": "`infrastructure/design`",
+      "rule": "Must state at least one of its own fields."
+    },
+    {
+      "where": "`ai/model_card`",
+      "rule": "Must state at least one of its own fields."
+    },
+    {
+      "where": "`environment/site`",
+      "rule": "Must state at least one of its own fields."
+    },
+    {
+      "where": "`logbook/profile`",
+      "rule": "Must state at least one of its own fields."
+    },
+    {
+      "where": "`organization/formation`",
+      "rule": "Must state at least one of its own fields."
+    },
+    {
+      "where": "`hardware/build`",
+      "rule": "Must state at least one of its own fields."
+    }
+  ],
+  "display": {
+    "core/genesis": {
+      "label": "Record started",
+      "categoryField": "vocabulary",
+      "statusField": "subjectKind"
+    },
+    "core/identifier": {
+      "label": "Identifier",
+      "categoryField": "identifier.scheme",
+      "titleField": "identifier.value",
+      "statusField": "status"
+    },
+    "core/measurement": {
+      "label": "Measurement",
+      "titleField": "quantity",
+      "summaryField": "value"
+    },
+    "core/party": {
+      "label": "Party",
+      "titleField": "name",
+      "categoryField": "capacity"
+    },
+    "core/link": {
+      "label": "Link",
+      "categoryField": "relation",
+      "titleField": "record"
+    },
+    "core/endorsement": {
+      "label": "Endorsement",
+      "statusField": "verdict",
+      "titleField": "statement"
+    },
+    "core/retraction": {
+      "label": "Retraction",
+      "titleField": "statement"
+    },
+    "core/checkpoint": {
+      "label": "Checkpoint",
+      "titleField": "sequence",
+      "summaryField": "statementCount"
+    },
+    "animal/identity": {
+      "label": "Identity",
+      "titleField": "callName",
+      "categoryField": "scientificName",
+      "summaryField": "markings"
+    },
+    "animal/parentage": {
+      "label": "Parentage",
+      "categoryField": "role",
+      "titleField": "parentName"
+    },
+    "animal/health": {
+      "label": "Health",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "result"
+    },
+    "animal/genetic": {
+      "label": "Genetic test",
+      "titleField": "test",
+      "summaryField": "result"
+    },
+    "animal/care": {
+      "label": "Care",
+      "categoryField": "category",
+      "titleField": "title"
+    },
+    "animal/welfare": {
+      "label": "Welfare",
+      "titleField": "framework",
+      "summaryField": "result"
+    },
+    "animal/reproduction": {
+      "label": "Reproduction",
+      "categoryField": "event"
+    },
+    "animal/custody": {
+      "label": "Custody",
+      "categoryField": "event"
+    },
+    "animal/death": {
+      "label": "Death",
+      "categoryField": "manner",
+      "summaryField": "cause"
+    },
+    "property/location": {
+      "label": "Location",
+      "titleField": "street",
+      "summaryField": "city"
+    },
+    "property/description": {
+      "label": "Description",
+      "categoryField": "use",
+      "titleField": "type",
+      "summaryField": "summary"
+    },
+    "property/work": {
+      "label": "Work",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "status"
+    },
+    "property/permit": {
+      "label": "Permit",
+      "titleField": "title",
+      "statusField": "status"
+    },
+    "property/inspection": {
+      "label": "Inspection",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "result"
+    },
+    "property/disclosure": {
+      "label": "Disclosure",
+      "categoryField": "subject",
+      "statusField": "answer",
+      "summaryField": "details"
+    },
+    "property/transfer": {
+      "label": "Transfer",
+      "categoryField": "event"
+    },
+    "property/encumbrance": {
+      "label": "Encumbrance",
+      "categoryField": "type",
+      "titleField": "title",
+      "statusField": "status"
+    },
+    "property/occupancy": {
+      "label": "Occupancy",
+      "statusField": "status"
+    },
+    "case/caption": {
+      "label": "Caption",
+      "titleField": "title",
+      "categoryField": "type",
+      "summaryField": "court"
+    },
+    "case/participant": {
+      "label": "Participant",
+      "categoryField": "role",
+      "statusField": "event"
+    },
+    "case/filing": {
+      "label": "Filing",
+      "categoryField": "category",
+      "titleField": "title"
+    },
+    "case/hearing": {
+      "label": "Hearing",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "status"
+    },
+    "case/evidence": {
+      "label": "Evidence",
+      "categoryField": "type",
+      "titleField": "title",
+      "summaryField": "description"
+    },
+    "case/custody": {
+      "label": "Chain of custody",
+      "statusField": "action",
+      "summaryField": "location"
+    },
+    "case/check": {
+      "label": "File check",
+      "titleField": "statement",
+      "statusField": "isMatch"
+    },
+    "case/event": {
+      "label": "Event",
+      "titleField": "title",
+      "summaryField": "description"
+    },
+    "case/outcome": {
+      "label": "Outcome",
+      "categoryField": "category",
+      "titleField": "title"
+    },
+    "machinery/specification": {
+      "label": "Specification",
+      "categoryField": "category",
+      "titleField": "model",
+      "summaryField": "summary"
+    },
+    "machinery/service": {
+      "label": "Service",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "status"
+    },
+    "machinery/calibration": {
+      "label": "Calibration",
+      "titleField": "title",
+      "statusField": "result",
+      "summaryField": "details"
+    },
+    "machinery/inspection": {
+      "label": "Inspection",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "result"
+    },
+    "machinery/modification": {
+      "label": "Modification",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "status"
+    },
+    "machinery/incident": {
+      "label": "Incident",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "severity",
+      "summaryField": "details"
+    },
+    "machinery/transfer": {
+      "label": "Transfer",
+      "categoryField": "event"
+    },
+    "machinery/encumbrance": {
+      "label": "Encumbrance",
+      "categoryField": "type",
+      "titleField": "title",
+      "statusField": "status"
+    },
+    "machinery/retirement": {
+      "label": "Retirement",
+      "statusField": "reason",
+      "summaryField": "details"
+    },
+    "valuable/description": {
+      "label": "Description",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "summary"
+    },
+    "valuable/creation": {
+      "label": "Creation",
+      "titleField": "origin",
+      "categoryField": "style"
+    },
+    "valuable/authentication": {
+      "label": "Authentication",
+      "categoryField": "category",
+      "statusField": "verdict",
+      "summaryField": "result"
+    },
+    "valuable/condition": {
+      "label": "Condition",
+      "statusField": "grade",
+      "summaryField": "summary"
+    },
+    "valuable/service": {
+      "label": "Service",
+      "categoryField": "category",
+      "titleField": "title"
+    },
+    "valuable/provenance": {
+      "label": "Provenance",
+      "categoryField": "event",
+      "titleField": "venue"
+    },
+    "valuable/disclosure": {
+      "label": "Disclosure",
+      "categoryField": "subject",
+      "statusField": "answer",
+      "summaryField": "details"
+    },
+    "valuable/encumbrance": {
+      "label": "Encumbrance",
+      "categoryField": "type",
+      "titleField": "title",
+      "statusField": "status"
+    },
+    "valuable/valuation": {
+      "label": "Valuation",
+      "categoryField": "basis",
+      "titleField": "amount",
+      "summaryField": "currency"
+    },
+    "valuable/loss": {
+      "label": "Loss",
+      "statusField": "event",
+      "summaryField": "details"
+    },
+    "education/enrollment": {
+      "label": "Enrollment",
+      "titleField": "program",
+      "categoryField": "level",
+      "statusField": "event"
+    },
+    "education/coursework": {
+      "label": "Coursework",
+      "titleField": "title",
+      "categoryField": "code",
+      "statusField": "status",
+      "summaryField": "grade"
+    },
+    "education/credential": {
+      "label": "Credential",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "honors"
+    },
+    "education/assessment": {
+      "label": "Assessment",
+      "titleField": "title",
+      "statusField": "outcome",
+      "summaryField": "score"
+    },
+    "education/license": {
+      "label": "License",
+      "titleField": "title",
+      "statusField": "status",
+      "summaryField": "jurisdiction"
+    },
+    "education/experience": {
+      "label": "Experience",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "hours"
+    },
+    "education/work": {
+      "label": "Academic work",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "summary"
+    },
+    "education/honor": {
+      "label": "Honor",
+      "titleField": "title",
+      "summaryField": "details"
+    },
+    "education/standing": {
+      "label": "Standing",
+      "statusField": "status",
+      "titleField": "term",
+      "summaryField": "details"
+    },
+    "research/preregistration": {
+      "label": "Pre-registration",
+      "titleField": "title",
+      "categoryField": "design",
+      "summaryField": "hypotheses"
+    },
+    "research/ethics": {
+      "label": "Ethics approval",
+      "titleField": "protocol",
+      "statusField": "decision",
+      "summaryField": "details"
+    },
+    "research/funding": {
+      "label": "Funding",
+      "titleField": "title",
+      "categoryField": "disclosure"
+    },
+    "research/contributor": {
+      "label": "Contributor",
+      "categoryField": "role",
+      "statusField": "event"
+    },
+    "research/artifact": {
+      "label": "Research artifact",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "license"
+    },
+    "research/review": {
+      "label": "Peer review",
+      "categoryField": "category",
+      "statusField": "recommendation",
+      "summaryField": "summary"
+    },
+    "research/publication": {
+      "label": "Publication",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "venue"
+    },
+    "research/replication": {
+      "label": "Replication",
+      "categoryField": "type",
+      "statusField": "outcome",
+      "summaryField": "summary"
+    },
+    "research/correction": {
+      "label": "Editorial notice",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "details"
+    },
+    "curriculum/overview": {
+      "label": "Overview",
+      "titleField": "title",
+      "categoryField": "level",
+      "summaryField": "summary"
+    },
+    "curriculum/outcome": {
+      "label": "Learning outcome",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "description"
+    },
+    "curriculum/module": {
+      "label": "Module",
+      "categoryField": "code",
+      "titleField": "title",
+      "summaryField": "summary"
+    },
+    "curriculum/material": {
+      "label": "Learning material",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "license"
+    },
+    "curriculum/assessment": {
+      "label": "Assessment design",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "criteria"
+    },
+    "curriculum/accreditation": {
+      "label": "Accreditation",
+      "titleField": "standard",
+      "statusField": "status",
+      "summaryField": "details"
+    },
+    "curriculum/alignment": {
+      "label": "Framework alignment",
+      "titleField": "framework",
+      "categoryField": "relation",
+      "summaryField": "target"
+    },
+    "curriculum/revision": {
+      "label": "Revision",
+      "titleField": "version",
+      "summaryField": "summary"
+    },
+    "curriculum/retirement": {
+      "label": "Retirement",
+      "statusField": "reason",
+      "summaryField": "details"
+    },
+    "creative/work": {
+      "label": "Creative work",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "medium"
+    },
+    "creative/contributor": {
+      "label": "Contributor",
+      "categoryField": "role",
+      "statusField": "event"
+    },
+    "creative/edition": {
+      "label": "Edition",
+      "titleField": "label",
+      "summaryField": "details"
+    },
+    "creative/rights": {
+      "label": "Rights and license",
+      "categoryField": "category",
+      "titleField": "license",
+      "summaryField": "terms"
+    },
+    "creative/release": {
+      "label": "Release",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "venue"
+    },
+    "creative/exhibition": {
+      "label": "Exhibition",
+      "titleField": "title",
+      "summaryField": "venue"
+    },
+    "creative/attribution": {
+      "label": "Attribution",
+      "categoryField": "category",
+      "statusField": "verdict",
+      "summaryField": "result"
+    },
+    "creative/derivative": {
+      "label": "Derivative work",
+      "categoryField": "relation",
+      "summaryField": "details"
+    },
+    "supply/origin": {
+      "label": "Origin",
+      "titleField": "region",
+      "categoryField": "country",
+      "summaryField": "details"
+    },
+    "supply/specification": {
+      "label": "Product specification",
+      "categoryField": "category",
+      "titleField": "name",
+      "summaryField": "summary"
+    },
+    "supply/processing": {
+      "label": "Processing",
+      "categoryField": "step",
+      "titleField": "title",
+      "summaryField": "details"
+    },
+    "supply/testing": {
+      "label": "Lab testing",
+      "titleField": "test",
+      "statusField": "result",
+      "summaryField": "details"
+    },
+    "supply/certification": {
+      "label": "Certification",
+      "titleField": "scheme",
+      "statusField": "status",
+      "summaryField": "details"
+    },
+    "supply/custody": {
+      "label": "Supply custody",
+      "categoryField": "event",
+      "summaryField": "location"
+    },
+    "supply/recall": {
+      "label": "Recall",
+      "statusField": "status",
+      "titleField": "reason",
+      "summaryField": "details"
+    },
+    "supply/disclosure": {
+      "label": "Supply disclosure",
+      "categoryField": "subject",
+      "statusField": "answer",
+      "summaryField": "details"
+    },
+    "infrastructure/design": {
+      "label": "Design",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "summary"
+    },
+    "infrastructure/commissioning": {
+      "label": "Commissioning",
+      "statusField": "result",
+      "titleField": "title",
+      "summaryField": "details"
+    },
+    "infrastructure/inspection": {
+      "label": "Inspection",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "condition",
+      "summaryField": "result"
+    },
+    "infrastructure/load_rating": {
+      "label": "Load rating",
+      "titleField": "rating",
+      "statusField": "status",
+      "summaryField": "details"
+    },
+    "infrastructure/maintenance": {
+      "label": "Maintenance",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "status"
+    },
+    "infrastructure/incident": {
+      "label": "Incident",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "severity",
+      "summaryField": "details"
+    },
+    "infrastructure/permit": {
+      "label": "Operating permit",
+      "titleField": "title",
+      "statusField": "status"
+    },
+    "infrastructure/decommissioning": {
+      "label": "Decommissioning",
+      "statusField": "reason",
+      "summaryField": "details"
+    },
+    "health/condition": {
+      "label": "Condition",
+      "titleField": "title",
+      "statusField": "clinicalStatus",
+      "summaryField": "severity"
+    },
+    "health/allergy": {
+      "label": "Allergy",
+      "titleField": "substance",
+      "statusField": "criticality",
+      "summaryField": "reaction"
+    },
+    "health/immunization": {
+      "label": "Immunization",
+      "titleField": "vaccine",
+      "statusField": "status",
+      "summaryField": "lot"
+    },
+    "health/medication": {
+      "label": "Medication",
+      "titleField": "name",
+      "statusField": "status",
+      "summaryField": "dosage"
+    },
+    "health/procedure": {
+      "label": "Procedure",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "status",
+      "summaryField": "outcome"
+    },
+    "health/observation": {
+      "label": "Clinical observation",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "result"
+    },
+    "health/encounter": {
+      "label": "Encounter",
+      "categoryField": "category",
+      "titleField": "reason",
+      "summaryField": "summary"
+    },
+    "health/care_plan": {
+      "label": "Care plan",
+      "titleField": "title",
+      "statusField": "status",
+      "summaryField": "details"
+    },
+    "health/directive": {
+      "label": "Advance directive",
+      "categoryField": "category",
+      "statusField": "status",
+      "summaryField": "summary"
+    },
+    "ai/model_card": {
+      "label": "Model card",
+      "categoryField": "category",
+      "titleField": "name",
+      "summaryField": "summary"
+    },
+    "ai/lineage": {
+      "label": "Model lineage",
+      "categoryField": "relation",
+      "summaryField": "details"
+    },
+    "ai/training": {
+      "label": "Training stage",
+      "categoryField": "stage",
+      "titleField": "title",
+      "summaryField": "summary"
+    },
+    "ai/evaluation": {
+      "label": "Evaluation",
+      "categoryField": "category",
+      "titleField": "benchmark",
+      "statusField": "outcome",
+      "summaryField": "result"
+    },
+    "ai/compliance": {
+      "label": "Compliance",
+      "titleField": "framework",
+      "statusField": "status",
+      "summaryField": "riskClass"
+    },
+    "ai/incident": {
+      "label": "AI incident",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "severity",
+      "summaryField": "details"
+    },
+    "ai/disclosure": {
+      "label": "AI disclosure",
+      "categoryField": "subject",
+      "statusField": "answer",
+      "summaryField": "details"
+    },
+    "ai/deprecation": {
+      "label": "Deprecation",
+      "statusField": "reason",
+      "summaryField": "details"
+    },
+    "environment/site": {
+      "label": "Site",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "region"
+    },
+    "environment/baseline": {
+      "label": "Baseline",
+      "titleField": "title",
+      "categoryField": "standard",
+      "summaryField": "result"
+    },
+    "environment/issuance": {
+      "label": "Credit issuance",
+      "titleField": "standard",
+      "summaryField": "quantity"
+    },
+    "environment/audit": {
+      "label": "MRV audit",
+      "categoryField": "category",
+      "statusField": "verdict",
+      "summaryField": "result"
+    },
+    "environment/stewardship": {
+      "label": "Stewardship action",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "status"
+    },
+    "environment/reversal": {
+      "label": "Reversal",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "severity",
+      "summaryField": "details"
+    },
+    "environment/retirement": {
+      "label": "Credit retirement",
+      "titleField": "reason",
+      "summaryField": "quantity"
+    },
+    "environment/restriction": {
+      "label": "Land restriction",
+      "categoryField": "type",
+      "titleField": "title",
+      "statusField": "status"
+    },
+    "media/capture": {
+      "label": "Capture",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "location"
+    },
+    "media/source": {
+      "label": "Source record",
+      "categoryField": "category",
+      "summaryField": "summary"
+    },
+    "media/verification": {
+      "label": "Verification",
+      "categoryField": "category",
+      "statusField": "verdict",
+      "summaryField": "result"
+    },
+    "media/fact_check": {
+      "label": "Fact check",
+      "titleField": "claim",
+      "statusField": "verdict",
+      "summaryField": "summary"
+    },
+    "media/publication": {
+      "label": "Publication",
+      "titleField": "title",
+      "summaryField": "outlet"
+    },
+    "media/correction": {
+      "label": "Correction",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "details"
+    },
+    "media/custody": {
+      "label": "Media custody",
+      "categoryField": "event",
+      "summaryField": "location"
+    },
+    "logbook/profile": {
+      "label": "Logbook profile",
+      "categoryField": "category",
+      "titleField": "profession",
+      "summaryField": "summary"
+    },
+    "logbook/entry": {
+      "label": "Log entry",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "hours"
+    },
+    "logbook/signoff": {
+      "label": "Endorsement sign-off",
+      "categoryField": "category",
+      "titleField": "title"
+    },
+    "logbook/checkride": {
+      "label": "Proficiency check",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "outcome"
+    },
+    "logbook/currency": {
+      "label": "Currency",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "status"
+    },
+    "logbook/incident": {
+      "label": "Operational incident",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "severity",
+      "summaryField": "details"
+    },
+    "logbook/summary": {
+      "label": "Milestone summary",
+      "titleField": "period",
+      "summaryField": "totalHours"
+    },
+    "organization/formation": {
+      "label": "Formation",
+      "categoryField": "legalForm",
+      "titleField": "jurisdiction",
+      "summaryField": "summary"
+    },
+    "organization/governance": {
+      "label": "Governance document",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "status"
+    },
+    "organization/resolution": {
+      "label": "Resolution",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "outcome"
+    },
+    "organization/officer": {
+      "label": "Officer or director",
+      "categoryField": "role",
+      "statusField": "event"
+    },
+    "organization/audit": {
+      "label": "Independent audit",
+      "categoryField": "category",
+      "titleField": "standard",
+      "statusField": "opinion"
+    },
+    "organization/filing": {
+      "label": "Statutory filing",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "status"
+    },
+    "organization/dissolution": {
+      "label": "Dissolution",
+      "statusField": "reason",
+      "summaryField": "details"
+    },
+    "hardware/build": {
+      "label": "Hardware build",
+      "categoryField": "category",
+      "titleField": "model",
+      "summaryField": "summary"
+    },
+    "hardware/attestation": {
+      "label": "Hardware attestation",
+      "categoryField": "category",
+      "statusField": "verdict",
+      "summaryField": "details"
+    },
+    "hardware/firmware": {
+      "label": "Firmware",
+      "titleField": "version",
+      "statusField": "status",
+      "summaryField": "imageSha256"
+    },
+    "hardware/seal": {
+      "label": "Tamper seal",
+      "statusField": "action",
+      "titleField": "sealId",
+      "summaryField": "location"
+    },
+    "hardware/custody": {
+      "label": "Hardware custody",
+      "categoryField": "event",
+      "summaryField": "location"
+    },
+    "hardware/vulnerability": {
+      "label": "Vulnerability",
+      "titleField": "mitigation",
+      "statusField": "status",
+      "categoryField": "severity"
+    },
+    "hardware/decommission": {
+      "label": "Decommission",
+      "statusField": "method",
+      "summaryField": "details"
+    },
+    "estate/instrument": {
+      "label": "Estate instrument",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "status"
+    },
+    "estate/fiduciary": {
+      "label": "Fiduciary",
+      "categoryField": "role",
+      "statusField": "event"
+    },
+    "estate/inventory": {
+      "label": "Estate inventory",
+      "categoryField": "category",
+      "titleField": "title",
+      "summaryField": "summary"
+    },
+    "estate/witness": {
+      "label": "Execution witness",
+      "categoryField": "category",
+      "summaryField": "jurisdiction"
+    },
+    "estate/probate": {
+      "label": "Probate milestone",
+      "categoryField": "category",
+      "titleField": "title",
+      "statusField": "status"
+    },
+    "estate/distribution": {
+      "label": "Distribution",
+      "categoryField": "event",
+      "summaryField": "description"
+    },
+    "estate/closure": {
+      "label": "Estate closure",
+      "statusField": "outcome",
+      "summaryField": "details"
+    }
+  }
+}

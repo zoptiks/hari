@@ -17,7 +17,13 @@
     },
     "method": {
       "type": "string",
-      "enum": ["observed", "reported", "device", "laboratory", "imported"],
+      "enum": [
+        "observed",
+        "reported",
+        "device",
+        "laboratory",
+        "imported"
+      ],
       "description": "How the signer came to know it."
     },
     "occurredOn": {
@@ -44,7 +50,11 @@
       "type": "array",
       "items": {
         "type": "string",
-        "enum": ["privileged", "confidential", "work_product"]
+        "enum": [
+          "privileged",
+          "confidential",
+          "work_product"
+        ]
       }
     },
     "attachments": {
@@ -56,9 +66,22 @@
         "$ref": "#/$defs/attachment"
       }
     },
+    "codes": {
+      "description": "Optional standardized classification codes (such as ISCED, GIA, UNSPSC or ISO codes) alongside the plain-language fields.",
+      "minItems": 1,
+      "maxItems": 20,
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/identifier"
+      }
+    },
     "role": {
       "type": "string",
-      "enum": ["dam", "sire", "parent"],
+      "enum": [
+        "dam",
+        "sire",
+        "parent"
+      ],
       "description": "Mother (dam), father (sire), or a parent whose sex isn't known."
     },
     "parentId": {
@@ -77,7 +100,12 @@
       "maxLength": 200
     }
   },
-  "required": ["nonce", "recordedAt", "method", "role"],
+  "required": [
+    "nonce",
+    "recordedAt",
+    "method",
+    "role"
+  ],
   "additionalProperties": false,
   "description": "Who one of its parents is. It names the parent in at least one way.",
   "$defs": {
@@ -101,7 +129,11 @@
           "description": "The file's name for people to read. It may be seen by anyone who gets this statement."
         }
       },
-      "required": ["sha256", "mediaType", "name"],
+      "required": [
+        "sha256",
+        "mediaType",
+        "name"
+      ],
       "additionalProperties": false,
       "description": "A file carried beside the record, such as a photo."
     },
@@ -127,7 +159,10 @@
           "maxLength": 200
         }
       },
-      "required": ["scheme", "value"],
+      "required": [
+        "scheme",
+        "value"
+      ],
       "additionalProperties": false,
       "description": "A number or code given by some outside system."
     }

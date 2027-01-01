@@ -1,0 +1,197 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "50876a4f81bf3171606dc55bdad3e69b",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "vocabulary": "health",
+          "subjectKind": "patient"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-patient",
+          "sig": "FYvD4iW5QSi0ivl40BW965MWAD10VrLmG9X+lj7z6DvkbRjWV/NmX5vf07RudBZPI+caClGDFdI7RUCmroTnAA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93",
+            "digest": {
+              "sha256": "8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/party/v0.1",
+        "predicate": {
+          "nonce": "341f3d93ec01d8e60f94f6cb680f6782",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "party": {
+            "id": "patient-1",
+            "kind": "person"
+          },
+          "name": "Sam Example",
+          "capacity": "patient"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-patient",
+          "sig": "TNg3aOOtKSNA2Vxl0flo6wSSwbNrfLx78RBvzoWoqJ1uyuA6g9cUtni3J6lEtrETanFI19lnyXZ4S3kFUrXWBQ=="
+        },
+        {
+          "keyid": "example-clinician",
+          "sig": "289+x+mvhpKFbCl5Xfo0tg+FOvQKaELZ8q1Wl2FEbHB3lHxncCvrBTAsQNQ/VOgq2JwrUsa4vGsdLBCsBLjtAw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93",
+            "digest": {
+              "sha256": "8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/health/allergy/v0.1",
+        "predicate": {
+          "nonce": "3a0679ae34526821bf6cfc0c61b57402",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "substance": "Penicillin",
+          "category": "medication",
+          "criticality": "high",
+          "reaction": "Generalized hives and wheezing",
+          "status": "active",
+          "codes": [
+            {
+              "scheme": "snomedct",
+              "value": "91936005"
+            }
+          ],
+          "holderCommitment": {
+            "alg": "sha256",
+            "value": "3f7948e518e1458b13a2d38d74f2a0621332c31221b66304b2e4752e24ef1b55"
+          }
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-clinician",
+          "sig": "iAnL/1rEauIUeVwyqiOiyHUMu2hjqwAOXyMjvNyyLDeHzPRv/NQZiHvLRNlCu/AZjP91X00iSBed6NfCsaJMDw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93",
+            "digest": {
+              "sha256": "8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/health/immunization/v0.1",
+        "predicate": {
+          "nonce": "2c0b763309b0acfea97bea3013746d7e",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-10-05",
+          "vaccine": "Tdap (tetanus, diphtheria, acellular pertussis)",
+          "status": "completed",
+          "lot": "TD-2026-44",
+          "nextDueOn": "2036-10",
+          "codes": [
+            {
+              "scheme": "cvx",
+              "value": "115"
+            }
+          ],
+          "holderCommitment": {
+            "alg": "sha256",
+            "value": "3f7948e518e1458b13a2d38d74f2a0621332c31221b66304b2e4752e24ef1b55"
+          },
+          "attachments": [
+            {
+              "sha256": "af5697bb2d2581a46f7ebd2eaef57834b451d26ad776112c02120764ac40eff0",
+              "mediaType": "text/plain",
+              "name": "immunization.txt"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-clinician",
+          "sig": "0KP3dJ6KXYB3upxuR8mwGLY6NAUacOJxyy51iP3Uxa2SMbjr7SZNph5R/jwrqXMskwKx3Ns0RlUdRmGVpJeABw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93",
+            "digest": {
+              "sha256": "8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/health/observation/v0.1",
+        "predicate": {
+          "nonce": "a21d02b2bb8e481ae57011c7384072ab",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "laboratory",
+          "occurredOn": "2026-10-06",
+          "category": "laboratory",
+          "title": "Hemoglobin A1c",
+          "result": "5.3 %",
+          "referenceRange": "4.0 - 5.6 %",
+          "interpretation": "normal",
+          "codes": [
+            {
+              "scheme": "loinc",
+              "value": "4548-4"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-clinlab",
+          "sig": "EEEFV5jJh+rEtgO8zrrmROEUxHt9bZ/Bgs4YCCq1aGhgMsnBT0p2bU8t8e5W8boroB1ilU/6kvAKq+WGQ/I5DA=="
+        }
+      ]
+    }
+  ],
+  "withheld": [
+    "1179330e56692f2de5e3fdc11891a21a781deb93dfa72acc7d7cc783a802542d"
+  ]
+}

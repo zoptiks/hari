@@ -1,0 +1,90 @@
+{
+  "id": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
+  "vocabulary": "valuable",
+  "withheld": 0,
+  "attachments": [
+    "920fa6a0e3776a431532306005a6fea0263172264bd706c29de233bb04a486d7"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
+      "level": 1,
+      "signedBy": [
+        "example-collector"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "valuable/description",
+      "digest": "5277e01c708320129c386f8abb2fbea453f8131b67cd4774b43a3a3fdece7133",
+      "level": 1,
+      "signedBy": [
+        "example-collector"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/identifier",
+      "digest": "4e7e66ce1624c4d3f9d91c2078184c071066cd68e530d04a5672b2c9038010c8",
+      "level": 3,
+      "signedBy": [
+        "example-gemlab"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "valuable/authentication",
+      "digest": "dd0e1fea9cc6033dbd33799b2a59e8f5312c929e8a16071a00d91a9a65c95432",
+      "level": 3,
+      "signedBy": [
+        "example-gemlab"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "valuable/disclosure",
+      "digest": "656485081ba6377e17d099c73b4056c85a9c508d7b89091c54a341e5f55b3e1a",
+      "level": 1,
+      "signedBy": [
+        "example-collector"
+      ],
+      "isDisputed": true,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/endorsement",
+      "digest": "051c77095156fc3ed6cb00a3e9f2f1bc114168bc0dad5c08851891037a4cacf4",
+      "level": 1,
+      "signedBy": [
+        "example-gemlab"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "valuable/valuation",
+      "digest": "4d117797a004d6608103bbfbe15cc4fdf987d28b3b974b08524d3a9a31c20387",
+      "level": 3,
+      "signedBy": [
+        "example-appraiser"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "valuable/provenance",
+      "digest": "26c78a6eaa242c63ec278ca42ce642edbb31f66a6e4af1564318e6bd08269bd4",
+      "level": 1,
+      "signedBy": [
+        "example-collector"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}
