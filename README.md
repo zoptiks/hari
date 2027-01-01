@@ -8,6 +8,9 @@ up, in a JSON file that people can read and any program can load.
 addresses inside the file. No released app uses it yet, and it has had no
 outside security review.
 
+**[hari.wiki](https://hari.wiki)** has the guides, a page for every kind of
+fact, and a page that opens a `.hari` file in your browser.
+
 ## Start here
 
 | Read                           | For                                               |
