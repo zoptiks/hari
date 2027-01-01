@@ -528,7 +528,7 @@ What a `.hari` file holds. [JSON Schema](schema/record/v0.1.json).
 
 ## What the JSON Schemas can't check
 
-A statement can fit its JSON Schema and still be refused. These rules are in the zod schemas only:
+A statement can fit its JSON Schema and still be refused. A reader checks these itself:
 
 | Where                                          | Rule                                                                                                                                           |
 | ---------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -539,7 +539,7 @@ A statement can fit its JSON Schema and still be refused. These rules are in the
 | `property/description`                         | Must state at least one of its own fields.                                                                                                     |
 | `case/custody`                                 | `to` is required when `action` is `transferred` or `checked_out`, and `note` when it is `correction`.                                          |
 
-These are about the record as a whole, and `readRecord` checks them:
+And these, about the record as a whole:
 
 - The record's `id` is the SHA-256 of the first statement in canonical form, and the first statement is `core/genesis`. No later one is.
 - Every other statement's `subject` is that `id`.
