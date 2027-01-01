@@ -1,0 +1,50 @@
+{
+  "id": "urn:hari:sha256:924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e",
+  "vocabulary": "organization",
+  "withheld": 0,
+  "attachments": [
+    "68963d577be30be7af0d7c38ae9d644c2a9677f93ddcd7f940098364d24e0ce8"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e",
+      "level": 1,
+      "signedBy": [
+        "example-coop"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "organization/formation",
+      "digest": "b9960291f14ea6c4f124eeb6cd2609a8ae3fab7c03b8e898a3376eb60ef8788e",
+      "level": 1,
+      "signedBy": [
+        "example-coop"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "organization/resolution",
+      "digest": "ead74e7e47b3e00a4535068803c4904352fe4083185a988052284e37d95c2d3e",
+      "level": 1,
+      "signedBy": [
+        "example-coop"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "organization/audit",
+      "digest": "fa07fe7d2f5f894c82713fae84b084d632404582b0579ce87c1438dce7f685dd",
+      "level": 3,
+      "signedBy": [
+        "example-cpa-auditor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

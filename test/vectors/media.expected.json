@@ -1,0 +1,50 @@
+{
+  "id": "urn:hari:sha256:bb335f2b81e3e9bd951613b19041bd2e0503caf2bf86dc64907eeaff955b947b",
+  "vocabulary": "media",
+  "withheld": 1,
+  "attachments": [
+    "4f937fd096e6f5432b4054cb7d99ecd582a9115e085ab899b706a4c5d3a36b86"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "bb335f2b81e3e9bd951613b19041bd2e0503caf2bf86dc64907eeaff955b947b",
+      "level": 1,
+      "signedBy": [
+        "example-newsroom"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "media/capture",
+      "digest": "ee06443a7b67348f66bccc4d449d99d2fd3c3b3687348abc57d4b7558b100287",
+      "level": 1,
+      "signedBy": [
+        "example-newsroom"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "media/verification",
+      "digest": "9f9baaac5a7d495f7662b80e8526bfb27b6073d4020b03992ab6ae9d7f51d48c",
+      "level": 3,
+      "signedBy": [
+        "example-factchecker"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "media/publication",
+      "digest": "6c5c441a785192f1058690464fafb2324bea184e8187b6731f69d352313aae13",
+      "level": 3,
+      "signedBy": [
+        "example-newsroom"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

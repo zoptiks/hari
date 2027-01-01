@@ -1,0 +1,197 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "0edc2349ba380f65c373985b9080c6f4",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "vocabulary": "hardware",
+          "subjectKind": "hsm"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-hw-vendor",
+          "sig": "zxTAb/hVZfRNT6Ttaiw27f6zKq7IP73BWwj5q8A6ovU3Oa/3i99tgki074upqmBATML6X916tHTKBEPLLR0/BA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525",
+            "digest": {
+              "sha256": "986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/hardware/build/v0.1",
+        "predicate": {
+          "nonce": "feaef82e0e9fdaaf1016cbc55076ad31",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "category": "hsm",
+          "make": "Example Crypto Hardware",
+          "model": "Vault-H3",
+          "revision": "Rev C",
+          "builtOn": "2026-02",
+          "originCountry": "US",
+          "sbomSha256": "236ce0a99ae35507a4f7079f337fc93f5a76c98f3573522ea13025002ac52d80",
+          "attachments": [
+            {
+              "sha256": "236ce0a99ae35507a4f7079f337fc93f5a76c98f3573522ea13025002ac52d80",
+              "mediaType": "application/json",
+              "name": "hbom.cdx.json"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-hw-vendor",
+          "sig": "TB5O/OGgCXVd8otFhW0R1n6Lf+7bG+GfFJL5CtiSusNDhu4G00y37DNhPTrhIND6WqJuDlVXIeF+Cx2fLJc2BQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525",
+            "digest": {
+              "sha256": "986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/hardware/attestation/v0.1",
+        "predicate": {
+          "nonce": "db6c5956fd2c1d67a181eb6157293ba3",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "laboratory",
+          "occurredOn": "2026-03-10",
+          "category": "hsm_fips",
+          "standard": "FIPS 140-3 Level 3",
+          "verdict": "verified"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-fips-lab",
+          "sig": "dnMuv5sHi6RIN4lCpT97eZiifK8Y1Dn66kgnwjJDi/FXLXPaK5zRt21NIgBSaUOGvvFt//Wxb2so9ywmgTDNBw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525",
+            "digest": {
+              "sha256": "986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/hardware/firmware/v0.1",
+        "predicate": {
+          "nonce": "fdaaaf7d42e7c34a89fc8e078059b92a",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-03-12",
+          "version": "2.4.1",
+          "imageSha256": "e8bdf1769cd501ce89bb4a38242c72c4d760581bb7bf29bc2e3ce5704e855122",
+          "signedByVendor": true,
+          "status": "verified"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-hw-vendor",
+          "sig": "zd+cC+Sl+rhuWB9rWcuAgk0qMlz/5KMt/YRPfEtcAPOwKFaQiUfWleaR+uEnzpKfMPpEaOjiqziUJfWo+z3+Dw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525",
+            "digest": {
+              "sha256": "986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/hardware/seal/v0.1",
+        "predicate": {
+          "nonce": "24c0e8186dec0865f1eee3b4e3ef3a72",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-03-15",
+          "action": "applied",
+          "sealId": "HSM-SEAL-9912",
+          "intact": true,
+          "location": "chassis-lid"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-hw-vendor",
+          "sig": "l4LnlInoZMhb0ZxsxIXq6ev5ndZ30G9E62gx9Wn69Seh2sTSsBhWKKCdVDoIkvmvNd6v31QssmvpTFIPX52SAA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525",
+            "digest": {
+              "sha256": "986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/hardware/vulnerability/v0.1",
+        "predicate": {
+          "nonce": "058804334f95d7fed6e27f825d557fc2",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-10-01",
+          "identifier": {
+            "scheme": "cve",
+            "value": "CVE-2026-00001"
+          },
+          "severity": "medium",
+          "status": "not_affected",
+          "mitigation": "Vault-H3 Rev C uses unaffected silicon stepping.",
+          "statusCheck": "https://security.example/advisories/CVE-2026-00001"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-hw-vendor",
+          "sig": "mCQA6K5kzjA1Syof3jI5y1XMW1w+MYO+ghG6J6PcQCiV00VwSJGYwhbTI6imqJ+fvjCCZ6nJmPd0oBAnOa0fAA=="
+        }
+      ]
+    }
+  ]
+}

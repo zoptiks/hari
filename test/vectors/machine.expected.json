@@ -1,0 +1,70 @@
+{
+  "id": "urn:hari:sha256:c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4",
+  "vocabulary": "machinery",
+  "withheld": 0,
+  "attachments": [
+    "a9d111e73ff3d1253e0ac5e0c29e1d8f45bad4f1a41f5097a3b975198b5e84a7"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4",
+      "level": 1,
+      "signedBy": [
+        "example-oem"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "machinery/specification",
+      "digest": "62b3b52116ac3450eecd4ad1ddf41c7e442647b9110183821744c5a6c72575ed",
+      "level": 3,
+      "signedBy": [
+        "example-oem"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/identifier",
+      "digest": "005e96f1c34650154c2b6ea881dd0d85bf11b21d8d55cc1615531b92b0673bd0",
+      "level": 3,
+      "signedBy": [
+        "example-oem"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/measurement",
+      "digest": "af83672a650a6489f8298c4c2838d57b8a0d0ee03a7865444bd87bfee4362a7b",
+      "level": 1,
+      "signedBy": [
+        "example-operator"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "machinery/service",
+      "digest": "7a1a9af33a5ca809b2167ce587e1039e35340e0273fff5434f45e36a24471355",
+      "level": 1,
+      "signedBy": [
+        "example-operator"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "machinery/calibration",
+      "digest": "285023437a87709f182310778a9d5cf8b210d61ffb346744b938836f81fd8f5f",
+      "level": 3,
+      "signedBy": [
+        "example-lab"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

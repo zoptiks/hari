@@ -1,0 +1,213 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "8772a9985baa2f1aaf62508e7027e675",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "vocabulary": "research",
+          "subjectKind": "study"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-researcher",
+          "sig": "AE0v3xmwSuJms/ww/wA0heAjXs7p86KsYnEbWTy+Q1wR6c21t/t+fm3vmnt2Zkkk+L8189Picf08opHm3FgGCg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac",
+            "digest": {
+              "sha256": "416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/research/preregistration/v0.1",
+        "predicate": {
+          "nonce": "0f8d59148f78869485fbd3fe32f0652f",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2025-09-01",
+          "title": "Low-carbon concrete curing under freeze-thaw cycles",
+          "design": "experimental",
+          "hypotheses": "Blended slag cement achieves >= 40 MPa after 50 freeze-thaw cycles.",
+          "registry": {
+            "scheme": "osf",
+            "value": "osf.io/ex901"
+          }
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-researcher",
+          "sig": "h0MiVcXB/E6cpNLf7tyhJZomIqyHo62d+eN83bpi2icFOU+/YsTRoOds3rj9/tJ1DiOtXgZfuy9tt6ZqcjjuAg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac",
+            "digest": {
+              "sha256": "416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/research/ethics/v0.1",
+        "predicate": {
+          "nonce": "321878974ba967890177d1a62b832151",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2025-09-15",
+          "board": {
+            "id": "example-irb",
+            "kind": "organization"
+          },
+          "decision": "exempt",
+          "protocol": "Materials testing — no human or animal subjects",
+          "identifier": {
+            "scheme": "irb",
+            "value": "IRB-2025-0112"
+          }
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-irb",
+          "sig": "IqMIN1vdpeh3433vYLWkHu26dakiFq298daXBSw+t2hVqBySk2dXujQv5uVeR6/poHSZlG/lmj93WLwFy6p1DQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac",
+            "digest": {
+              "sha256": "416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/research/artifact/v0.1",
+        "predicate": {
+          "nonce": "a69265087eddcbb3b14b69a0964df694",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-04-10",
+          "category": "dataset",
+          "title": "Freeze-thaw cylinder compression measurements",
+          "version": "1.0.0",
+          "license": "CC-BY-4.0",
+          "attachments": [
+            {
+              "sha256": "44bc407d91a754020e317034d25b4b9a132ea038a026b837c49df364d8322780",
+              "mediaType": "text/csv",
+              "name": "strength.csv"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-researcher",
+          "sig": "06OY7jAQoQnETBHLrnlyHMlRXj3fySyNI3j4IC0m3CHznMJAV16vJ27+bqbWFq3KiaFW8hgMAsAPscmY/MOwAA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac",
+            "digest": {
+              "sha256": "416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/research/publication/v0.1",
+        "predicate": {
+          "nonce": "91aaed3e901bbe8d7534f6f35ed2edb5",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-08-01",
+          "category": "journal_article",
+          "title": "Low-carbon concrete curing under freeze-thaw cycles",
+          "venue": "Journal of Example Materials",
+          "publisher": {
+            "id": "example-journal",
+            "kind": "organization"
+          },
+          "identifier": {
+            "scheme": "doi",
+            "value": "10.5555/jem.2026.0042"
+          },
+          "license": "CC-BY-4.0"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-journal",
+          "sig": "sq1HMgVsE3qqMX9YIEqPCV6Su1dVjt64VsB+shZUu/+WjF02jO/xUTO+W/iYC5NIbYfcUiJjVpuIVXHLU90sDA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac",
+            "digest": {
+              "sha256": "416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/research/replication/v0.1",
+        "predicate": {
+          "nonce": "8932dfef881571fec75ad4f8e8c5de1c",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "laboratory",
+          "occurredOn": "2026-11-20",
+          "type": "direct",
+          "outcome": "replicated",
+          "target": "5e040e0fee6b3119a0386e5edba92e823baf2e687adbf63950d60b757f6f0261",
+          "by": {
+            "id": "example-replicator",
+            "kind": "organization"
+          },
+          "summary": "Independent lab reproduced 42.8 MPa mean strength across 30 specimens."
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-replicator",
+          "sig": "bw7o6mB2xW/qKSB5Np6OZuM95Rf6wy4j6HSYrf7s1VZUd80ckLHx5IVm2Iei4KB4YYHeyYv3NEHnr6IARPouDw=="
+        }
+      ]
+    }
+  ]
+}

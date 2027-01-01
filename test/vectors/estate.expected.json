@@ -1,0 +1,58 @@
+{
+  "id": "urn:hari:sha256:38f2c675c3f753279175c0d79d7e6b7081b918c876898b7ce09c05b67bf3c0af",
+  "vocabulary": "estate",
+  "withheld": 0,
+  "attachments": [],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "38f2c675c3f753279175c0d79d7e6b7081b918c876898b7ce09c05b67bf3c0af",
+      "level": 1,
+      "signedBy": [
+        "example-executor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "estate/instrument",
+      "digest": "cb85936693cfc6ec7ea3b1c1a328b152156a5103a386ba32ae8874cc7078c2c3",
+      "level": 1,
+      "signedBy": [
+        "example-executor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "estate/witness",
+      "digest": "1a0f4ea73c46c321f89145c5b2c6494917c878897fe2d2a19fd07be0762091f0",
+      "level": 3,
+      "signedBy": [
+        "example-notary"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "estate/inventory",
+      "digest": "e197d43ae83e72ee0e7b24be35637ac9de7895d776852eb982ac995a87a21026",
+      "level": 1,
+      "signedBy": [
+        "example-executor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "estate/probate",
+      "digest": "fe02aa1ad3cd1203faeaadeae8bbb361506735827103e8453299805812a88cdf",
+      "level": 3,
+      "signedBy": [
+        "example-probate-court"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

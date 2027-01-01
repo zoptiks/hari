@@ -1,0 +1,60 @@
+{
+  "id": "urn:hari:sha256:ecd4f8166b3fc256e62eb2cfb01a8a110b1b2eddea00f10cc2220c1c0c00b8e6",
+  "vocabulary": "environment",
+  "withheld": 0,
+  "attachments": [
+    "10caa71652e9541b126b3eab8d4f59026cc839f520e68f0e9741f193501bc065"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "ecd4f8166b3fc256e62eb2cfb01a8a110b1b2eddea00f10cc2220c1c0c00b8e6",
+      "level": 1,
+      "signedBy": [
+        "example-env-steward"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "environment/site",
+      "digest": "e2849c1118a39bdd80a0101664427523fad43ed06e530f87a8bea34957d143a7",
+      "level": 1,
+      "signedBy": [
+        "example-env-steward"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "environment/issuance",
+      "digest": "d39ee4edaf0ef41f17e257a591a0b0136d4a0ff9e331abac765c003104b6fa58",
+      "level": 3,
+      "signedBy": [
+        "example-carbon-reg"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "environment/audit",
+      "digest": "690ecb333a547db76705a08fd59dc3ec76e64d084e110b2efbd19d151ccded94",
+      "level": 3,
+      "signedBy": [
+        "example-mrv-auditor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "environment/reversal",
+      "digest": "ca7ce99745ff1c3fe0d06d224915c73e4703d2b2d4cbc41f0b0d2e6190398446",
+      "level": 1,
+      "signedBy": [
+        "example-env-steward"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

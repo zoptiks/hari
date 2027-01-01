@@ -1,0 +1,277 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "7b0df63a4ef5ca24f6d71b33e2d13ac8",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "vocabulary": "valuable",
+          "subjectKind": "jewelry"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-collector",
+          "sig": "Z+2VRrBIekp3E5xG8BjdqNNWV84YGZCdPaJ8Pg/3R/on3VydXuvSMIuBNgeqs5XcvVW+mPq/vx+DxU61JsiSDA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
+            "digest": {
+              "sha256": "a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/valuable/description/v0.1",
+        "predicate": {
+          "nonce": "48ac0aaa1d0dad0dc9f3d807f2ad3447",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "category": "ring",
+          "title": "Blue sapphire solitaire ring",
+          "materials": "18k yellow gold and natural blue sapphire",
+          "markings": "750",
+          "madeOn": "1985"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-collector",
+          "sig": "sTXRzwPRdP0gvMWlA1K1VPaCInGCtL+UF+iWaUWOjDgbXtMUZyhF2+0TWgXnHTt2X7GjbSsQY/d34vQVyctZDw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
+            "digest": {
+              "sha256": "a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/identifier/v0.1",
+        "predicate": {
+          "nonce": "ac49a7657627f03daffe18b4ac9c2568",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "identifier": {
+            "scheme": "gem.inscription",
+            "value": "EX-90412",
+            "issuer": "Example Gem Lab"
+          },
+          "status": "read"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-gemlab",
+          "sig": "A+BdoipaNPqjbcGJMjEue3UwMek3BBQ2pJWKc11CbusqydUpxQjubkcreWcrQneBee9f4u5KdA1p/Nc62FXhBA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
+            "digest": {
+              "sha256": "a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/valuable/authentication/v0.1",
+        "predicate": {
+          "nonce": "b5ec958e77ecf6216101ed0dc8a78c61",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "laboratory",
+          "occurredOn": "2026-11-15",
+          "category": "gem_grading",
+          "standard": "Example Gem Standard",
+          "verdict": "authentic",
+          "grade": "Natural corundum, royal blue, heated",
+          "result": "Natural blue sapphire weighing 2.15 ct with routine thermal enhancement.",
+          "report": {
+            "scheme": "gem.report",
+            "value": "EX-90412",
+            "issuer": "Example Gem Lab"
+          },
+          "identifierChecked": {
+            "scheme": "gem.inscription",
+            "value": "EX-90412"
+          },
+          "attachments": [
+            {
+              "sha256": "920fa6a0e3776a431532306005a6fea0263172264bd706c29de233bb04a486d7",
+              "mediaType": "text/plain",
+              "name": "gem-report.txt"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-gemlab",
+          "sig": "wSeBH0c1xgXhXdBPrw9RO6hO3w0zUFdaSr8jsN2LyVshtqtuxo97zzsscdd/imNq/EZDwF+mkKGoC+4HGOV6Cg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
+            "digest": {
+              "sha256": "a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/valuable/disclosure/v0.1",
+        "predicate": {
+          "nonce": "a6348ec54eb329d16c968def788f591b",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "subject": "treatment",
+          "answer": "no"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-collector",
+          "sig": "gGeastld6voMa3MqwSfaKs15BHJHST5wQ1IoI+mLejXy0F8oOjGg2bkRQzthPlNmUYcU0nrC15wElA69Q5/dDA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
+            "digest": {
+              "sha256": "a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/endorsement/v0.1",
+        "predicate": {
+          "nonce": "100aa2ee7b5b5a205ff24a1aa2b4050e",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "statement": "656485081ba6377e17d099c73b4056c85a9c508d7b89091c54a341e5f55b3e1a",
+          "verdict": "disputes",
+          "identifierChecked": {
+            "scheme": "gem.inscription",
+            "value": "EX-90412"
+          }
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-gemlab",
+          "sig": "cPsorQKIrTgx045BIlV7JNbvH0fmUyXv6ky8c5vygCdn/s3gdIX7RKGFC/2KHTH1TqCXMWJyeOMRyYlGPX4gDg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
+            "digest": {
+              "sha256": "a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/valuable/valuation/v0.1",
+        "predicate": {
+          "nonce": "96ba98457d5cc024ac28e6e3d3b00959",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-11-20",
+          "marks": [
+            "confidential"
+          ],
+          "currency": "USD",
+          "amount": 14500,
+          "basis": "insurance",
+          "validUntil": "2028-11-20",
+          "report": {
+            "scheme": "appraisal.report",
+            "value": "AP-2026-771"
+          },
+          "identifierChecked": {
+            "scheme": "gem.inscription",
+            "value": "EX-90412"
+          }
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-appraiser",
+          "sig": "aYl41tGr/3d/YKrS5WWdPhM1oNbqHjPVbWGgkWNA8XJ8TJiLAJ4BatlEE8u7iepkE35Di+UkT52hky4/hpSPDA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
+            "digest": {
+              "sha256": "a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/valuable/provenance/v0.1",
+        "predicate": {
+          "nonce": "1630f9fde79a5bcb5f3329878f405465",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2022-04",
+          "event": "inheritance",
+          "from": {
+            "id": "party-estate-1",
+            "kind": "person"
+          },
+          "to": {
+            "id": "party-collector-1",
+            "kind": "person"
+          }
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-collector",
+          "sig": "cZN9HNlhFxroDsbzr+RH1xJrD7IpnxsyDoLYUuj2tIfM+1FaPRhnzDCLLEudNJLhK01uzUk81eTQ6k3ajNRXBw=="
+        }
+      ]
+    }
+  ]
+}

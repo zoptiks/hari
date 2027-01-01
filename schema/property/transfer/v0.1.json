@@ -17,7 +17,13 @@
     },
     "method": {
       "type": "string",
-      "enum": ["observed", "reported", "device", "laboratory", "imported"],
+      "enum": [
+        "observed",
+        "reported",
+        "device",
+        "laboratory",
+        "imported"
+      ],
       "description": "How the signer came to know it."
     },
     "occurredOn": {
@@ -44,7 +50,11 @@
       "type": "array",
       "items": {
         "type": "string",
-        "enum": ["privileged", "confidential", "work_product"]
+        "enum": [
+          "privileged",
+          "confidential",
+          "work_product"
+        ]
       }
     },
     "attachments": {
@@ -56,9 +66,24 @@
         "$ref": "#/$defs/attachment"
       }
     },
+    "codes": {
+      "description": "Optional standardized classification codes (such as ISCED, GIA, UNSPSC or ISO codes) alongside the plain-language fields.",
+      "minItems": 1,
+      "maxItems": 20,
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/identifier"
+      }
+    },
     "event": {
       "type": "string",
-      "enum": ["sale", "gift", "inheritance", "foreclosure", "other"],
+      "enum": [
+        "sale",
+        "gift",
+        "inheritance",
+        "foreclosure",
+        "other"
+      ],
       "description": "How it changed hands."
     },
     "from": {
@@ -74,7 +99,12 @@
       "$ref": "#/$defs/identifier"
     }
   },
-  "required": ["nonce", "recordedAt", "method", "event"],
+  "required": [
+    "nonce",
+    "recordedAt",
+    "method",
+    "event"
+  ],
   "additionalProperties": false,
   "description": "The property changed owners. The price has no place here.",
   "$defs": {
@@ -98,7 +128,11 @@
           "description": "The file's name for people to read. It may be seen by anyone who gets this statement."
         }
       },
-      "required": ["sha256", "mediaType", "name"],
+      "required": [
+        "sha256",
+        "mediaType",
+        "name"
+      ],
       "additionalProperties": false,
       "description": "A file carried beside the record, such as a photo."
     },
@@ -113,11 +147,17 @@
         },
         "kind": {
           "type": "string",
-          "enum": ["person", "organization"],
+          "enum": [
+            "person",
+            "organization"
+          ],
           "description": "Whether it is a person or an organization."
         }
       },
-      "required": ["id", "kind"],
+      "required": [
+        "id",
+        "kind"
+      ],
       "additionalProperties": false,
       "description": "A person or organization, by an id that gives nothing away."
     },
@@ -143,7 +183,10 @@
           "maxLength": 200
         }
       },
-      "required": ["scheme", "value"],
+      "required": [
+        "scheme",
+        "value"
+      ],
       "additionalProperties": false,
       "description": "A number or code given by some outside system."
     }

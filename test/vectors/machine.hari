@@ -1,0 +1,196 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "8f2d9d070cf1f60eb925d8911ca02264",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "vocabulary": "machinery",
+          "subjectKind": "machine"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-oem",
+          "sig": "5/stHcIf8FxnA4HEjRF/yQxzV5wNUlWj6MbX1G+Aeo4DfZ2E45+aYCjqY1lbZ0AguUHIeo3xxvbKZiPZjtZ/Dg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4",
+            "digest": {
+              "sha256": "c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/machinery/specification/v0.1",
+        "predicate": {
+          "nonce": "e7bbda7a2137a1c7c018ebd92b55228a",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "category": "industrial",
+          "make": "Example Works",
+          "model": "M-400",
+          "builtOn": "2024-06",
+          "originCountry": "DE"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-oem",
+          "sig": "9mITIQpRXqFpmoFpsZp0FFLqQ3OjxLzPwzGlpFND40Gg/lQYrEUFmubzI0hrOAm0neQ05HSYA5sYXY6ydVTxBg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4",
+            "digest": {
+              "sha256": "c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/identifier/v0.1",
+        "predicate": {
+          "nonce": "fcc8d92cca93dbb3791af7def6a95393",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "identifier": {
+            "scheme": "serial",
+            "value": "EW-M400-00142",
+            "issuer": "Example Works"
+          },
+          "status": "applied"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-oem",
+          "sig": "A3t0Up2ctL6bj5HUauAXGH4UTX3wHOOM4vOLESCi4G2iWQBE5DXfaTllFXPuz4g5IgQ5Rw0aPn0bclUymyoeAQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4",
+            "digest": {
+              "sha256": "c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/measurement/v0.1",
+        "predicate": {
+          "nonce": "22d3ce4cb90d8cd0584f4811588c203c",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "device",
+          "occurredOn": "2026-12-20",
+          "quantity": "operating_hours",
+          "value": 2400,
+          "unit": "h"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-operator",
+          "sig": "z0pwuZNYIlpVH+9SsvvCAcMo49QQ77PQvXImsyDXU7r/ZPOhLtygZKysarl9wd0G9KQQkeWIEQg9jjz2o6bcBQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4",
+            "digest": {
+              "sha256": "c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/machinery/service/v0.1",
+        "predicate": {
+          "nonce": "7a6efee87e8feb360935cb4637a72603",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-12-21",
+          "category": "maintenance",
+          "title": "Spindle bearings replaced",
+          "status": "finished",
+          "nextDueOn": "2027-12"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-operator",
+          "sig": "h8cZbTHojIVH8MykF7ZGELb1c8VjKOLmqTgW+RROep3kKc6ZdorP0ydbRs4stSHz0RCCrlDa4tJCvN0phB92DA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4",
+            "digest": {
+              "sha256": "c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/machinery/calibration/v0.1",
+        "predicate": {
+          "nonce": "daf30c71b89e51d3aaa1c41959296853",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "laboratory",
+          "occurredOn": "2026-12-28",
+          "standard": "ISO/IEC 17025",
+          "title": "Spindle laser alignment",
+          "result": "pass",
+          "validUntil": "2027-12-28",
+          "identifierChecked": {
+            "scheme": "serial",
+            "value": "EW-M400-00142"
+          },
+          "attachments": [
+            {
+              "sha256": "a9d111e73ff3d1253e0ac5e0c29e1d8f45bad4f1a41f5097a3b975198b5e84a7",
+              "mediaType": "text/plain",
+              "name": "calibration.txt"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-lab",
+          "sig": "Z+fzjLDcjWdQYmRlhrhjLXjfm79DNnV2b1goPgRJv04klSs5IyuHY50zdM7nClX6I34cb5JEVlaQ0W64ZS15Ag=="
+        }
+      ]
+    }
+  ]
+}

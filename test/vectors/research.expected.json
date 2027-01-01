@@ -1,0 +1,70 @@
+{
+  "id": "urn:hari:sha256:416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac",
+  "vocabulary": "research",
+  "withheld": 0,
+  "attachments": [
+    "44bc407d91a754020e317034d25b4b9a132ea038a026b837c49df364d8322780"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac",
+      "level": 1,
+      "signedBy": [
+        "example-researcher"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "research/preregistration",
+      "digest": "04011ce36f3d64bae7622a2068500ce19c87a1d06fb017657c8f1c7fe64ddd65",
+      "level": 1,
+      "signedBy": [
+        "example-researcher"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "research/ethics",
+      "digest": "5ecd9e8667396980c9e4db17c5407b3b0c13e77b369071c1c6d57cb87f4f5c7b",
+      "level": 3,
+      "signedBy": [
+        "example-irb"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "research/artifact",
+      "digest": "f60b48023b3517b98f18b6764c4511b0d79e9e951abdf4a881b3c38b2608dc7d",
+      "level": 1,
+      "signedBy": [
+        "example-researcher"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "research/publication",
+      "digest": "5e040e0fee6b3119a0386e5edba92e823baf2e687adbf63950d60b757f6f0261",
+      "level": 3,
+      "signedBy": [
+        "example-journal"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "research/replication",
+      "digest": "3244ec454ccae5633966de4ee1791fc35e5c2db7579a7274e3ae8a637cb18be1",
+      "level": 3,
+      "signedBy": [
+        "example-replicator"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

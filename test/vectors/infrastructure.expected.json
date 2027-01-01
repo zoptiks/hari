@@ -1,0 +1,60 @@
+{
+  "id": "urn:hari:sha256:6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf",
+  "vocabulary": "infrastructure",
+  "withheld": 0,
+  "attachments": [
+    "d60e94a9827cf0148e826a2e57f0aa76fa7470bcb7705d5d5614e00c0b19ed6b"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf",
+      "level": 1,
+      "signedBy": [
+        "example-engineer"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "infrastructure/design",
+      "digest": "4de913b94cad0379454e6bfe78a7d7825aa94556d0acad6b1c499c512d2f5e82",
+      "level": 3,
+      "signedBy": [
+        "example-engineer"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "infrastructure/load_rating",
+      "digest": "b2870d2603daa466d2d312b42da531e166f62d9239fb62b9254e034831bc2218",
+      "level": 3,
+      "signedBy": [
+        "example-engineer"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "infrastructure/inspection",
+      "digest": "7a164178a4a900b19befd823987e1b41f50799c835624f571c1859f6eac36182",
+      "level": 3,
+      "signedBy": [
+        "example-bridge-inspector"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "infrastructure/permit",
+      "digest": "4b21b2ea99ca2694cbb493fe156ee13a6e620ea50cef888d6bab33d18f9e8d3e",
+      "level": 3,
+      "signedBy": [
+        "example-dot"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:f7bcf1560b2f4d6d34b62b20b9713cc7a0961a7f6bc9da44a975b6e88f5c68dc",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "36d69400624042daed61cf7f0031e0a1",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "vocabulary": "education",
+          "subjectKind": "learner"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-learner",
+          "sig": "VMJAeEGA2jxdaLexCJW72qO5464jF+YvpdRDlKkUPdDASiqMXmyhsADg7lXo8m3ZALBbUtTGQz3rokpdaObiAQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:f7bcf1560b2f4d6d34b62b20b9713cc7a0961a7f6bc9da44a975b6e88f5c68dc",
+            "digest": {
+              "sha256": "f7bcf1560b2f4d6d34b62b20b9713cc7a0961a7f6bc9da44a975b6e88f5c68dc"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/education/credential/v0.1",
+        "predicate": {
+          "nonce": "6bd9ce821847df7695492878ea52eaff",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2025-05-18",
+          "issuer": {
+            "id": "other-university",
+            "kind": "organization"
+          },
+          "category": "degree",
+          "title": "Doctor of Philosophy in Physics",
+          "level": "doctorate"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-university",
+          "sig": "ItRI81qG1xyj0uBrkuGzXj3sSmpzT/dQL2jYD8MCgvB+3wvBA34y6JIVjc58iIB3X4wGLRi29HQW7OX7k+FdAg=="
+        }
+      ]
+    }
+  ]
+}

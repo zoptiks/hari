@@ -1,0 +1,102 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:0a225cb22271d4a9ff9798fb6a45d3ffa70b7ae5dcaac519fafb027ca81a2dfd",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "5201b05851a232f83bd356c9137ea414",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "vocabulary": "animal",
+          "subjectKind": "individual"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-lifecycle-farm",
+          "sig": "ztaz3VwLHuc9YO0X/NwgJGsxpju5ywiiecFPioJBStLvzR5qLrB3Ht56pAJKZeuRN0/TMvehHoCQjboxdv+VBQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:0a225cb22271d4a9ff9798fb6a45d3ffa70b7ae5dcaac519fafb027ca81a2dfd",
+            "digest": {
+              "sha256": "0a225cb22271d4a9ff9798fb6a45d3ffa70b7ae5dcaac519fafb027ca81a2dfd"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/animal/health/v0.1",
+        "predicate": {
+          "nonce": "53c44a15aa9ee3017dec52899382ac90",
+          "recordedAt": "2025-05-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2025-05-01",
+          "category": "vaccination",
+          "title": "Rabies vaccine",
+          "codes": [
+            {
+              "scheme": "snomedct",
+              "value": "38598009"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-rotated-vet",
+          "sig": "jWGceeVUnoMIq4eeDsjYEI+xfCHFGeuPB2b4iwDUadds5Fu/3NINMCdWQ6T392hDjKFlYYD8ve+NzFh6b3O/Bg==",
+          "timestamp": {
+            "type": "rfc3161",
+            "time": "2025-05-01T12:00:05Z",
+            "proof": "ZXhhbXBsZS1yZmMzMTYxLXRva2VuLTIwMjUtMDUtMDE="
+          }
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:0a225cb22271d4a9ff9798fb6a45d3ffa70b7ae5dcaac519fafb027ca81a2dfd",
+            "digest": {
+              "sha256": "0a225cb22271d4a9ff9798fb6a45d3ffa70b7ae5dcaac519fafb027ca81a2dfd"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/animal/health/v0.1",
+        "predicate": {
+          "nonce": "42c3ccbeaad28877ed99f696c895476a",
+          "recordedAt": "2026-08-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-08-01",
+          "category": "vaccination",
+          "title": "Untimestamped claim from compromised key"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-compromised-vet",
+          "sig": "c94OkOHwb9ufFwQHJI7zL0BcrVWg+MFTrzRIMdaQqafVgQzyOP5ib/TniInLSMDEtZmoyA1erP7cr7zRSwEeBg=="
+        }
+      ]
+    }
+  ]
+}

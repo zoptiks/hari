@@ -1,0 +1,70 @@
+{
+  "id": "urn:hari:sha256:986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525",
+  "vocabulary": "hardware",
+  "withheld": 0,
+  "attachments": [
+    "236ce0a99ae35507a4f7079f337fc93f5a76c98f3573522ea13025002ac52d80"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525",
+      "level": 1,
+      "signedBy": [
+        "example-hw-vendor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "hardware/build",
+      "digest": "3e995428e10b1e57ce653f459ed904d18271e44fee23301d7d3b8320e91cf4b4",
+      "level": 3,
+      "signedBy": [
+        "example-hw-vendor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "hardware/attestation",
+      "digest": "16ef2ebf7e273c2c56a12cdcdb6dbae5aef131ae5e3ad1b807f40b79c51ed224",
+      "level": 3,
+      "signedBy": [
+        "example-fips-lab"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "hardware/firmware",
+      "digest": "015ca5bb926dab16879e80dab5a93f89ec802aa521f8f6f14120f4632c67064e",
+      "level": 3,
+      "signedBy": [
+        "example-hw-vendor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "hardware/seal",
+      "digest": "148cf1b02190dd5748854cf9f1fe9a914c55adf93abe0fe00b5c64dd86bb8f91",
+      "level": 1,
+      "signedBy": [
+        "example-hw-vendor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "hardware/vulnerability",
+      "digest": "86d353e1e421149a8fb5ef016e80ed8dbc56913db10a8ff412c804b3ed9f2b69",
+      "level": 3,
+      "signedBy": [
+        "example-hw-vendor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

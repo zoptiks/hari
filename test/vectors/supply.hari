@@ -1,0 +1,217 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "6d7c54146165c0ebeeeedeaba743a34f",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "vocabulary": "supply",
+          "subjectKind": "lot"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-producer",
+          "sig": "8j6VobtLAtwi0PAqc8hB383eBOZUxoHx7JAKkwblQDRZwNMgLIosLfcHlLWzP8an4J1YRV1tPG4H5rs4YSO8DA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149",
+            "digest": {
+              "sha256": "b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/supply/origin/v0.1",
+        "predicate": {
+          "nonce": "242a0e0a7b6534c71a00cdc8aee5407e",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "producer": {
+            "id": "example-producer",
+            "kind": "organization"
+          },
+          "country": "CO",
+          "region": "Huila",
+          "harvestedOn": "2026-05",
+          "details": "Washed Pink Bourbon arabica, 1850 m elevation."
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-producer",
+          "sig": "RqbF5lkiLMxWhTVz3DEk4zdysC5NCJtKzMjhfjU1xKrnkyvFmbK8mbt/4HDu7/3RqJQ4bfvFfNVlFatGQphlAg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149",
+            "digest": {
+              "sha256": "b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/supply/specification/v0.1",
+        "predicate": {
+          "nonce": "dd413de433640408057c3d562c1b73f5",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "category": "agricultural",
+          "name": "Green Arabica Coffee — Lot H-2026-14",
+          "grade": "Excelso EP",
+          "packaging": "35 kg GrainPro-lined jute bags",
+          "codes": [
+            {
+              "scheme": "hs",
+              "value": "090111"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-producer",
+          "sig": "GkoqHszbQyHko2gGOUF8v8qggGhnBGXVvwu9qHugCM5AecmkrBEiRItkd1OtQ0lOBmO5xwsNLou9fzIErOvcCQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149",
+            "digest": {
+              "sha256": "b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/supply/testing/v0.1",
+        "predicate": {
+          "nonce": "11809d31a22cd9724d29f41326b5209d",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "laboratory",
+          "occurredOn": "2026-06-12",
+          "test": "Moisture and mycotoxin screen",
+          "standard": "ISO/IEC 17025",
+          "result": "pass",
+          "report": {
+            "scheme": "lab.coa",
+            "value": "COA-7721"
+          },
+          "attachments": [
+            {
+              "sha256": "85f38f5fe718e927389a602dba5ce7dcb6877900623ee5de932166a1a83b956e",
+              "mediaType": "text/plain",
+              "name": "coa.txt"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-supply-lab",
+          "sig": "XZmoJyVXFJKuZMxWi50qnc5g/oSsASv6CczqyeVZGvvVfTmKFvd/MomssaaDUR942sEY1RfHbyO6nlmxE/9jDg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149",
+            "digest": {
+              "sha256": "b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/supply/certification/v0.1",
+        "predicate": {
+          "nonce": "7b0e77b7c104ff834329be6d8f63f96b",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-06-15",
+          "body": {
+            "id": "example-certifier",
+            "kind": "organization"
+          },
+          "scheme": "EU Organic",
+          "status": "certified",
+          "certificate": {
+            "scheme": "cert.org",
+            "value": "CO-BIO-2026-991"
+          },
+          "validUntil": "2027-06-15"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-certifier",
+          "sig": "A+soOn1QPlzSbsra6+ST/uIftoDER71/JDk5EteWg85IHaFar+N57Bl80cDR9bjKRpHki6P4FqG2ipmPmyAQBg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149",
+            "digest": {
+              "sha256": "b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/supply/custody/v0.1",
+        "predicate": {
+          "nonce": "4ffd2123c421e9e929e3348f7497378b",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-07-02",
+          "event": "shipped",
+          "from": {
+            "id": "example-producer",
+            "kind": "organization"
+          },
+          "to": {
+            "id": "party-roaster-1",
+            "kind": "organization"
+          },
+          "location": "Cartagena, CO",
+          "seal": "SEAL-884210"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-producer",
+          "sig": "J7qGMrrwyY9TmZiTvuTmDOLNQUW4z/m3Z5FmYNvmfF/rfnwarpD02748kmy2v8UqoI2gvPTAP7hsQTd8RCcUDg=="
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "urn:hari:sha256:ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0",
+  "vocabulary": "education",
+  "withheld": 1,
+  "attachments": [
+    "830371d1fb0bdeadea75190d1b4966c9f17f05b3830691d1c77944cb7e932e16"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0",
+      "level": 1,
+      "signedBy": [
+        "example-learner"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/party",
+      "digest": "b0d50b523673851e28b2f6cbddc3332b5119ae27fcb4ef2fc9be0a654fece2fb",
+      "level": 2,
+      "signedBy": [
+        "example-learner",
+        "example-university"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "education/enrollment",
+      "digest": "8afaa41b7f9b41b9e2a6a3667b8e0a4da44352e0d67cbfeaffd23a30c966c0f4",
+      "level": 3,
+      "signedBy": [
+        "example-university"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "education/credential",
+      "digest": "4004b3a120d008e73d465a9c2d02c621d6ad41dedc8c52c27897b24641374be4",
+      "level": 3,
+      "signedBy": [
+        "example-university"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "education/assessment",
+      "digest": "34e2989d37e9f4e5c93d25718a5e21fe6dd571c4932cade809b6169161f36f11",
+      "level": 3,
+      "signedBy": [
+        "example-board"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "education/license",
+      "digest": "4c01693027d38efdf2a1eb0cf3c18b2752ef0a369e373140ed096dc1307cae03",
+      "level": 3,
+      "signedBy": [
+        "example-board"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "education/experience",
+      "digest": "194d72a603525c3b40b78f2335e9f7d1fc13191ba6dc7156250b7bc81b375fd1",
+      "level": 2,
+      "signedBy": [
+        "example-learner"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/endorsement",
+      "digest": "75509392eeb1423611dbc5a97cec357276d52f5ef70be7ac6c99c83f6eba6671",
+      "level": 1,
+      "signedBy": [
+        "example-employer"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

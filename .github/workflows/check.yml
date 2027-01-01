@@ -1,0 +1,26 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check REFERENCE.md is in sync with schema/ and vocabularies.json
+        run: node scripts/generate-reference.mjs --check
+      - name: Verify schemas, signatures, trust levels, checkpoints and test vectors
+        run: node scripts/verify.mjs
+      - name: Test Open Badges 3.0 / W3C VC converter
+        run: node scripts/convert-openbadges.mjs --test
+      - name: Smoke-test generic CLI/HTML inspector on all vectors
+        run: |
+          for f in test/vectors/*.hari.zip; do
+            node scripts/inspect.mjs "$f" > /dev/null
+          done

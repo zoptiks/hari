@@ -1,8 +1,11 @@
 # The `.hari` format
 
-One signed record for the whole life of an animal, a property or a legal
-case. It holds facts, who stands behind each one, and the files that back them
-up, in a JSON file that people can read and any program can load.
+One signed record for the whole life of an animal, property, legal case,
+machine, valuable, learner, research study, curriculum, creative work,
+supply-chain batch, civil structure, clinical summary, AI model, environmental
+project, news capture, career logbook, organization, regulated hardware or
+estate. It holds facts, who stands behind each one, and the files that back
+them up, in a JSON file that people can read and any program can load.
 
 **Status: v0.1, a draft.** Anything may change before v1, including the
 addresses inside the file. No released app uses it yet, and it has had no
@@ -13,14 +16,16 @@ fact, and a page that opens a `.hari` file in your browser.
 
 ## Start here
 
-| Read                           | For                                               |
-| ------------------------------ | ------------------------------------------------- |
-| [SPEC.md](SPEC.md)             | How the file works, and what it doesn't prove     |
-| [GLOSSARY.md](GLOSSARY.md)     | Every term in plain words                         |
-| [REFERENCE.md](REFERENCE.md)   | Every kind of fact and every field                |
-| [GOVERNANCE.md](GOVERNANCE.md) | What "supports `.hari`" means, and how it changes |
-| [schema/](schema)              | JSON Schemas                                      |
-| [test/vectors/](test/vectors)  | Example files to check a reader against           |
+| Read                              | For                                                       |
+| --------------------------------- | --------------------------------------------------------- |
+| [SPEC.md](SPEC.md)                | How the file works, and what it doesn't prove             |
+| [GLOSSARY.md](GLOSSARY.md)        | Every term in plain words                                 |
+| [REFERENCE.md](REFERENCE.md)      | Every kind of fact and every field                        |
+| [GOVERNANCE.md](GOVERNANCE.md)    | What "supports `.hari`" means, and how it changes         |
+| [vocabularies.json](vocabularies.json) | Vocabulary registry, maturity status and role rules |
+| [schema/](schema)                 | JSON Schemas                                              |
+| [test/vectors/](test/vectors)     | Example files to check a reader against                   |
+| [scripts/](scripts)               | Generator for `REFERENCE.md`, verifier, CLI/HTML inspector (`inspect.mjs`) and Open Badges converter |
 
 ## In short
 
@@ -37,8 +42,8 @@ fact, and a page that opens a `.hari` file in your browser.
 ## Taking part
 
 Open an issue, above all if you have tried to write a reader, or if you work
-with animals, property or the law and a field is wrong. Please report a
-security problem privately, through the repository's Security tab.
+in one of these fields and a kind or field is wrong. Please report a security
+problem privately, through the repository's Security tab.
 
 ## Licence
 

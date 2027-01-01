@@ -1,0 +1,36 @@
+{
+  "id": "urn:hari:sha256:0a225cb22271d4a9ff9798fb6a45d3ffa70b7ae5dcaac519fafb027ca81a2dfd",
+  "vocabulary": "animal",
+  "withheld": 0,
+  "attachments": [],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "0a225cb22271d4a9ff9798fb6a45d3ffa70b7ae5dcaac519fafb027ca81a2dfd",
+      "level": 1,
+      "signedBy": [
+        "example-lifecycle-farm"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "animal/health",
+      "digest": "e8eac0124e62b81431acfdcd2fbb322bdfba806ca13bd4145aee27b24771aa68",
+      "level": 3,
+      "signedBy": [
+        "example-rotated-vet"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "animal/health",
+      "digest": "54bac45a8fb1c25f8ed31455cd879bf0122180512a0132479288645cf0d8bec1",
+      "level": 0,
+      "signedBy": [],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

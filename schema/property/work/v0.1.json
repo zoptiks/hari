@@ -17,7 +17,13 @@
     },
     "method": {
       "type": "string",
-      "enum": ["observed", "reported", "device", "laboratory", "imported"],
+      "enum": [
+        "observed",
+        "reported",
+        "device",
+        "laboratory",
+        "imported"
+      ],
       "description": "How the signer came to know it."
     },
     "occurredOn": {
@@ -44,7 +50,11 @@
       "type": "array",
       "items": {
         "type": "string",
-        "enum": ["privileged", "confidential", "work_product"]
+        "enum": [
+          "privileged",
+          "confidential",
+          "work_product"
+        ]
       }
     },
     "attachments": {
@@ -54,6 +64,15 @@
       "type": "array",
       "items": {
         "$ref": "#/$defs/attachment"
+      }
+    },
+    "codes": {
+      "description": "Optional standardized classification codes (such as ISCED, GIA, UNSPSC or ISO codes) alongside the plain-language fields.",
+      "minItems": 1,
+      "maxItems": 20,
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/identifier"
       }
     },
     "category": {
@@ -76,7 +95,11 @@
     },
     "status": {
       "type": "string",
-      "enum": ["reported", "started", "finished"],
+      "enum": [
+        "reported",
+        "started",
+        "finished"
+      ],
       "description": "How far the work has got."
     },
     "by": {
@@ -89,7 +112,14 @@
       "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"
     }
   },
-  "required": ["nonce", "recordedAt", "method", "category", "title", "status"],
+  "required": [
+    "nonce",
+    "recordedAt",
+    "method",
+    "category",
+    "title",
+    "status"
+  ],
   "additionalProperties": false,
   "description": "Something done to the place. What it cost has no place here.",
   "$defs": {
@@ -113,7 +143,11 @@
           "description": "The file's name for people to read. It may be seen by anyone who gets this statement."
         }
       },
-      "required": ["sha256", "mediaType", "name"],
+      "required": [
+        "sha256",
+        "mediaType",
+        "name"
+      ],
       "additionalProperties": false,
       "description": "A file carried beside the record, such as a photo."
     },
@@ -128,13 +162,48 @@
         },
         "kind": {
           "type": "string",
-          "enum": ["person", "organization"],
+          "enum": [
+            "person",
+            "organization"
+          ],
           "description": "Whether it is a person or an organization."
         }
       },
-      "required": ["id", "kind"],
+      "required": [
+        "id",
+        "kind"
+      ],
       "additionalProperties": false,
       "description": "A person or organization, by an id that gives nothing away."
+    },
+    "identifier": {
+      "type": "object",
+      "properties": {
+        "scheme": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "The numbering system, such as iso11784 for microchips or us.parcel for land."
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "description": "The number or code itself."
+        },
+        "issuer": {
+          "description": "The organization that gave out the number.",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      },
+      "required": [
+        "scheme",
+        "value"
+      ],
+      "additionalProperties": false,
+      "description": "A number or code given by some outside system."
     }
   }
 }

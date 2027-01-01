@@ -1,0 +1,138 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:bb335f2b81e3e9bd951613b19041bd2e0503caf2bf86dc64907eeaff955b947b",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "a8bceca2712be43563ce7c7fedec2bdf",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "vocabulary": "media",
+          "subjectKind": "capture"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-newsroom",
+          "sig": "mq4PHgDXAD8XsHst1aDlRFqfRG1QVsFCYGEERRr42iWwz+zcZbVhRCiv1D9qDXkcPlB+Ka0X5cCcDxtdL91NDg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:bb335f2b81e3e9bd951613b19041bd2e0503caf2bf86dc64907eeaff955b947b",
+            "digest": {
+              "sha256": "bb335f2b81e3e9bd951613b19041bd2e0503caf2bf86dc64907eeaff955b947b"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/media/capture/v0.1",
+        "predicate": {
+          "nonce": "6402129695d6fcab6a2b901062f5aa71",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "category": "photo",
+          "title": "Flooded riverside bridge at dawn",
+          "capturedOn": "2026-10-14",
+          "location": "Springfield, US",
+          "deviceSummary": "Mirrorless camera with C2PA signing enabled",
+          "c2paManifestSha256": "4f937fd096e6f5432b4054cb7d99ecd582a9115e085ab899b706a4c5d3a36b86",
+          "attachments": [
+            {
+              "sha256": "4f937fd096e6f5432b4054cb7d99ecd582a9115e085ab899b706a4c5d3a36b86",
+              "mediaType": "text/plain",
+              "name": "c2pa-summary.txt"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-newsroom",
+          "sig": "97NadD8soFNNYSXxu7P/TfEf2XJeAOwCWWYWD2jROMbf1jd/huKAJLjrQ7PIAmbX4A2aV1zjSXa3AnLS9u+QBw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:bb335f2b81e3e9bd951613b19041bd2e0503caf2bf86dc64907eeaff955b947b",
+            "digest": {
+              "sha256": "bb335f2b81e3e9bd951613b19041bd2e0503caf2bf86dc64907eeaff955b947b"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/media/verification/v0.1",
+        "predicate": {
+          "nonce": "ddfd7a85d13f92dc4d3b613f2d5e9e34",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-10-14",
+          "category": "geolocation",
+          "methodSummary": "Matched bridge piers, treeline and sun azimuth against satellite imagery.",
+          "verdict": "verified",
+          "result": "Confirmed location and morning capture window on 2026-10-14."
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-factchecker",
+          "sig": "RzSfQVwvExzQtuky/i+6iH+k+qsMG7xdu2pcLNmkhqdz5IXrT7buuCKo3CINio6Z7OTMfwKTIldwQUeSz6o8Bg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:bb335f2b81e3e9bd951613b19041bd2e0503caf2bf86dc64907eeaff955b947b",
+            "digest": {
+              "sha256": "bb335f2b81e3e9bd951613b19041bd2e0503caf2bf86dc64907eeaff955b947b"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/media/publication/v0.1",
+        "predicate": {
+          "nonce": "344e983d270755faeb006827200c44e3",
+          "recordedAt": "2027-01-01T12:00:00Z",
+          "method": "observed",
+          "occurredOn": "2026-10-14",
+          "title": "Autumn storm swells river past flood stage",
+          "outlet": "Example Daily",
+          "publisher": {
+            "id": "example-newsroom",
+            "kind": "organization"
+          }
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-newsroom",
+          "sig": "JwGXemjOch1XMKfh4C77djQsb3GafoYAHpMlXWkAPa2DfAuRm8noANi37I3ZxxQeL4PrsvbtRLfe6nAWLzKNDQ=="
+        }
+      ]
+    }
+  ],
+  "withheld": [
+    "e88c8cee12671d5141af188570358e652b3743c3ea31422a9cf8e45eed70055b"
+  ]
+}
