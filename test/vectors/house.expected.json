@@ -1,0 +1,66 @@
+{
+  "id": "urn:hari:sha256:8981e1f539aec6347da1f2c1deebb8ec37bc2c690630b2f01fe6b9ba53b3c629",
+  "vocabulary": "property",
+  "withheld": 0,
+  "attachments": [
+    "d3dd5860fbf97fe801507c3ed467b87139ba74989af55152edebbc2ca93d2c59"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "8981e1f539aec6347da1f2c1deebb8ec37bc2c690630b2f01fe6b9ba53b3c629",
+      "level": 1,
+      "signedBy": ["example-owner"],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "property/location",
+      "digest": "000e09bf0a86eaf4bc769515cda41fb9b4fd8ab9f054771f1df2851a2b64e9fa",
+      "level": 1,
+      "signedBy": ["example-owner"],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/identifier",
+      "digest": "03451c413fb07019bdc507121d52f8f51d8687ad07c5c480f3d1f34f61fcc0a0",
+      "level": 3,
+      "signedBy": ["example-recorder"],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "property/work",
+      "digest": "7d59a5cd426eb152f5950c343824e016d1808742f1eb95212777efa5832c6e7d",
+      "level": 1,
+      "signedBy": ["example-owner"],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "property/inspection",
+      "digest": "58b8355cb2ba2f48ecbec764bef7543c1b420d67b4755b9d3273a213d99c0730",
+      "level": 3,
+      "signedBy": ["example-inspector"],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "property/disclosure",
+      "digest": "6cef6d52c927fce1a16cce31193282a7d23e4de371bf39d313000d6c88c61ebe",
+      "level": 1,
+      "signedBy": ["example-owner"],
+      "isDisputed": true,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/endorsement",
+      "digest": "fab2d6ad182551a92ffb78eb7d1915b91c8c20fed16d52ac780e87bd8b61617d",
+      "level": 1,
+      "signedBy": ["example-inspector"],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

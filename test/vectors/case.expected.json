@@ -1,0 +1,90 @@
+{
+  "id": "urn:hari:sha256:b7fda172c22601ed3398d76378209d6460042e73c05c053dd440f246d3ac3be4",
+  "vocabulary": "case",
+  "withheld": 1,
+  "attachments": [
+    "27a09c61fb1a27b06b5786cfc23e60a0776322fd971ad8d1e3c50f9b6f07cee2"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "b7fda172c22601ed3398d76378209d6460042e73c05c053dd440f246d3ac3be4",
+      "level": 1,
+      "signedBy": ["example-firm"],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "case/caption",
+      "digest": "4df151055189cf7548c58ba7fddefb7af6fa4dc9ed6ea9da9c3821bda88d71fd",
+      "level": 1,
+      "signedBy": ["example-firm"],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/party",
+      "digest": "f17e4e2c3126979e563428e8d6c4eec3f6ff99c3f02caf947af21e09359b17a4",
+      "level": 1,
+      "signedBy": ["example-firm"],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "case/participant",
+      "digest": "3feb25570ee3095d1e588ccb1de2f7ffe472f974c2678b17420b3595d67f39d2",
+      "level": 1,
+      "signedBy": ["example-firm"],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/link",
+      "digest": "d41e8f86b064a003ec06134ffb82d3d39b71e076a64e083481662ad133e80de5",
+      "level": 1,
+      "signedBy": ["example-firm"],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/link",
+      "digest": "bd3ad73072568c6cd379dd6c921c557c0c1173abd01f133d59c5a4e1f9ee14f0",
+      "level": 1,
+      "signedBy": ["example-firm"],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "case/evidence",
+      "digest": "3547645b0bc16854cfc798b3f4cd93b72cd4593c91fb9891240f695f85480b1d",
+      "level": 1,
+      "signedBy": ["example-firm"],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "case/custody",
+      "digest": "1c4ae128e692fe0076399f35074b42f811a8fde724107d4dd30666354b0f0364",
+      "level": 1,
+      "signedBy": ["example-firm"],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "case/check",
+      "digest": "8a1eb48f0b9792a4758f1b4b3c6f94315dd182cfa313fe9170d57ad0031e9c20",
+      "level": 1,
+      "signedBy": ["example-firm"],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "case/filing",
+      "digest": "6031ec329011b1442773d754672916c83f9ec33258bfd336b81859ce9539d935",
+      "level": 3,
+      "signedBy": ["example-court"],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "example-farm": {
+    "publicKey": "fNFzDZJrcKAnPumWa36upJ+ajFOaedeIvxmd2VgvoII=",
+    "party": "example-farm",
+    "roles": []
+  },
+  "example-vet": {
+    "publicKey": "aRRB/h2jnqYViOuGcPx/5ZoJOmFVuhcnd6dSD77Qq5c=",
+    "party": "example-vet",
+    "roles": ["vet"]
+  },
+  "example-owner": {
+    "publicKey": "RwcIuQWu4yPCKmOh0D92GknsXtLslXXfnuIViavNVrM=",
+    "party": "example-owner",
+    "roles": []
+  },
+  "example-inspector": {
+    "publicKey": "uNRvzCzYMqSYisBeOGRvl52Zl+zc0bNrdw8Iup/PW9Y=",
+    "party": "example-inspector",
+    "roles": ["inspector"]
+  },
+  "example-recorder": {
+    "publicKey": "PmXlli5UPWpQacS0Jd/NETbx8krxsqSmRN+tXpRxNck=",
+    "party": "example-recorder",
+    "roles": ["registry"]
+  },
+  "example-firm": {
+    "publicKey": "TiNrraDv10CoFVYtBeKd4rbaS7T/HNu7jmEEyj9GrTc=",
+    "party": "example-firm",
+    "roles": []
+  },
+  "example-court": {
+    "publicKey": "dw7ZTvshd0aLMLwoQ0G2wb4pOA1D6ejXK8l+KOQDIVU=",
+    "party": "example-court",
+    "roles": ["court"]
+  }
+}

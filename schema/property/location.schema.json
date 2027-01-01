@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://zoptiks.com/spec/hari/property/location/v0.1",
+  "title": "property/location",
+  "type": "object",
+  "properties": {
+    "nonce": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{32,}$",
+      "description": "Random characters, new for each statement, so nobody can guess a statement that was left out."
+    },
+    "recordedAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$",
+      "description": "When it was written down, by the signer's own clock."
+    },
+    "method": {
+      "type": "string",
+      "enum": ["observed", "reported", "device", "laboratory", "imported"],
+      "description": "How the signer came to know it."
+    },
+    "occurredOn": {
+      "description": "The day, month or year it happened: only as much as is known.",
+      "type": "string",
+      "pattern": "^\\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\\d|3[01]))?)?$"
+    },
+    "occurredAt": {
+      "description": "The exact moment it happened, when the time is known too.",
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+    },
+    "note": {
+      "description": "Anything else worth saying. Names, emails and addresses of people don't belong here.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4000
+    },
+    "marks": {
+      "description": "Who shouldn't see it. Statements marked privileged or work_product are left out of a copy for outsiders.",
+      "minItems": 1,
+      "maxItems": 3,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["privileged", "confidential", "work_product"]
+      }
+    },
+    "attachments": {
+      "description": "Files that belong to this statement.",
+      "minItems": 1,
+      "maxItems": 50,
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/attachment"
+      }
+    },
+    "street": {
+      "description": "House number and street.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300
+    },
+    "unit": {
+      "description": "Apartment or unit number.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "city": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "description": "The town or city."
+    },
+    "region": {
+      "description": "The state, province or county.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "postalCode": {
+      "description": "The postal or ZIP code.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 20
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$",
+      "description": "The country, as two capital letters such as US."
+    }
+  },
+  "required": ["nonce", "recordedAt", "method", "city", "country"],
+  "additionalProperties": false,
+  "description": "Where it is. Kept apart, so a copy can leave it out.",
+  "$defs": {
+    "attachment": {
+      "type": "object",
+      "properties": {
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "description": "The SHA-256 fingerprint of the file, which is also its name inside the .hari file."
+        },
+        "mediaType": {
+          "type": "string",
+          "pattern": "^[a-z]+\\/[a-z0-9.+-]+$",
+          "description": "What sort of file it is, such as image/png."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "description": "The file's name for people to read. It may be seen by anyone who gets this statement."
+        }
+      },
+      "required": ["sha256", "mediaType", "name"],
+      "additionalProperties": false,
+      "description": "A file carried beside the record, such as a photo."
+    }
+  }
+}

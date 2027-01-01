@@ -1,0 +1,41 @@
+# The `.hari` format
+
+One signed record for the whole life of an animal, a property or a legal
+case. It holds facts, who stands behind each one, and the files that back them
+up, in a single file any program can open.
+
+**Status: v0.1, a draft.** Anything may change before v1, including the
+addresses inside the file. No released app uses it yet, and it has had no
+outside security review.
+
+## Start here
+
+| Read                           | For                                               |
+| ------------------------------ | ------------------------------------------------- |
+| [SPEC.md](SPEC.md)             | How the file works, and what it doesn't prove     |
+| [GLOSSARY.md](GLOSSARY.md)     | Every term in plain words                         |
+| [REFERENCE.md](REFERENCE.md)   | Every kind of fact and every field                |
+| [GOVERNANCE.md](GOVERNANCE.md) | What "supports `.hari`" means, and how it changes |
+| [schema/](schema)              | JSON Schemas                                      |
+| [test/vectors/](test/vectors)  | Example files to check a reader against           |
+
+## In short
+
+- A `.hari` file is a ZIP with one JSON record and its attachments.
+- Each fact is its own statement, signed with Ed25519 in a
+  [DSSE](https://github.com/secure-systems-lab/dsse) envelope, in the
+  [in-toto](https://github.com/in-toto/attestation) format.
+- Nothing is edited. A mistake is taken back and said again.
+- Each reader decides whom to trust, and works out a level from 0 to 4 for
+  each fact. A file can't claim a level for itself.
+- A holder can leave facts out, and the file can say that they did.
+
+## Taking part
+
+Open an issue, above all if you have tried to write a reader, or if you work
+with animals, property or the law and a field is wrong. Please report a
+security problem privately, through the repository's Security tab.
+
+## Licence
+
+[Apache 2.0](LICENSE), for the text, the schemas and the example files.
