@@ -1,6 +1,6 @@
 # Example files
 
-Twenty-five `.hari` files covering **all 20 vocabularies**, **all 165 fact
+Twenty-six `.hari` files covering **all 21 vocabularies**, **all 169 fact
 kinds (100% coverage)**, and **all five trust levels (0 through 4)**. Everyone
 and everything in them is made up.
 
@@ -28,6 +28,7 @@ and everything in them is made up.
 | `organization.hari`   | A cooperative: all 7 `organization/*` kinds—formation, bylaws, board resolution, elected officer, SOC 2 Type II audit, annual good-standing filing, conversion |
 | `hardware.hari`       | An HSM: all 7 `hardware/*` kinds—build with CycloneDX HBOM, FIPS 140-3 attestation, signed firmware, tamper seal, custody, patched CVE VEX, zeroized decommission |
 | `estate.hari`         | An estate: all 7 `estate/*` kinds—executed will, notarized witness, qualified executor, inventory + `core/link` to `house.hari`, probate letters, confidential distribution, closure |
+| `law.hari`            | One section of a law: all 4 `law/*` kinds—the official wording at **level 3**, a later copy by a library at level 1, the act that changed it, and a court striking down one part |
 | `cross-issuer.hari`   | A negative trust test: a trusted `institution` signing a degree claiming a different `issuer` stays at level 1 instead of rising to level 3 |
 | `checkpoint.hari`     | Completeness check: `core/checkpoint`, `codes`, and `statusCheck` on a machinery record so silent omission by a holder is caught           |
 | `key-lifecycle.hari`  | Key lifecycle: a rotated key with a pre-rotation RFC 3161 timestamp stays level 3, while an untimestamped compromised key drops to level 0 |

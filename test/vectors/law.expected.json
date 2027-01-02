@@ -1,0 +1,91 @@
+{
+  "id": "urn:hari:sha256:de6d25cc0922132e2933637d1c08c3641528157266989fa66291dc3f75a142f7",
+  "vocabulary": "law",
+  "withheld": 0,
+  "attachments": [
+    "c518a27af82c31c58a4fdbb8c0cf94bd1afb82967fc0b3cc11d686b6af238720",
+    "790e449924652027c3cec5a9136e9052fea23e91af424cf6b9a5bab08c71620d"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "de6d25cc0922132e2933637d1c08c3641528157266989fa66291dc3f75a142f7",
+      "level": 1,
+      "signedBy": [
+        "example-law-library"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/identifier",
+      "digest": "074e6d1c1bc090df1fe5e3878eb52b74d20f344de4fe5efbeec509f3d8a49592",
+      "level": 1,
+      "signedBy": [
+        "example-law-library"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "law/identity",
+      "digest": "fd6e36750c7e579f2dbb6fe91168db2eb5ea42eedd48654e53b7f2d4723078db",
+      "level": 3,
+      "signedBy": [
+        "example-legislature"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "law/version",
+      "digest": "238956caed1dcfb2073b49de70794127a5639f94d296a97357dd6bae09797a9d",
+      "level": 3,
+      "signedBy": [
+        "example-legislature"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "law/amendment",
+      "digest": "57822c371b1cc7cc4fbc47b937d67ff46601eec36423ae901a06dfe6b08fa519",
+      "level": 3,
+      "signedBy": [
+        "example-legislature"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "law/version",
+      "digest": "02975e0ab6df48b0a9b708f8aa0c1005b7815343f80b94df3def9cf050c2b3d2",
+      "level": 1,
+      "signedBy": [
+        "example-law-library"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "law/amendment",
+      "digest": "d8768cee26926b9e05ef399e52e9084a67a2b13f840eccb4cdd6dd921a5c58dd",
+      "level": 3,
+      "signedBy": [
+        "example-legislature"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "law/repeal",
+      "digest": "f1771c31cd5d8f843407e362ec172addc69a7c07f14cefe0c259c36ae1a9f192",
+      "level": 3,
+      "signedBy": [
+        "example-high-court"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

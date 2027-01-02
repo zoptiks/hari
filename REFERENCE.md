@@ -2,7 +2,7 @@
 
 <!-- Generated from schema/ and vocabularies.json by scripts/generate-reference.mjs. Do not edit by hand. -->
 
-Every kind of statement and every field: 165 kinds, 796 fields of their own and 9 shared ones. How the format works is in [SPEC.md](SPEC.md).
+Every kind of statement and every field: 169 kinds, 828 fields of their own and 9 shared ones. How the format works is in [SPEC.md](SPEC.md).
 
 ## `core`
 
@@ -22,7 +22,7 @@ The first statement, which starts a record. Its fingerprint is the record's id, 
 | `vocabulary` | text | yes | `^[a-z][a-z0-9_-]{1,39}$` | What the record is about, which decides the kinds of statement it can hold. Known values are listed in vocabularies.json. |
 | `subjectKind` | text | yes | `^[a-z][a-z0-9_-]{1,39}$` | What sort of subject this record is about. Allowed values per vocabulary are listed in vocabularies.json. |
 
-These are all its fields: it takes none of the shared ones below. Known `vocabulary` and `subjectKind` pairs (from `vocabularies.json`): `animal`: `individual`, `group`; `property`: `property`, `building`, `unit`, `land`; `case`: `matter`; `machinery`: `machine`, `vehicle`, `aircraft`, `vessel`, `component`; `valuable`: `jewelry`, `gemstone`, `watch`, `artwork`, `collectible`, `item`; `education`: `learner`; `research`: `study`, `paper`, `dataset`, `artifact`, `trial`; `curriculum`: `program`, `course`, `module`, `framework`, `qualification`; `creative`: `artwork`, `edition`, `music`, `film`, `literature`, `photography`, `design`, `digital_work`; `supply`: `batch`, `lot`, `product`, `shipment`, `material`; `infrastructure`: `bridge`, `elevator`, `boiler`, `utility`, `structure`, `system`; `health`: `patient`; `ai`: `model`, `checkpoint`, `dataset`, `system`, `agent`; `environment`: `project`, `site`, `credit_batch`, `easement`, `watershed`; `media`: `capture`, `report`, `broadcast`, `claim`, `archive`; `logbook`: `pilot`, `mariner`, `operator`, `practitioner`; `organization`: `company`, `nonprofit`, `cooperative`, `association`, `hoa`; `hardware`: `device`, `server`, `hsm`, `voting_machine`, `iot`, `sensor`; `estate`: `estate`, `trust`, `archive`, `heirloom_collection`.
+These are all its fields: it takes none of the shared ones below. Known `vocabulary` and `subjectKind` pairs (from `vocabularies.json`): `animal`: `individual`, `group`; `property`: `property`, `building`, `unit`, `land`; `case`: `matter`; `machinery`: `machine`, `vehicle`, `aircraft`, `vessel`, `component`; `valuable`: `jewelry`, `gemstone`, `watch`, `artwork`, `collectible`, `item`; `education`: `learner`; `research`: `study`, `paper`, `dataset`, `artifact`, `trial`; `curriculum`: `program`, `course`, `module`, `framework`, `qualification`; `creative`: `artwork`, `edition`, `music`, `film`, `literature`, `photography`, `design`, `digital_work`; `supply`: `batch`, `lot`, `product`, `shipment`, `material`; `infrastructure`: `bridge`, `elevator`, `boiler`, `utility`, `structure`, `system`; `health`: `patient`; `ai`: `model`, `checkpoint`, `dataset`, `system`, `agent`; `environment`: `project`, `site`, `credit_batch`, `easement`, `watershed`; `media`: `capture`, `report`, `broadcast`, `claim`, `archive`; `logbook`: `pilot`, `mariner`, `operator`, `practitioner`; `organization`: `company`, `nonprofit`, `cooperative`, `association`, `hoa`; `hardware`: `device`, `server`, `hsm`, `voting_machine`, `iot`, `sensor`; `estate`: `estate`, `trust`, `archive`, `heirloom_collection`; `law`: `section`, `act`, `regulation`, `ordinance`, `constitution`, `treaty`, `court_rule`.
 
 ### `core/identifier`
 
@@ -2370,6 +2370,78 @@ Final settlement, discharge of fiduciaries and closure of the estate or trust.
 | `closedOn` | day, month or year | no |  | Date of final closure or discharge. |
 | `details` | text, up to 2000 | no |  | Final accounting approval or archival notes. |
 
+## `law` *(proposal)*
+
+A law: a section, act, regulation or local rule, with its words over time. Shows which wording someone relied on, and that nobody changed it since.
+
+### `law/identity`
+
+Which law it is. The words themselves go in law/version.
+
+[JSON Schema](schema/law/identity/v0.1.json) · `https://w3id.org/hari/law/identity/v0.1`
+
+| Field | Type | Required | Allowed | What it holds |
+| --- | --- | --- | --- | --- |
+| `jurisdiction` | text, up to 80 | yes |  | Whose law it is, by ISO 3166 code: US-CA for California, FR for France. EU for the European Union. |
+| `locality` | text, up to 200 | no |  | The city, county or district, when the law is a local one. |
+| `citation` | text, up to 300 | yes |  | How lawyers there cite it, such as Cal. Civ. Code § 1950.5. |
+| `title` | text, up to 500 | no |  | Its name or heading, as published. |
+| `collection` | text, up to 300 | no |  | The code or set of laws it belongs to, such as Civil Code. |
+| `number` | text, up to 100 | no |  | Its number in that code or set, as published. |
+| `path` | list, up to 20 | no |  | The headings above it, outermost first. |
+
+### `law/version`
+
+The words of the law for a period of time. The words are an attached file, so the signature covers every one of them.
+
+[JSON Schema](schema/law/version/v0.1.json) · `https://w3id.org/hari/law/version/v0.1`
+
+| Field | Type | Required | Allowed | What it holds |
+| --- | --- | --- | --- | --- |
+| `language` | text, up to 35 | yes | `^[a-zA-Z]{2,3}(-[a-zA-Z0-9]{2,8})*$` | The language of the words, as a BCP 47 tag such as en or fr-CA. |
+| `standing` | word | no | `official`, `consolidation`, `translation` | Whether these words are the law or an aid to reading it. A consolidation is the publisher's own text with later changes worked in. |
+| `asOf` | day, month or year | yes |  | The words were current on this day. It says nothing about later days. |
+| `effectiveOn` | day, month or year | no |  | The day these words took or take effect. |
+| `endsOn` | day, month or year | no |  | The first day these words no longer apply, when that is known. |
+| `conditional` | true or false | no |  | True when the start or end depends on something other than a date. The note or history says what. |
+| `history` | text, up to 4000 | no |  | The publisher's own note on how the law reached these words. |
+| `publisher` | [party](#party) | no |  | Who publishes the law. Not whoever copied it. |
+| `source` | [source](#source) | no |  | The publisher's copy that the words were taken from. |
+
+### `law/amendment`
+
+Something changed the law, or brought it into being.
+
+[JSON Schema](schema/law/amendment/v0.1.json) · `https://w3id.org/hari/law/amendment/v0.1`
+
+| Field | Type | Required | Allowed | What it holds |
+| --- | --- | --- | --- | --- |
+| `category` | word | yes | `enacted`, `amended`, `renumbered`, `reinstated`, `other` | What happened to it. |
+| `by` | text, up to 500 | yes |  | The act, order or decision that did it, as cited there. |
+| `effectiveOn` | day, month or year | no |  | The day the change took or takes effect. |
+| `summary` | text, up to 4000 | no |  | What changed, in plain words. This is a reading aid and not the law. |
+| `before` | SHA-256 fingerprint | no |  | The digest of the law/version statement with the earlier words. |
+| `after` | SHA-256 fingerprint | no |  | The digest of the law/version statement with the new words. |
+| `issuer` | [party](#party) | no |  | Who made the change, such as the legislature. |
+| `source` | [source](#source) | no |  | Where the publisher has the act that did it. |
+
+### `law/repeal`
+
+The law stopped applying, in whole or in part.
+
+[JSON Schema](schema/law/repeal/v0.1.json) · `https://w3id.org/hari/law/repeal/v0.1`
+
+| Field | Type | Required | Allowed | What it holds |
+| --- | --- | --- | --- | --- |
+| `category` | word | yes | `repealed`, `expired`, `replaced`, `struck_down`, `suspended`, `other` | Why it stopped. |
+| `by` | text, up to 500 | no |  | The act, order or decision that ended it, as cited there. |
+| `effectiveOn` | day, month or year | no |  | The day it stopped or stops applying. |
+| `scope` | word | yes | `whole`, `part` | Whether all of it stopped or only a part. The summary says which part. |
+| `summary` | text, up to 4000 | no |  | What stopped, in plain words. This is a reading aid and not the law. |
+| `replacedBy` | text, up to 300 | no |  | The citation of the law that took its place. |
+| `issuer` | [party](#party) | no |  | Who ended it, such as the legislature or a court. |
+| `source` | [source](#source) | no |  | Where the publisher has the act or decision. |
+
 ## Shared fields
 
 Every kind takes these, except `core/genesis`.
@@ -2480,6 +2552,7 @@ A statement can fit its JSON Schema and still be refused. A reader checks these 
 | `logbook/profile` | Must state at least one of its own fields. |
 | `organization/formation` | Must state at least one of its own fields. |
 | `hardware/build` | Must state at least one of its own fields. |
+| `law/version` | Must have `attachments`. The first is the whole wording as plain UTF-8 text. |
 
 And these, about the record as a whole:
 

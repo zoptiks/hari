@@ -1,0 +1,295 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:de6d25cc0922132e2933637d1c08c3641528157266989fa66291dc3f75a142f7",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "d024e62b8da9a80cc33261711cdd70ec",
+          "recordedAt": "2026-07-01T10:00:00Z",
+          "method": "observed",
+          "vocabulary": "law",
+          "subjectKind": "section"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-law-library",
+          "sig": "ImeYT8SIpfC9AzKVeEPkltUoNRaI3/ZbQXLiAh5yKXQs63PHv1UWKv4uuum+LOY3q/F/G0aVmM5vQ00drzpSAA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:de6d25cc0922132e2933637d1c08c3641528157266989fa66291dc3f75a142f7",
+            "digest": {
+              "sha256": "de6d25cc0922132e2933637d1c08c3641528157266989fa66291dc3f75a142f7"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/identifier/v0.1",
+        "predicate": {
+          "nonce": "ff75700b0028d030467008bebf8e2ee8",
+          "recordedAt": "2026-07-01T10:01:00Z",
+          "method": "reported",
+          "identifier": {
+            "scheme": "akn",
+            "value": "/akn/xx/act/2019-03-04/12/!main~sec_7"
+          },
+          "status": "applied"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-law-library",
+          "sig": "ydAc4wi1ZvyusCCRksQkZAQOCe1rzTqgpPw8pun4/Bz2BMDne1VeURTcErlSAjP8R7ag+XlAL+lNjAkDjcHVAg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:de6d25cc0922132e2933637d1c08c3641528157266989fa66291dc3f75a142f7",
+            "digest": {
+              "sha256": "de6d25cc0922132e2933637d1c08c3641528157266989fa66291dc3f75a142f7"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/law/identity/v0.1",
+        "predicate": {
+          "nonce": "8a979cfd8c79f217a1f8774333b7d277",
+          "recordedAt": "2026-07-01T10:02:00Z",
+          "method": "observed",
+          "jurisdiction": "XX",
+          "citation": "Barn Act 2019, s 7",
+          "title": "Shade and water",
+          "collection": "Barn Act 2019",
+          "number": "7",
+          "path": [
+            "Part 2. Care of animals",
+            "Chapter 1. Every day"
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-legislature",
+          "sig": "9Kmi+uE9XXWYH0+lF+DmI4Bjs82YZoHbjRjsJsKiL67hgAgNTKeDj0R9wiMtiAcKa9G7xN1z2cwXTelBKrPqDw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:de6d25cc0922132e2933637d1c08c3641528157266989fa66291dc3f75a142f7",
+            "digest": {
+              "sha256": "de6d25cc0922132e2933637d1c08c3641528157266989fa66291dc3f75a142f7"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/law/version/v0.1",
+        "predicate": {
+          "nonce": "972cfd4334ad595e6afec336894f95b9",
+          "recordedAt": "2026-07-01T10:03:00Z",
+          "method": "observed",
+          "attachments": [
+            {
+              "sha256": "c518a27af82c31c58a4fdbb8c0cf94bd1afb82967fc0b3cc11d686b6af238720",
+              "mediaType": "text/plain",
+              "name": "section-7-2019.txt"
+            }
+          ],
+          "language": "en",
+          "standing": "official",
+          "asOf": "2019-07-01",
+          "effectiveOn": "2019-07-01",
+          "publisher": {
+            "id": "example-legislature",
+            "kind": "organization"
+          },
+          "source": {
+            "url": "https://laws.example/2019/12/7",
+            "publishedOn": "2019-03-04"
+          }
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-legislature",
+          "sig": "pd5WN/z8mj7nxhZTRoS4DVnzdXM8KWfUNbrgCD8eMF53C1a1blWeFfz14JDcI+M2Qe4cvylqOLl/2hZJR27GAQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:de6d25cc0922132e2933637d1c08c3641528157266989fa66291dc3f75a142f7",
+            "digest": {
+              "sha256": "de6d25cc0922132e2933637d1c08c3641528157266989fa66291dc3f75a142f7"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/law/amendment/v0.1",
+        "predicate": {
+          "nonce": "794dcbfed8ec91a192950bc8fc123160",
+          "recordedAt": "2026-07-01T10:04:00Z",
+          "method": "observed",
+          "category": "enacted",
+          "by": "Barn Act 2019, No. 12",
+          "effectiveOn": "2019-07-01",
+          "after": "238956caed1dcfb2073b49de70794127a5639f94d296a97357dd6bae09797a9d",
+          "issuer": {
+            "id": "example-legislature",
+            "kind": "organization"
+          }
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-legislature",
+          "sig": "2slC2uZQEbt8wcYz8mie56hJxTFbXH3s89kHkUuzJ3qhYLPmg6pMe50tEXYiG5EAsUIWJovQvx+YHh2maIO7Bg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:de6d25cc0922132e2933637d1c08c3641528157266989fa66291dc3f75a142f7",
+            "digest": {
+              "sha256": "de6d25cc0922132e2933637d1c08c3641528157266989fa66291dc3f75a142f7"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/law/version/v0.1",
+        "predicate": {
+          "nonce": "2969436ce8942077923b50bab038da7e",
+          "recordedAt": "2026-07-01T10:05:00Z",
+          "method": "imported",
+          "attachments": [
+            {
+              "sha256": "790e449924652027c3cec5a9136e9052fea23e91af424cf6b9a5bab08c71620d",
+              "mediaType": "text/plain",
+              "name": "section-7-2024.txt"
+            }
+          ],
+          "language": "en",
+          "standing": "consolidation",
+          "asOf": "2026-06-28",
+          "effectiveOn": "2024-01-01",
+          "history": "Amended by Act No. 31 of 2023.",
+          "publisher": {
+            "id": "example-legislature",
+            "kind": "organization"
+          },
+          "source": {
+            "url": "https://laws.example/current/12/7",
+            "publishedOn": "2026-06-28",
+            "retrievedOn": "2026-07-01",
+            "sha256": "1247e9725c96a481c9d4a65beffd8c694f82935b8cdfb57ca745b63a5dafe7e0"
+          }
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-law-library",
+          "sig": "Kz38UAcNZTBPz1afFrFwQmyXVyTxFnyPyPkuFlg3hXcw4Fl9YG34ecAwX2OkXADPNQ7PmrDK0uG822YXoRiTBg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:de6d25cc0922132e2933637d1c08c3641528157266989fa66291dc3f75a142f7",
+            "digest": {
+              "sha256": "de6d25cc0922132e2933637d1c08c3641528157266989fa66291dc3f75a142f7"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/law/amendment/v0.1",
+        "predicate": {
+          "nonce": "bab87e7f6c7c95f5089f4f51704116ca",
+          "recordedAt": "2026-07-01T10:06:00Z",
+          "method": "observed",
+          "category": "amended",
+          "by": "Barn (Water) Act 2023, No. 31",
+          "effectiveOn": "2024-01-01",
+          "summary": "Water at all times instead of once a day. Sellers must say how often an animal was watered.",
+          "before": "238956caed1dcfb2073b49de70794127a5639f94d296a97357dd6bae09797a9d",
+          "after": "02975e0ab6df48b0a9b708f8aa0c1005b7815343f80b94df3def9cf050c2b3d2",
+          "issuer": {
+            "id": "example-legislature",
+            "kind": "organization"
+          }
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-legislature",
+          "sig": "FhxnN9WYfaZLCMH96Njejl0kfOZW3VIMGvTbSkhYtburyJbQd9ksZnuLP9zSwbaFgcrJSvkxEYRPPUODvRyLBw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:de6d25cc0922132e2933637d1c08c3641528157266989fa66291dc3f75a142f7",
+            "digest": {
+              "sha256": "de6d25cc0922132e2933637d1c08c3641528157266989fa66291dc3f75a142f7"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/law/repeal/v0.1",
+        "predicate": {
+          "nonce": "72c668f591c519a84855e4c95f85fc0e",
+          "recordedAt": "2026-07-01T10:07:00Z",
+          "method": "observed",
+          "category": "struck_down",
+          "by": "Herd Co v Minister [2026] XXHC 9",
+          "effectiveOn": "2026-05-20",
+          "scope": "part",
+          "summary": "Subsection (3) no longer applies. The rest stands.",
+          "issuer": {
+            "id": "example-high-court",
+            "kind": "organization"
+          },
+          "source": {
+            "url": "https://court.example/2026/9"
+          }
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-high-court",
+          "sig": "NHvo3TGOLLSN48UVVt+micDx6oGWlUqKaau+L8BNNURjphI2nh0Epect648Et7mVXQIOQHjNNQvs4H9Ecr0/Bw=="
+        }
+      ]
+    }
+  ]
+}
