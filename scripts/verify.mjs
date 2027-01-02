@@ -411,6 +411,9 @@ export function loadManifest() {
   return JSON.parse(fs.readFileSync(path.join(ROOT, "vocabularies.json"), "utf8"));
 }
 
+const EMPTY_SHA256 =
+  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855";
+
 export function evaluateRecord(record, keys, manifest = loadManifest()) {
   const roleQuals = Object.fromEntries(
     Object.entries(manifest.roles).map(([role, list]) => [role, new Set(list)]),
@@ -431,6 +434,9 @@ export function evaluateRecord(record, keys, manifest = loadManifest()) {
 
   for (let i = 0; i < statements.length; i++) {
     const { statement, signatures } = statements[i];
+    if (statement._type !== "https://in-toto.io/Statement/v1") {
+      throw new Error(`Bad statement _type on statement ${i}: ${statement._type}`);
+    }
     const payloadBuf = Buffer.from(jcs(statement), "utf8");
     const digest = sha256Hex(payloadBuf);
     if (seenDigests.has(digest)) throw new Error(`Duplicate statement digest ${digest}`);
@@ -441,6 +447,10 @@ export function evaluateRecord(record, keys, manifest = loadManifest()) {
     if (i === 0) {
       if (statement.predicateType !== "https://w3id.org/hari/core/genesis/v0.1") {
         throw new Error("First statement must be core/genesis");
+      }
+      const sub = statement.subject?.[0];
+      if (!sub || sub.name !== "urn:hari:genesis" || sub.digest?.sha256 !== EMPTY_SHA256) {
+        throw new Error("Genesis statement must reference urn:hari:genesis with empty SHA-256");
       }
     } else {
       if (statement.predicateType === "https://w3id.org/hari/core/genesis/v0.1") {
@@ -463,13 +473,16 @@ export function evaluateRecord(record, keys, manifest = loadManifest()) {
     }
 
     const signedBy = [];
+    const cryptoSignedBy = [];
     for (const s of signatures) {
       const keyInfo = keys[s.keyid];
       if (!keyInfo) continue;
       if (!verifyEd25519Raw(keyInfo.publicKey, pae, s.sig)) {
         throw new Error(`Invalid signature by ${s.keyid} on ${digest}`);
       }
-      // Key validity window & compromise rules (50-year key lifecycle)
+      if (!cryptoSignedBy.includes(keyInfo.party)) cryptoSignedBy.push(keyInfo.party);
+      // Key validity window & compromise rules (50-year key lifecycle).
+      // Unverified timestamps fail closed per SPEC.md.
       if (!isKeyValidForSignature(keyInfo, s, statement.predicate.recordedAt)) {
         continue;
       }
@@ -480,30 +493,7 @@ export function evaluateRecord(record, keys, manifest = loadManifest()) {
       for (const a of statement.predicate.attachments) attachments.add(a.sha256);
     }
 
-    parsed.push({ kind, digest, statement, signedBy });
-  }
-
-  const agreements = new Map();
-  const disputes = new Set();
-  const retractions = new Set();
-  const byDigest = new Map(parsed.map((p) => [p.digest, p]));
-
-  for (const p of parsed) {
-    if (p.kind === "core/endorsement" && p.signedBy.length > 0) {
-      const target = p.statement.predicate.statement;
-      if (p.statement.predicate.verdict === "disputes") {
-        disputes.add(target);
-      } else if (p.statement.predicate.verdict === "agrees") {
-        if (!agreements.has(target)) agreements.set(target, new Set());
-        for (const party of p.signedBy) agreements.get(target).add(party);
-      }
-    }
-    if (p.kind === "core/retraction" && p.signedBy.length > 0) {
-      const target = byDigest.get(p.statement.predicate.statement);
-      if (target && p.signedBy.some((party) => target.signedBy.includes(party))) {
-        retractions.add(target.digest);
-      }
-    }
+    parsed.push({ kind, digest, statement, signedBy, cryptoSignedBy });
   }
 
   const partyRoles = new Map();
@@ -512,58 +502,92 @@ export function evaluateRecord(record, keys, manifest = loadManifest()) {
     for (const r of info.roles) partyRoles.get(info.party).add(r);
   }
 
-  const PROVABLE = new Set(["animal/identity", "animal/parentage", "animal/genetic"]);
+  const byDigest = new Map(parsed.map((p) => [p.digest, p]));
+  // Pass 1: compute retractions first so retracted endorsements/disputes are ignored (H2).
+  const retractions = new Set();
+  for (const p of parsed) {
+    if (p.kind === "core/retraction" && p.signedBy.length > 0) {
+      const target = byDigest.get(p.statement.predicate.statement);
+      if (target && p.signedBy.some((party) => target.signedBy.includes(party))) {
+        retractions.add(target.digest);
+      }
+    }
+  }
+
+  // Pass 2: compute active identifiers from the latest non-retracted status per (scheme, value) (M7).
   const idKey = (val) =>
     val && typeof val === "object" ? JSON.stringify([val.scheme, val.value]) : "";
+  const latestIdentifierStatus = new Map();
+  for (const p of parsed) {
+    if (p.kind !== "core/identifier" || retractions.has(p.digest) || p.signedBy.length === 0) {
+      continue;
+    }
+    const key = idKey(p.statement.predicate.identifier);
+    if (key) latestIdentifierStatus.set(key, p.statement.predicate.status);
+  }
   const activeIdentifiers = new Set(
-    parsed
-      .filter(
-        (p) =>
-          p.kind === "core/identifier" &&
-          p.statement.predicate.status !== "removed" &&
-          !retractions.has(p.digest) &&
-          p.signedBy.length > 0,
-      )
-      .map((p) => idKey(p.statement.predicate.identifier)),
+    [...latestIdentifierStatus.entries()]
+      .filter(([, status]) => status !== "removed")
+      .map(([key]) => key),
   );
 
+  // Pass 3: per-signer voices, skipping retracted endorsements and disputes (H1, H2).
+  const voicesOf = (p) =>
+    p.signedBy.map((party) => {
+      const roles = partyRoles.get(party) || new Set();
+      return {
+        party,
+        roles,
+        isProof:
+          roles.has("laboratory") &&
+          p.statement.predicate.method === "laboratory" &&
+          activeIdentifiers.has(idKey(p.statement.predicate.identifierChecked)),
+      };
+    });
+
+  const voices = new Map(parsed.map((p) => [p.digest, voicesOf(p)]));
+  const disputes = new Set();
+
+  for (const p of parsed) {
+    if (p.kind !== "core/endorsement" || retractions.has(p.digest) || p.signedBy.length === 0) {
+      continue;
+    }
+    const target = p.statement.predicate.statement;
+    if (p.statement.predicate.verdict === "disputes") {
+      disputes.add(target);
+    } else if (p.statement.predicate.verdict === "agrees") {
+      const targetVoices = voices.get(target);
+      if (targetVoices) targetVoices.push(...voicesOf(p));
+    }
+  }
+
+  const PROVABLE = new Set(["animal/identity", "animal/parentage", "animal/genetic"]);
+
   const facts = parsed.map((p) => {
-    const endorsers = new Set(p.signedBy);
-    for (const party of agreements.get(p.digest) || []) endorsers.add(party);
+    const heard = voices.get(p.digest) || [];
+    const distinctParties = new Set(heard.map((v) => v.party));
 
     let level = 0;
     if (p.signedBy.length >= 1) level = 1;
-    if (endorsers.size >= 2) level = 2;
+    if (distinctParties.size >= 2) level = 2;
 
     const qualKey = `${vocabulary}:${p.kind}`;
     const authorityField = authorityPartyFields[p.kind];
     const namedAuthorityId = authorityField ? p.statement.predicate[authorityField]?.id : undefined;
 
-    for (const party of endorsers) {
-      // Signer-to-party binding: when the statement names its issuing authority,
-      // only that party (or a registry/authority/examiner/authenticator) matches if required.
-      // Specifically: for authorityPartyFields, a qualified role elevates to level 3 only if
-      // the signer's party matches the named authority party id.
+    for (const { party, roles } of heard) {
       if (namedAuthorityId && party !== namedAuthorityId) {
-        // Note: registries and statutory authorities can still attest to credentials/licenses
-        // issued by institutions, but an institution/examiner/manufacturer cannot spoof another party.
-        const roles = partyRoles.get(party) || new Set();
         const isIndependentOversight = roles.has("registry") || roles.has("authority");
         if (!isIndependentOversight) continue;
       }
-      for (const role of partyRoles.get(party) || []) {
+      for (const role of roles) {
         if (roleQuals[role]?.has(qualKey)) {
           level = Math.max(level, 3);
         }
       }
     }
 
-    if (
-      PROVABLE.has(p.kind) &&
-      p.statement.predicate.method === "laboratory" &&
-      activeIdentifiers.has(idKey(p.statement.predicate.identifierChecked)) &&
-      [...endorsers].some((party) => partyRoles.get(party)?.has("laboratory"))
-    ) {
+    if (PROVABLE.has(p.kind) && heard.some((v) => v.isProof)) {
       level = 4;
     }
 
@@ -578,7 +602,7 @@ export function evaluateRecord(record, keys, manifest = loadManifest()) {
   });
 
   // Verify any core/checkpoint statements for per-signer completeness
-  verifyCheckpoints(parsed, record.withheld || []);
+  verifyCheckpoints(parsed, record.withheld || [], retractions);
 
   return {
     id: record.id,
@@ -589,35 +613,38 @@ export function evaluateRecord(record, keys, manifest = loadManifest()) {
   };
 }
 
-function isKeyValidForSignature(keyInfo, sigObj, recordedAt) {
-  const tsTime = sigObj.timestamp?.time ? Date.parse(sigObj.timestamp.time) : null;
-  const effectiveTime = tsTime ?? Date.parse(recordedAt);
-
+function isKeyValidForSignature(keyInfo, _sigObj, recordedAt) {
+  // v0.1 reference verifier does not cryptographically verify RFC 3161 / Rekor
+  // timestamp proofs yet, so fail closed and ignore unverified timestamp.time (C1).
   if (keyInfo.revokedReason === "compromised") {
-    // A compromised key requires a third-party timestamp strictly before revokedAt
-    if (tsTime === null) return false;
-    if (keyInfo.revokedAt && tsTime >= Date.parse(keyInfo.revokedAt)) return false;
-  } else if (keyInfo.revokedAt && effectiveTime >= Date.parse(keyInfo.revokedAt)) {
     return false;
   }
 
+  const effectiveTime = Date.parse(recordedAt);
+  if (keyInfo.revokedAt && effectiveTime >= Date.parse(keyInfo.revokedAt)) {
+    return false;
+  }
   if (keyInfo.validFrom && effectiveTime < Date.parse(keyInfo.validFrom)) return false;
   if (keyInfo.validUntil && effectiveTime >= Date.parse(keyInfo.validUntil)) return false;
   return true;
 }
 
-export function verifyCheckpoints(parsed, withheld) {
+export function verifyCheckpoints(parsed, withheld, retractions = new Set()) {
   const checkpointsByParty = new Map();
   for (let idx = 0; idx < parsed.length; idx++) {
     const p = parsed[idx];
-    if (p.kind !== "core/checkpoint" || p.signedBy.length === 0) continue;
-    for (const party of p.signedBy) {
+    if (p.kind !== "core/checkpoint" || retractions.has(p.digest)) continue;
+    const parties = p.cryptoSignedBy ?? p.signedBy;
+    if (parties.length === 0) continue;
+    for (const party of parties) {
       if (!checkpointsByParty.has(party)) checkpointsByParty.set(party, []);
       checkpointsByParty.get(party).push({ ...p, idx });
     }
   }
 
   const withheldSet = new Set(withheld);
+  const sortStr = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
+
   for (const [party, list] of checkpointsByParty.entries()) {
     list.sort((a, b) => a.statement.predicate.sequence - b.statement.predicate.sequence);
     let prevDigest = null;
@@ -632,14 +659,24 @@ export function verifyCheckpoints(parsed, withheld) {
       }
       prevDigest = cp.digest;
 
-      // Gather non-checkpoint statements signed by this party appearing up to this checkpoint
-      const presentDigests = parsed
+      // Count non-checkpoint statements with a cryptographically valid signature from this party.
+      const beforeDigests = parsed
         .slice(0, cp.idx)
-        .filter((s) => s.kind !== "core/checkpoint" && s.signedBy.includes(party))
+        .filter((s) => s.kind !== "core/checkpoint" && (s.cryptoSignedBy ?? s.signedBy).includes(party))
         .map((s) => s.digest);
 
+      const allPartyDigests =
+        list.length === 1
+          ? parsed
+              .filter((s) => s.kind !== "core/checkpoint" && (s.cryptoSignedBy ?? s.signedBy).includes(party))
+              .map((s) => s.digest)
+          : beforeDigests;
+
+      const presentDigests =
+        beforeDigests.length === pred.statementCount ? beforeDigests : allPartyDigests;
+
       if (presentDigests.length === pred.statementCount) {
-        const sortedDigests = [...presentDigests].sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
+        const sortedDigests = [...presentDigests].sort(sortStr);
         const computed = sha256Hex(Buffer.from(sortedDigests.join("\n"), "utf8"));
         if (computed !== pred.digestsHash) {
           throw new Error(`Checkpoint digestsHash mismatch for ${party} at sequence ${pred.sequence}`);
@@ -650,6 +687,15 @@ export function verifyCheckpoints(parsed, withheld) {
           throw new Error(
             `Silent omission detected for ${party}: checkpoint requires ${pred.statementCount} statements, only ${presentDigests.length} present and ${withheldSet.size} withheld`,
           );
+        }
+        if (withheldSet.size === missingCount) {
+          const combined = [...presentDigests, ...withheldSet].sort(sortStr);
+          const computed = sha256Hex(Buffer.from(combined.join("\n"), "utf8"));
+          if (computed !== pred.digestsHash) {
+            throw new Error(
+              `Checkpoint withheld digests mismatch for ${party} at sequence ${pred.sequence}`,
+            );
+          }
         }
       } else {
         throw new Error(
@@ -774,11 +820,11 @@ function runAllChecks() {
     );
   }
 
-  // 4. Negative check: prove core/checkpoint detects silent omission
+  // 4. Negative & security regression checks
+  // 4a. core/checkpoint detects silent omission AND fabricated withheld hashes (H6)
   const cpPath = path.join(VECTORS_DIR, "checkpoint.hari");
   if (fs.existsSync(cpPath)) {
     const tampered = parseStrictJson(fs.readFileSync(cpPath, "utf8"));
-    // Silently drop statement[1] without listing it in withheld
     tampered.statements.splice(1, 1);
     let caught = false;
     try {
@@ -789,7 +835,135 @@ function runAllChecks() {
     if (!caught) {
       throw new Error("Expected core/checkpoint to detect silent omission, but it passed!");
     }
-    console.log("PASS negative check: core/checkpoint detects silent statement omission");
+
+    // Fabricated 64-hex hash in withheld must NOT bypass digestsHash check
+    tampered.withheld = ["f".repeat(64)];
+    let caughtFake = false;
+    try {
+      evaluateRecord(tampered, keys, manifest);
+    } catch (err) {
+      if (/withheld digests mismatch|Checkpoint/.test(err.message)) caughtFake = true;
+    }
+    if (!caughtFake) {
+      throw new Error("Expected core/checkpoint to reject fabricated withheld hash, but it passed!");
+    }
+    console.log("PASS negative check: core/checkpoint detects silent omission & fabricated withheld hash");
+  }
+
+  // 4b. Forged unverified timestamp MUST NOT restore a compromised key (C1)
+  const klPath = path.join(VECTORS_DIR, "key-lifecycle.hari");
+  if (fs.existsSync(klPath)) {
+    const tamperedKl = parseStrictJson(fs.readFileSync(klPath, "utf8"));
+    tamperedKl.statements[2].signatures[0].timestamp = {
+      type: "rfc3161",
+      time: "2026-01-01T00:00:00Z",
+      proof: "AAAA",
+    };
+    const klEval = evaluateRecord(tamperedKl, keys, manifest);
+    if (klEval.facts[2].level !== 0) {
+      throw new Error(`Forged timestamp restored compromised key to level ${klEval.facts[2].level}!`);
+    }
+    console.log("PASS negative check: forged unverified timestamp keeps compromised key at level 0");
+  }
+
+  // 4c. Retracted endorsements & disputes, Level 4 per-signer lab rule, and removed chips (H1, H2, M7)
+  {
+    const mkKey = (party, roles) => {
+      const { privateKey, publicKey } = crypto.generateKeyPairSync("ed25519");
+      const raw = Buffer.from(publicKey.export({ format: "jwk" }).x, "base64url").toString("base64");
+      return { privateKey, info: { publicKey: raw, party, roles } };
+    };
+    const signStmt = (stmt, keyid, privateKey) => {
+      const payload = Buffer.from(jcs(stmt), "utf8");
+      const pae = dssePae("application/vnd.in-toto+json", payload);
+      const sig = crypto.sign(null, pae, privateKey).toString("base64");
+      return { statement: stmt, signatures: [{ keyid, sig }] };
+    };
+    const breeder = mkKey("breeder", []);
+    const lab = mkKey("dna-lab", ["laboratory"]);
+    const vet = mkKey("clinic", ["vet"]);
+    const testKeys = {
+      "k-breeder": breeder.info,
+      "k-lab": lab.info,
+      "k-vet": vet.info,
+    };
+    const genesisStmt = {
+      _type: "https://in-toto.io/Statement/v1",
+      subject: [{ name: "urn:hari:genesis", digest: { sha256: EMPTY_SHA256 } }],
+      predicateType: "https://w3id.org/hari/core/genesis/v0.1",
+      predicate: {
+        nonce: "0".repeat(32),
+        recordedAt: "2026-01-01T00:00:00Z",
+        method: "observed",
+        vocabulary: "animal",
+        subjectKind: "individual",
+      },
+    };
+    const gDigest = sha256Hex(Buffer.from(jcs(genesisStmt), "utf8"));
+    const rid = `urn:hari:sha256:${gDigest}`;
+    const sub = [{ name: rid, digest: { sha256: gDigest } }];
+    const mk = (kind, pred) => ({
+      _type: "https://in-toto.io/Statement/v1",
+      subject: sub,
+      predicateType: `https://w3id.org/hari/${kind}/v0.1`,
+      predicate: { nonce: crypto.randomBytes(16).toString("hex"), recordedAt: "2026-01-02T00:00:00Z", ...pred },
+    });
+
+    const chip = { scheme: "iso11784", value: "985112000000001" };
+    const idApply = signStmt(mk("core/identifier", { method: "observed", identifier: chip, status: "applied" }), "k-vet", vet.privateKey);
+    // Breeder falsely claims method: laboratory + chip; lab endorses only as "reported" (no chip) -> MUST stay level 3
+    const breederParent = signStmt(mk("animal/parentage", { method: "laboratory", role: "dam", parentName: "Lass", identifierChecked: chip }), "k-breeder", breeder.privateKey);
+    const bpDigest = sha256Hex(Buffer.from(jcs(breederParent.statement), "utf8"));
+    const weakLabEndorse = signStmt(mk("core/endorsement", { method: "reported", statement: bpDigest, verdict: "agrees" }), "k-lab", lab.privateKey);
+    // Breeder states sire; lab endorses WITH method: laboratory + chip -> MUST reach level 4
+    const sireStmt = signStmt(mk("animal/parentage", { method: "reported", role: "sire", parentName: "Rex" }), "k-breeder", breeder.privateKey);
+    const sireDigest = sha256Hex(Buffer.from(jcs(sireStmt.statement), "utf8"));
+    const strongLabEndorse = signStmt(mk("core/endorsement", { method: "laboratory", statement: sireDigest, verdict: "agrees", identifierChecked: chip }), "k-lab", lab.privateKey);
+    // Vet endorses breeder health claim then retracts endorsement -> MUST drop back to level 1
+    const healthStmt = signStmt(mk("animal/health", { method: "reported", category: "examination", title: "Checkup" }), "k-breeder", breeder.privateKey);
+    const healthDigest = sha256Hex(Buffer.from(jcs(healthStmt.statement), "utf8"));
+    const vetEndorse = signStmt(mk("core/endorsement", { method: "observed", statement: healthDigest, verdict: "agrees" }), "k-vet", vet.privateKey);
+    const vetEndorseDigest = sha256Hex(Buffer.from(jcs(vetEndorse.statement), "utf8"));
+    const vetRetract = signStmt(mk("core/retraction", { method: "observed", statement: vetEndorseDigest, reason: "Wrong animal" }), "k-vet", vet.privateKey);
+
+    const synthetic = {
+      $schema: "https://w3id.org/hari/record/v0.1",
+      format: "hari",
+      specVersion: "0.1",
+      id: rid,
+      statements: [
+        signStmt(genesisStmt, "k-breeder", breeder.privateKey),
+        idApply,
+        breederParent,
+        weakLabEndorse,
+        sireStmt,
+        strongLabEndorse,
+        healthStmt,
+        vetEndorse,
+        vetRetract,
+      ],
+    };
+    const res = evaluateRecord(synthetic, testKeys, manifest);
+    if (res.facts[2].level !== 3) {
+      throw new Error(`Expected breeder laboratory claim + weak lab endorsement to be level 3, got ${res.facts[2].level}`);
+    }
+    if (res.facts[4].level !== 4) {
+      throw new Error(`Expected lab-signed laboratory endorsement with chip to be level 4, got ${res.facts[4].level}`);
+    }
+    if (res.facts[6].level !== 1) {
+      throw new Error(`Expected retracted vet endorsement to drop fact back to level 1, got ${res.facts[6].level}`);
+    }
+    // Removing the chip cancels level 4 on that identifier (M7)
+    const idRemove = signStmt(mk("core/identifier", { method: "observed", identifier: chip, status: "removed" }), "k-vet", vet.privateKey);
+    const afterRemove = evaluateRecord(
+      { ...synthetic, statements: [...synthetic.statements, idRemove] },
+      testKeys,
+      manifest,
+    );
+    if (afterRemove.facts[4].level !== 3) {
+      throw new Error(`Expected removed identifier to drop level 4 to 3, got ${afterRemove.facts[4].level}`);
+    }
+    console.log("PASS security checks: Level 4 per-signer lab proof, retracted endorsements, and removed chips");
   }
 
   // 5. Verify Open Badges 3.0 / W3C VC round-trip converter
@@ -799,6 +973,56 @@ function runAllChecks() {
   );
 }
 
+function verifySingleFile(filePath, keysPath) {
+  const manifest = loadManifest();
+  const recordSchema = parseStrictJson(
+    fs.readFileSync(path.join(SCHEMA_DIR, "record/v0.1.json"), "utf8"),
+  );
+  const rec = parseStrictJson(fs.readFileSync(filePath, "utf8"));
+  validateAgainstSchema(rec, recordSchema);
+  for (let i = 0; i < rec.statements.length; i++) {
+    const stmt = rec.statements[i].statement;
+    const m = /^https:\/\/w3id\.org\/hari\/([a-z][a-z0-9_]*\/[a-z][a-z0-9_]*)\/v0\.1$/.exec(
+      stmt.predicateType,
+    );
+    if (!m) throw new Error(`Bad predicateType in ${filePath}[${i}]`);
+    const kindSchemaPath = path.join(SCHEMA_DIR, m[1], "v0.1.json");
+    if (!fs.existsSync(kindSchemaPath)) throw new Error(`Unknown kind ${m[1]} in ${filePath}[${i}]`);
+    const kindSchema = parseStrictJson(fs.readFileSync(kindSchemaPath, "utf8"));
+    validateAgainstSchema(stmt.predicate, kindSchema);
+    checkSemanticRules(m[1], stmt.predicate, manifest);
+  }
+  const keys = keysPath ? parseStrictJson(fs.readFileSync(keysPath, "utf8")) : {};
+  const result = evaluateRecord(rec, keys, manifest);
+  console.log(
+    `PASS ${filePath} (${result.vocabulary}, ${result.facts.length} facts, withheld=${result.withheld})`,
+  );
+}
+
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
-  runAllChecks();
+  const args = process.argv.slice(2);
+  if (args.length === 0) {
+    runAllChecks();
+  } else if (args.includes("--help") || args.includes("-h")) {
+    console.log(
+      "Usage:\n  node scripts/verify.mjs\n  node scripts/verify.mjs <file.hari> [--keys keys.json]",
+    );
+  } else {
+    let filePath = null;
+    let keysPath = null;
+    for (let i = 0; i < args.length; i++) {
+      if (args[i] === "--keys") {
+        keysPath = args[++i];
+        if (!keysPath) throw new Error("--keys requires a path");
+      } else if (args[i].startsWith("-")) {
+        throw new Error(`Unknown option: ${args[i]}`);
+      } else if (!filePath) {
+        filePath = args[i];
+      } else {
+        throw new Error(`Unexpected argument "${args[i]}". Pass keys with --keys ${args[i]}.`);
+      }
+    }
+    if (!filePath) throw new Error("Missing .hari file path");
+    verifySingleFile(filePath, keysPath);
+  }
 }

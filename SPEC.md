@@ -140,6 +140,23 @@ in-toto names a subject by its digest, and a dog or a house has none. So the
 first statement is a `core/genesis` statement, and its digest is the record's
 id. No company issues it and no database has to exist for it to stay valid.
 
+Every statement MUST carry `"_type": "https://in-toto.io/Statement/v1"`. The
+first (`core/genesis`) statement MUST set `subject` to:
+
+```json
+[
+  {
+    "name": "urn:hari:genesis",
+    "digest": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+]
+```
+
+where the digest is the SHA-256 of empty bytes. Every subsequent statement MUST
+set `subject` to `[{ "name": record.id, "digest": { "sha256": genesisDigest } }]`.
+
 Two people can start records for the same subject. Microchips, parcel numbers
 and docket numbers are how that is noticed; joining two records is not in
 v0.1.
@@ -347,16 +364,27 @@ vet". Each reader keeps its own list of keys and roles.
 
 *(The complete machine-readable role matrix for all 20 vocabularies lives in `vocabularies.json`.)*
 
-When a statement names the authority that issued or created it (`issuer`,
-`institution`, `body` or `maker`), a signer's role only lifts the statement to
-level 3 if the signer's `party` in the reader's trust policy matches that party
-id (except for an independent `registry` or `authority`). A trusted university
-cannot sign a level 3 degree claiming a different university as `issuer`.
+When a statement names the authority that issued or created it (as registered
+in `authorityPartyFields` in `vocabularies.json`, including `issuer`,
+`institution`, `body`, `maker`, `board`, `publisher`, `provider`, `engineer`,
+`developer`, `registry`, `instructor`, `examiner`, `auditor` and `witness`), a
+signer's role only lifts the statement to level 3 if the signer's `party` in
+the reader's trust policy matches that party id (except for an independent
+`registry` or `authority`). A trusted university cannot sign a level 3 degree
+claiming a different university as `issuer`.
 
-No role lifts evidence, custody or a file check above level 2. **Only an
-animal's identity, parentage and genetics can reach level 4.** DNA ties a
-sample to its animal; nothing does that for a paint chip, a serial plate, a
-grading report or an exhibit.
+A retracted endorsement or dispute MUST be ignored when computing confirmation,
+qualification or disputed status.
+
+No role lifts case evidence, case custody or a file check above level 2.
+**Only an animal's identity, parentage and genetics can reach level 4.** To
+reach level 4, a party holding the `laboratory` role MUST itself sign a
+statement (either the original statement or a non-retracted `agrees`
+endorsement) carrying `"method": "laboratory"` and an `identifierChecked` whose
+`(scheme, value)` is currently active on the record (judged by the latest
+non-retracted `core/identifier` statement—a later `"status": "removed"` cancels
+an earlier `"applied"`). DNA ties a sample to its animal; nothing does that for
+a paint chip, a serial plate, a grading report or an exhibit.
 
 **A level is never stored.** It is worked out each time from the signatures,
 so nobody can write a higher one into the file.
@@ -404,9 +432,21 @@ Pack only the files that the statements left in the copy name.
 A signer can append a `core/checkpoint` statement committing to a monotonic
 `sequence`, the `statementCount` of non-checkpoint statements they have made on
 this record so far, and `digestsHash` (the SHA-256 of those sorted digests,
-joined by newlines). A reader checks each checkpoint against the signer's
-present statements plus `withheld`: if a holder drops a statement without
-listing it in `withheld`, the count or digest mismatch catches it.
+joined by newlines). When a signer's checkpoint is present in a copy, a reader
+checks it against the statements bearing a cryptographically valid signature
+from that party plus `withheld`:
+
+- If a holder drops a statement without listing it in `withheld`, the count or
+  digest mismatch catches it.
+- When the number of missing statements equals the number of unique digests in
+  `withheld`, the reader MUST recompute `digestsHash` over the union of present
+  and `withheld` digests; fabricated hashes fail the check.
+- When `withheld` contains more digests than are missing for that signer (for
+  example, statements withheld from other signers), exact hash reconciliation
+  may be inconclusive and readers should note that.
+- A checkpoint only catches omissions when the checkpoint itself is present in
+  the copy; dropping both a statement and the signer's checkpoint removes that
+  check unless the recipient knows the expected checkpoint sequence.
 
 For status-bearing facts where a later event could happen outside the file
 (`education/license`, `valuable/loss`, `machinery/encumbrance`), a statement
@@ -418,15 +458,25 @@ revocation, lien or theft registries were not checked.
 
 Each signature object in `signatures[]` may carry an optional `timestamp`
 (`type`: `rfc3161` or `rekor`, `time`, and base64 `proof`) proving the
-signature existed at or before that time. A reader's trust policy can attach
-`validFrom`, `validUntil`, `revokedAt` and `revokedReason` (`superseded` or
-`compromised`) to each key:
+signature existed at or before that time. The timestamp message imprint MUST be
+the SHA-256 digest of the raw 64-byte Ed25519 signature bytes
+(`SHA-256(base64_decode(signature.sig))`).
+
+A reader MUST ignore `timestamp.time` unless it has cryptographically verified
+`timestamp.proof` against a trusted TSA or transparency log and confirmed that
+the imprint matches `signature.sig`. Readers that do not implement timestamp
+proof verification MUST fail closed and treat `timestamp` as absent (optionally
+warning that an unverified timestamp is present).
+
+A reader's trust policy can attach `validFrom`, `validUntil`, `revokedAt` and
+`revokedReason` (`superseded` or `compromised`) to each key:
 
 - A **superseded** (cleanly rotated) key keeps validating statements signed
   before `validUntil` / `revokedAt`.
-- A **compromised** key only validates statements that carry a verified
-  third-party `timestamp` strictly before `revokedAt`; untimestamped claims
-  from a compromised key drop to level 0.
+- A **compromised** key only validates statements that carry a
+  **cryptographically verified** third-party `timestamp` strictly before
+  `revokedAt`; untimestamped statements—and statements whose timestamp proof
+  cannot be verified—drop to level 0.
 
 ## What a signature does not prove
 

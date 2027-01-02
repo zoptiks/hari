@@ -247,12 +247,36 @@ export function runConverterSelfTest() {
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
-  if (process.argv.includes("--test")) {
+  const args = process.argv.slice(2);
+  if (args.length === 0 || args.includes("--help") || args.includes("-h")) {
+    console.log(
+      "Usage:\n  node scripts/convert-openbadges.mjs --test\n  node scripts/convert-openbadges.mjs <openbadge.json> [--out <predicate.json>]",
+    );
+    process.exit(0);
+  }
+  if (args.includes("--test")) {
     const res = runConverterSelfTest();
     console.log(
       `PASS Open Badges 3.0 round-trip converter (title="${res.predicate.title}", reported ${res.exportLost.length} lost items)`,
     );
+    process.exit(0);
+  }
+  const inputPath = args[0];
+  const outIdx = args.indexOf("--out");
+  const outPath = outIdx >= 0 ? args[outIdx + 1] : null;
+  if (outIdx >= 0 && !outPath) {
+    console.error("Error: --out requires a file path.");
+    process.exit(1);
+  }
+  const badge = JSON.parse(fs.readFileSync(inputPath, "utf8"));
+  const result = fromOpenBadge(badge);
+  const output = `${JSON.stringify(result, null, 2)}\n`;
+  if (outPath) {
+    fs.writeFileSync(outPath, output);
+    console.log(
+      `Wrote education/credential predicate + lost report to ${outPath} (${result.lost.length} lost item(s))`,
+    );
   } else {
-    console.log("Usage: node scripts/convert-openbadges.mjs --test");
+    process.stdout.write(output);
   }
 }

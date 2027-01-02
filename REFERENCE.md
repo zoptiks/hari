@@ -2,7 +2,7 @@
 
 <!-- Generated from schema/ and vocabularies.json by scripts/generate-reference.mjs. Do not edit by hand. -->
 
-Every kind of statement and every field: 165 kinds, 794 fields of their own and 9 shared ones. How the format works is in [SPEC.md](SPEC.md).
+Every kind of statement and every field: 165 kinds, 796 fields of their own and 9 shared ones. How the format works is in [SPEC.md](SPEC.md).
 
 ## `core`
 
@@ -126,6 +126,7 @@ What the animal is: species, breed, sex, birth and looks. It states at least one
 | `birthType` | word | no | `captive`, `wild`, `unknown` | Whether it was born in human care or in the wild. |
 | `callName` | text, up to 200 | no |  | What people call it. |
 | `markings` | text, up to 1000 | no |  | Colors, patterns and scars that help tell it apart. |
+| `identifierChecked` | [identifier](#identifier) | no |  | The chip or tag read when the sample was taken. |
 
 ### `animal/parentage`
 
@@ -139,6 +140,7 @@ Who one of its parents is. It names the parent in at least one way.
 | `parentId` | record id | no |  | The id of the parent's own record, when it has one. |
 | `parentIdentifier` | [identifier](#identifier) | no |  | A chip, tag or registration number of the parent. |
 | `parentName` | text, up to 200 | no |  | The parent's name, for an animal only known by name. |
+| `identifierChecked` | [identifier](#identifier) | no |  | The chip or tag read when the sample was taken. |
 
 ### `animal/health`
 

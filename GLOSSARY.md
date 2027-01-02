@@ -65,7 +65,7 @@ the specification wins.
 | --------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | **Holder**      | Whoever has the file and decides what to share from it. Not always the owner of the subject.                                 |
 | **Withheld**    | Left out on purpose. The file lists the fingerprints of withheld statements, so the reader sees that something was left out. |
-| **Omitted**     | Left out without saying so. Caught when the signer issued a `core/checkpoint` covering the missing statement.                |
+| **Omitted**     | Left out without saying so. Caught when a signer's `core/checkpoint` covering that statement is present in the copy.         |
 | **Handoff**     | Passing a record on with its history and signatures intact: breeder to family, seller to buyer, graduate to employer.         |
 | **Reader**      | A person or program that opens a record and decides what to trust.                                                           |
 | **Converter**   | Code that turns a record into another system's format, or back. It must say what couldn't cross.                             |

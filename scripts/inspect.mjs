@@ -232,22 +232,68 @@ ${cards}
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const args = process.argv.slice(2);
   if (args.length === 0 || args.includes("--help") || args.includes("-h")) {
-    console.log("Usage: node scripts/inspect.mjs <file.hari|file.hari.zip> [--keys keys.json] [--json] [--html [out.html]]");
+    console.log(
+      "Usage: node scripts/inspect.mjs <file.hari|file.hari.zip> [--keys keys.json | --example-keys] [--json] [--html [out.html]]",
+    );
     process.exit(0);
   }
-  const filePath = args[0];
-  const keysIdx = args.indexOf("--keys");
-  const keysPath = keysIdx >= 0 ? args[keysIdx + 1] : path.join(ROOT, "test/vectors/keys.json");
+  let filePath = null;
+  let keysPath = null;
+  let useExampleKeys = false;
+  let wantJson = false;
+  let wantHtml = false;
+  let htmlOutPath = null;
+
+  for (let i = 0; i < args.length; i++) {
+    const arg = args[i];
+    if (arg === "--keys") {
+      keysPath = args[++i];
+      if (!keysPath) {
+        console.error("Error: --keys requires a path to a keys.json file.");
+        process.exit(1);
+      }
+    } else if (arg === "--example-keys") {
+      useExampleKeys = true;
+    } else if (arg === "--json") {
+      wantJson = true;
+    } else if (arg === "--html") {
+      wantHtml = true;
+      if (args[i + 1] && !args[i + 1].startsWith("--")) {
+        htmlOutPath = args[++i];
+      }
+    } else if (arg.startsWith("-")) {
+      console.error(`Error: Unknown option "${arg}".`);
+      process.exit(1);
+    } else if (!filePath) {
+      filePath = arg;
+    } else {
+      console.error(
+        `Error: Unexpected argument "${arg}". Pass a key file with --keys ${arg}.`,
+      );
+      process.exit(1);
+    }
+  }
+  if (!filePath) {
+    console.error("Error: Missing input .hari or .hari.zip file.");
+    process.exit(1);
+  }
+  if (!keysPath) {
+    keysPath = path.join(ROOT, "test/vectors/keys.json");
+    if (!useExampleKeys && !wantJson && !(wantHtml && !htmlOutPath)) {
+      console.error(
+        "Note: No --keys provided; using bundled test/vectors/keys.json (example keys).",
+      );
+    }
+  }
+
   const report = inspectRecord(filePath, keysPath);
-  if (args.includes("--json")) {
+  if (wantJson) {
     console.log(JSON.stringify(report, null, 2));
-  } else if (args.includes("--html")) {
+  } else if (wantHtml) {
     const html = renderHtml(report);
-    const htmlIdx = args.indexOf("--html");
-    const outPath = args[htmlIdx + 1] && !args[htmlIdx + 1].startsWith("--") ? args[htmlIdx + 1] : null;
-    if (outPath) {
-      fs.writeFileSync(outPath, html);
-      console.log(`Wrote HTML view to ${outPath}`);
+    if (htmlOutPath) {
+      fs.writeFileSync(htmlOutPath, html);
+      console.log(`Wrote HTML view to ${htmlOutPath}`);
     } else {
       process.stdout.write(html);
     }

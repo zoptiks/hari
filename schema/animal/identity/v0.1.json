@@ -122,6 +122,10 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 1000
+    },
+    "identifierChecked": {
+      "description": "The chip or tag read when the sample was taken.",
+      "$ref": "#/$defs/identifier"
     }
   },
   "required": [
