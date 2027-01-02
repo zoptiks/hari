@@ -512,6 +512,21 @@ export function evaluateRecord(record, keys, manifest = loadManifest()) {
     for (const r of info.roles) partyRoles.get(info.party).add(r);
   }
 
+  const PROVABLE = new Set(["animal/identity", "animal/parentage", "animal/genetic"]);
+  const idKey = (val) =>
+    val && typeof val === "object" ? JSON.stringify([val.scheme, val.value]) : "";
+  const activeIdentifiers = new Set(
+    parsed
+      .filter(
+        (p) =>
+          p.kind === "core/identifier" &&
+          p.statement.predicate.status !== "removed" &&
+          !retractions.has(p.digest) &&
+          p.signedBy.length > 0,
+      )
+      .map((p) => idKey(p.statement.predicate.identifier)),
+  );
+
   const facts = parsed.map((p) => {
     const endorsers = new Set(p.signedBy);
     for (const party of agreements.get(p.digest) || []) endorsers.add(party);
@@ -541,6 +556,15 @@ export function evaluateRecord(record, keys, manifest = loadManifest()) {
           level = Math.max(level, 3);
         }
       }
+    }
+
+    if (
+      PROVABLE.has(p.kind) &&
+      p.statement.predicate.method === "laboratory" &&
+      activeIdentifiers.has(idKey(p.statement.predicate.identifierChecked)) &&
+      [...endorsers].some((party) => partyRoles.get(party)?.has("laboratory"))
+    ) {
+      level = 4;
     }
 
     return {

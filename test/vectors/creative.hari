@@ -2,7 +2,7 @@
   "$schema": "https://w3id.org/hari/record/v0.1",
   "format": "hari",
   "specVersion": "0.1",
-  "id": "urn:hari:sha256:34d41317830008f3d2d99c22223bdb354d87b7bf9d9a1bd8f55bd731daa80490",
+  "id": "urn:hari:sha256:72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f",
   "statements": [
     {
       "statement": {
@@ -17,8 +17,8 @@
         ],
         "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
         "predicate": {
-          "nonce": "0899b83d0ce968dd116711d1e98fd6b6",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "f85b49fa3fa234b43038737ac510e1a6",
+          "recordedAt": "2024-09-01T10:00:00Z",
           "method": "observed",
           "vocabulary": "creative",
           "subjectKind": "photography"
@@ -27,7 +27,7 @@
       "signatures": [
         {
           "keyid": "example-artist",
-          "sig": "n+TVmk4XnzOD0djkrPcjKeZh3TIKXV6BA8Ape/kPgIsU4iurUoA+N5gIjmAfpt7sfbJgu/bEGpXbZ/wjVIUFCA=="
+          "sig": "lfWK1UVWZJYoNWdK2crmck78WDtY8+rYyUsjS8fMM4CxT74Vi1+pN5PoFxw1Jp6lBvjKqk/8WlA7QzAMgbLIAA=="
         }
       ]
     },
@@ -36,31 +36,27 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:34d41317830008f3d2d99c22223bdb354d87b7bf9d9a1bd8f55bd731daa80490",
+            "name": "urn:hari:sha256:72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f",
             "digest": {
-              "sha256": "34d41317830008f3d2d99c22223bdb354d87b7bf9d9a1bd8f55bd731daa80490"
+              "sha256": "72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/creative/work/v0.1",
         "predicate": {
-          "nonce": "53ea118eca7c6443877a9e61aca4bbd0",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "76ab5d07047846574bdc3b4fe363adc7",
+          "recordedAt": "2024-09-01T10:05:00Z",
           "method": "observed",
           "category": "photography",
-          "title": "Winter Harbor I",
-          "medium": "Silver gelatin print from 4x5 negative",
-          "createdOn": "2025-02",
-          "catalogueRef": {
-            "scheme": "studio.cat",
-            "value": "WH-2025-01"
-          }
+          "title": "Solstice Tide, Cape Flattery",
+          "medium": "Archival pigment print on Hahnemuhle Photo Rag",
+          "occurredOn": "2024-06-21"
         }
       },
       "signatures": [
         {
           "keyid": "example-artist",
-          "sig": "KRBvmLBUT3uRSRopLS4WaISKhrrbrTLHFm463yz0GPqTxGFnEcwPPVnZcVTwNx0Bm6LEgSmKfj0AF1cS0OACBA=="
+          "sig": "sxRSTiY+uY9hWdl6FZ325M8GDjAh6lyf4wbhKZ2Z9Yx8c6CVDryTHqvEHeUzpC7aGq2dQwo8Uwq/p4Nzp9nIBA=="
         }
       ]
     },
@@ -69,16 +65,16 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:34d41317830008f3d2d99c22223bdb354d87b7bf9d9a1bd8f55bd731daa80490",
+            "name": "urn:hari:sha256:72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f",
             "digest": {
-              "sha256": "34d41317830008f3d2d99c22223bdb354d87b7bf9d9a1bd8f55bd731daa80490"
+              "sha256": "72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/creative/contributor/v0.1",
         "predicate": {
-          "nonce": "8f6f502a2181c044a8160af50b21ef41",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "4fec51649b15ecd404a7addccd72f45c",
+          "recordedAt": "2024-09-01T10:10:00Z",
           "method": "observed",
           "party": {
             "id": "example-artist",
@@ -91,7 +87,7 @@
       "signatures": [
         {
           "keyid": "example-artist",
-          "sig": "NQnU8MSPmrU6ycrYs+ZJCj4nm/ldMPcmAHqiVGmhuSBqKgkQ+tZ9RBwS0Ez9jco7N1UcFMc4txWhF4uuwBq7Dg=="
+          "sig": "9DCJKZvjUytNzNQpEL9l35xc2rblAjDI5sw20q46RMGPJFK36uV9EsxL7bXffpe7AYfchLTIbGHAizeYpn74Cg=="
         }
       ]
     },
@@ -100,26 +96,31 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:34d41317830008f3d2d99c22223bdb354d87b7bf9d9a1bd8f55bd731daa80490",
+            "name": "urn:hari:sha256:72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f",
             "digest": {
-              "sha256": "34d41317830008f3d2d99c22223bdb354d87b7bf9d9a1bd8f55bd731daa80490"
+              "sha256": "72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/creative/edition/v0.1",
         "predicate": {
-          "nonce": "2a66d302d842be776e4d90ec2630a0ea",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "caf0d328bc09ea1e0bbde6befe3642d7",
+          "recordedAt": "2024-09-05T11:00:00Z",
           "method": "observed",
-          "label": "1-15 + 2 AP",
-          "editionSize": 15,
-          "artistProofs": 2
+          "label": "Edition of 10 + 2 AP",
+          "editionSize": 10,
+          "artistProofs": 2,
+          "fabricator": {
+            "id": "example-print-studio",
+            "kind": "organization"
+          },
+          "details": "Signed and numbered verso on 24x36 inch baryta paper."
         }
       },
       "signatures": [
         {
-          "keyid": "example-artist",
-          "sig": "Il+314+PC59s+lcFpioPvzbO7b50x1FttHM3Ygg7OPMRp6oLgaQ59pPyh9rVp/MJz3WuqoK298l8nYhXNH2UDQ=="
+          "keyid": "example-print-studio",
+          "sig": "0a+FFa2VC6MBEnaht81aj6nDXU1OPYJM85sqI5NzS59HADmavTW19f3XFcWHhbdl7/jhGYJ62y0nmSGD+gCWCg=="
         }
       ]
     },
@@ -128,30 +129,26 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:34d41317830008f3d2d99c22223bdb354d87b7bf9d9a1bd8f55bd731daa80490",
+            "name": "urn:hari:sha256:72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f",
             "digest": {
-              "sha256": "34d41317830008f3d2d99c22223bdb354d87b7bf9d9a1bd8f55bd731daa80490"
+              "sha256": "72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/creative/rights/v0.1",
         "predicate": {
-          "nonce": "55a37c90125675835367b23c81f716b4",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "77a1a15f33721354cc5c080cc565c960",
+          "recordedAt": "2024-09-06T10:00:00Z",
           "method": "observed",
           "category": "copyright",
-          "holder": {
-            "id": "example-artist",
-            "kind": "person"
-          },
           "license": "All Rights Reserved",
-          "territory": "worldwide"
+          "terms": "Exhibition and catalog reproduction permitted with credit; no commercial syndication."
         }
       },
       "signatures": [
         {
-          "keyid": "example-artist",
-          "sig": "7QFkeo/aK1Fvkhz4EScFw4bO5ifwELOp2bR+QlKwEyq9a8nHseyWRj2Qi1SC57xXe5Cw1aUciU6kJZbGLq0lAw=="
+          "keyid": "example-art-publisher",
+          "sig": "q/CLArrQEKQ1dsbrydEU6Pa/5K8uT6RBhZLH/7LhvWnAPCT0lM45kI3yWRQLW9S2GNI/aZ8aKOISBCw2JG+fCw=="
         }
       ]
     },
@@ -160,29 +157,59 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:34d41317830008f3d2d99c22223bdb354d87b7bf9d9a1bd8f55bd731daa80490",
+            "name": "urn:hari:sha256:72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f",
             "digest": {
-              "sha256": "34d41317830008f3d2d99c22223bdb354d87b7bf9d9a1bd8f55bd731daa80490"
+              "sha256": "72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/creative/release/v0.1",
+        "predicate": {
+          "nonce": "d204e92e9330cec8a19a61b58c55be5d",
+          "recordedAt": "2024-10-11T12:00:00Z",
+          "method": "observed",
+          "category": "unveiling",
+          "title": "Pacific Northwest Monograph Portfolio Release",
+          "venue": "Cascade Editions, Seattle",
+          "identifier": {
+            "scheme": "isbn",
+            "value": "978-0-00-000001-7"
+          },
+          "occurredOn": "2024-10-10"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-art-publisher",
+          "sig": "uP8X04rKOF9pw3hMBkcKjM6rofqiTz9U6YrzxU1TSvddX2lw9qAE9tVfG9l5qem3NGCNR6v2hEfu2eiwhOMfDg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f",
+            "digest": {
+              "sha256": "72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/creative/exhibition/v0.1",
         "predicate": {
-          "nonce": "03a6221e98eab3ef1dd4d419b3480954",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "c0891a123bcb444cd9da264ba1b9ad2c",
+          "recordedAt": "2025-02-02T14:00:00Z",
           "method": "observed",
-          "title": "Northern Light",
-          "venue": "Example Museum of Photography",
-          "city": "Portland",
-          "country": "US",
-          "startedOn": "2026-03-01",
-          "endedOn": "2026-06-15"
+          "title": "Coastlines in Transition",
+          "venue": "Pacific Modern Art Museum",
+          "occurredOn": "2025-02-01"
         }
       },
       "signatures": [
         {
-          "keyid": "example-artist",
-          "sig": "OwOBsOSbCNTF98Y1zq+ulZIvZY8lfL6JETg2q/3CPMWN8J5HAEzZBNO8aOqrJLDaiHBuPsFFZ+zPH2W98WhADw=="
+          "keyid": "example-museum",
+          "sig": "aAjXu9YFsARDPl/ToqUU4h7kzAZ0BQTQ4rMK+mpmKJpijKKPRP4IncPIwoPmWL+Wy2jDJ7iND16IJy6gYa9wCg=="
         }
       ]
     },
@@ -191,34 +218,66 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:34d41317830008f3d2d99c22223bdb354d87b7bf9d9a1bd8f55bd731daa80490",
+            "name": "urn:hari:sha256:72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f",
             "digest": {
-              "sha256": "34d41317830008f3d2d99c22223bdb354d87b7bf9d9a1bd8f55bd731daa80490"
+              "sha256": "72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/creative/attribution/v0.1",
         "predicate": {
-          "nonce": "567c6e1b7c1a74b3d8754826333a85c6",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "d4712046aa66f021fc4f1fb0c7347878",
+          "recordedAt": "2025-02-16T10:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-06-20",
-          "category": "estate_archive",
-          "verdict": "authorized_edition",
-          "result": "Matches studio negative register and archival master file digest.",
+          "category": "master_file",
+          "verdict": "authentic",
+          "result": "Master TIFF checksum matches artist studio archive and museum acquisition record.",
           "attachments": [
             {
-              "sha256": "158d83e4b57c0c890bbd5c8246ecfcaf0d6e92ebae5bbdaf7f3014cca4b039a6",
+              "name": "solstice-tide-contact.txt",
               "mediaType": "text/plain",
-              "name": "master-proof.txt"
+              "sha256": "8cdb533a5934daf6133d79cfe79c21f10b010f09ec21ccab0056c25bca09de6d"
             }
-          ]
+          ],
+          "occurredOn": "2025-02-15"
         }
       },
       "signatures": [
         {
-          "keyid": "example-archive",
-          "sig": "EUMBuDzZ0NYPtWgb+3mWxeVfteiGEPguSObfbffz14oZNUG222YmBxGsNM0oI0uYHMeaGg/HG1sj9kMs1pD1Dw=="
+          "keyid": "example-museum",
+          "sig": "SPR329g/VDZjQ2ayWjQBKgFInyM4EF3yeqAhBPWD8jJRD8pDvRsQeTG8sImepAmEXE8GpG+10g+Fnk7ey3hGCg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f",
+            "digest": {
+              "sha256": "72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/creative/derivative/v0.1",
+        "predicate": {
+          "nonce": "6fa339590b38d314955df6019271052f",
+          "recordedAt": "2026-01-12T15:00:00Z",
+          "method": "observed",
+          "relation": "reissue",
+          "sourceIdentifier": {
+            "scheme": "studio-neg",
+            "value": "CF-2024-0621-04"
+          },
+          "details": "Duotone plate edition prepared for retrospective catalog.",
+          "occurredOn": "2026-01-12"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-artist",
+          "sig": "7PbIRYMut+r+TaZgnqU+ZyA1TR5sstKg9NUSL/CT/q0g3tNBnCPr7CTDd15hS+ghk7k4QdUFX3bveyHaXaDsAw=="
         }
       ]
     }

@@ -16,18 +16,18 @@
     "party": "example-owner",
     "roles": []
   },
-  "example-inspector": {
-    "publicKey": "a+BvTs7DLHaYVxNh37/PySxtEs0Of2uV+iW8YeS2nLM=",
-    "party": "example-inspector",
-    "roles": [
-      "inspector"
-    ]
-  },
   "example-recorder": {
     "publicKey": "Lxyqfh/K4Yqx+kyaUDPtiW1WvyR5z1izGFSJHYk0bjw=",
     "party": "example-recorder",
     "roles": [
       "registry"
+    ]
+  },
+  "example-inspector": {
+    "publicKey": "a+BvTs7DLHaYVxNh37/PySxtEs0Of2uV+iW8YeS2nLM=",
+    "party": "example-inspector",
+    "roles": [
+      "inspector"
     ]
   },
   "example-firm": {
@@ -42,45 +42,6 @@
       "court"
     ]
   },
-  "example-oem": {
-    "publicKey": "GTVS8V3aFV6AD/a8Lm3u6NTA8SlGu62ZmY1+KCVBZn0=",
-    "party": "example-oem",
-    "roles": [
-      "manufacturer"
-    ]
-  },
-  "example-operator": {
-    "publicKey": "pfKUFiRCtec2WTS2UFzFcAMnMyPX/lSMWxULyQzA6Ys=",
-    "party": "example-operator",
-    "roles": []
-  },
-  "example-lab": {
-    "publicKey": "v/VsbdPqJeYRj78F05XlXLLkX26VV+WMl3eEF6Tm7pc=",
-    "party": "example-lab",
-    "roles": [
-      "laboratory"
-    ]
-  },
-  "example-collector": {
-    "publicKey": "v2zM+1Pq/4yVaLdcABfyC9nxP69olgq4lcTEsVL3u2o=",
-    "party": "example-collector",
-    "roles": []
-  },
-  "example-gemlab": {
-    "publicKey": "noWx1GNLGVJ1HJ4tsL02d3Uy2fjk4x3ivbGY22gh6/c=",
-    "party": "example-gemlab",
-    "roles": [
-      "laboratory",
-      "authenticator"
-    ]
-  },
-  "example-appraiser": {
-    "publicKey": "kx0wHXs3ZJ3rry9ubmZZm0VDC6LoMwTprhwLiqgl910=",
-    "party": "example-appraiser",
-    "roles": [
-      "appraiser"
-    ]
-  },
   "example-learner": {
     "publicKey": "Py2Qu4WQEDHdMu7E/NjurKnxukzLwvuTxy6g+IGKMdM=",
     "party": "example-learner",
@@ -93,25 +54,17 @@
       "institution"
     ]
   },
-  "example-board": {
-    "publicKey": "Yt7mi510y5Dm6M8/WFLpi7yF0NjAyVMWw8nlFbfRtjM=",
-    "party": "example-board",
-    "roles": [
-      "examiner",
-      "authority"
-    ]
-  },
-  "example-employer": {
-    "publicKey": "6yQZ2duRP7XhfOrc1n0wWYWkhbsGPsmsSckGTtyGlos=",
-    "party": "example-employer",
-    "roles": []
-  },
   "example-checkpoint-oem": {
     "publicKey": "xdvjZflIkXF5WBnYCWhFCNgWfcvZHequ6JGgZIzhGqI=",
     "party": "example-checkpoint-oem",
     "roles": [
       "manufacturer"
     ]
+  },
+  "example-lifecycle-farm": {
+    "publicKey": "/zB31OnYKJYmSV7q9IH+c0I8+ozBKoDoTRnbVACrtwI=",
+    "party": "example-lifecycle-farm",
+    "roles": []
   },
   "example-rotated-vet": {
     "publicKey": "D4D02jtu3uXz3PHicQHxNcujJbBnQTvPWKJZnBa6QeY=",
@@ -134,223 +87,456 @@
     "revokedAt": "2026-09-01T00:00:00Z",
     "revokedReason": "compromised"
   },
-  "example-lifecycle-farm": {
-    "publicKey": "/zB31OnYKJYmSV7q9IH+c0I8+ozBKoDoTRnbVACrtwI=",
-    "party": "example-lifecycle-farm",
+  "example-kennel": {
+    "publicKey": "jknRPrG7J/RfAxcwfyMfgDd1CojCUxZ4RknpC5f2lvY=",
+    "party": "example-kennel",
     "roles": []
   },
-  "example-researcher": {
-    "publicKey": "3/BI1LMVUnYqs2vmxb6hu8XwZJMBEW0eCKGzV8Zp6BA=",
-    "party": "example-researcher",
+  "example-handler": {
+    "publicKey": "RaGr8GxpJ9l8m1v/qCe6IgRkws36t0jwKl5mcS0tRVc=",
+    "party": "example-handler",
     "roles": []
+  },
+  "example-dna-lab": {
+    "publicKey": "KUfXV4xpKDCDyFzDluex2aY8AHsVOFKW5SfC5/sgJ6g=",
+    "party": "example-dna-lab",
+    "roles": [
+      "laboratory"
+    ]
+  },
+  "example-kennel-club": {
+    "publicKey": "UE+XjhHazOsw2qTkpSj9P7l6LWDzXvnAjbP382v7liE=",
+    "party": "example-kennel-club",
+    "roles": [
+      "registry"
+    ]
+  },
+  "example-dog-vet": {
+    "publicKey": "yYT9SaqKuInIllGZ2B27vDQVv6J/70WYFekBScHwid4=",
+    "party": "example-dog-vet",
+    "roles": [
+      "vet"
+    ]
+  },
+  "example-seller": {
+    "publicKey": "8tfKKRIEmLmBczo76KhKbRNUIRmdfpSoxwFI2aYvqfg=",
+    "party": "example-seller",
+    "roles": []
+  },
+  "example-buyer": {
+    "publicKey": "rCi2FE7qB5jy0pYW7pTscVpgoZji7qOegD9HJcZpZis=",
+    "party": "example-buyer",
+    "roles": []
+  },
+  "example-surveyor": {
+    "publicKey": "2DuN0z3GykL2jkiQUJIN987ntilz02tUDw75cBlqaOM=",
+    "party": "example-surveyor",
+    "roles": [
+      "surveyor"
+    ]
+  },
+  "example-city-building": {
+    "publicKey": "AdMmVjRA66OscNURWS+DrOSo2+YPx1mxc5t844HVkgw=",
+    "party": "example-city-building",
+    "roles": [
+      "authority"
+    ]
+  },
+  "example-land-registry": {
+    "publicKey": "X5GaTgQ1wF5VHdOBRyXLYDZPJL/ojzdcP5QBth/TsqE=",
+    "party": "example-land-registry",
+    "roles": [
+      "registry"
+    ]
+  },
+  "example-counsel": {
+    "publicKey": "CTfBS0QxDRQUC//0xuWbV+l6941pszefKIGrT2ge8Ok=",
+    "party": "example-counsel",
+    "roles": []
+  },
+  "example-civil-court": {
+    "publicKey": "DoQDSo9hyBbo/zQ5QfnX7JhgSV2rWlzaluTX6n9N9MY=",
+    "party": "example-civil-court",
+    "roles": [
+      "court"
+    ]
+  },
+  "example-oem": {
+    "publicKey": "LLEdkY8n0MV0gPEPygJVQy664PjGqfFhWvkqRw8pNkg=",
+    "party": "example-oem",
+    "roles": [
+      "manufacturer"
+    ]
+  },
+  "example-cal-lab": {
+    "publicKey": "bLtux25madEE17lceWHYztL5A9vpuTkFOaRHmkkC7cE=",
+    "party": "example-cal-lab",
+    "roles": [
+      "laboratory"
+    ]
+  },
+  "example-mach-inspector": {
+    "publicKey": "xwASW5Cm4n3oqw/QyytMU0/yeXR2eTRl8vVoSwcUI78=",
+    "party": "example-mach-inspector",
+    "roles": [
+      "inspector"
+    ]
+  },
+  "example-mach-registry": {
+    "publicKey": "/0S62HXnKefXlC3gIUSSaX7Gg622utVo+mzPGu2vp+M=",
+    "party": "example-mach-registry",
+    "roles": [
+      "registry"
+    ]
+  },
+  "example-factory-a": {
+    "publicKey": "TSlz66Vp2GWuVhbI4v6sC/nyLDuGR6ib0SekUJ10FDE=",
+    "party": "example-factory-a",
+    "roles": []
+  },
+  "example-factory-b": {
+    "publicKey": "bKUXbZKl0FlvrH5kwQWBbZV2APDhM3KDRBDWGJLfVoM=",
+    "party": "example-factory-b",
+    "roles": []
+  },
+  "example-jeweler": {
+    "publicKey": "xLBovhYwGbrAbOfiy3fKytJRQJRT25x1vzl8MAQbA+A=",
+    "party": "example-jeweler",
+    "roles": [
+      "manufacturer"
+    ]
+  },
+  "example-gem-lab": {
+    "publicKey": "XYsO9N9BrCMAe9pOdedSZqn+eDr/tW/6Yc8rvMbrkeA=",
+    "party": "example-gem-lab",
+    "roles": [
+      "laboratory",
+      "authenticator"
+    ]
+  },
+  "example-appraiser": {
+    "publicKey": "yGecl0ONEl8nW2yoILPBaPLFM1l8daaWndKtO88NkWo=",
+    "party": "example-appraiser",
+    "roles": [
+      "appraiser"
+    ]
+  },
+  "example-art-registry": {
+    "publicKey": "4rSI5lgnBCZDdjXqAETPIjqMuPgsQBSVdxVwS2ZVL/0=",
+    "party": "example-art-registry",
+    "roles": [
+      "registry"
+    ]
+  },
+  "example-collector": {
+    "publicKey": "EuAjZC9FqsHSwEGStYACMbNIBZjcFfAsLgDyRS+7ORA=",
+    "party": "example-collector",
+    "roles": []
+  },
+  "example-grad-learner": {
+    "publicKey": "wJVaY0G6YeSLwA+aFPnUa6TkfqHkg0luRf3DSzKDA1U=",
+    "party": "example-grad-learner",
+    "roles": []
+  },
+  "example-state-uni": {
+    "publicKey": "inCr4LabHMdntxOshg2wBrE7t+Tx/IpWSF+UG0MD5+s=",
+    "party": "example-state-uni",
+    "roles": [
+      "institution"
+    ]
+  },
+  "example-exam-board": {
+    "publicKey": "7I7ExDHDo/p9dQkOPuVNs+EshjaUQvec3GyA/2ph/WY=",
+    "party": "example-exam-board",
+    "roles": [
+      "examiner",
+      "authority"
+    ]
+  },
+  "example-eng-firm": {
+    "publicKey": "t/eeE0eBXO6zel1+6hQAmnn05eSyzsSiexh7/hlqcSg=",
+    "party": "example-eng-firm",
+    "roles": []
+  },
+  "example-research-uni": {
+    "publicKey": "nLV6p2RWBRDRjdPX6GNSybjB81jBXbAdfyQCIsudJjU=",
+    "party": "example-research-uni",
+    "roles": [
+      "institution"
+    ]
   },
   "example-irb": {
-    "publicKey": "epjLB0KgCMKPtxqumkZQQfMaXqwGFo/7N3/tZma7BPA=",
+    "publicKey": "Z6oats61VDusaL7NnQEnkXvzGWELrlJSVgQsP1f/KhI=",
     "party": "example-irb",
     "roles": [
       "ethics_board"
     ]
   },
   "example-journal": {
-    "publicKey": "I0gVCX7Cri/WXTLnOG2lARz6WaGGp2lA+r0sT46rTCs=",
+    "publicKey": "KqJc07Y4isTU3RWtB5sHLTGa+5WlpLW+Q4ywUt1XZLQ=",
     "party": "example-journal",
     "roles": [
       "publisher"
     ]
   },
-  "example-replicator": {
-    "publicKey": "TtNjy3mvaGSx/ua7JxRParGidjb7eZ2JCjfe9YVrj+k=",
-    "party": "example-replicator",
+  "example-rep-lab": {
+    "publicKey": "W5KEsPK7TfsPLAbztDI+CCsSOquZZ9Hg3WphOPPMBMY=",
+    "party": "example-rep-lab",
     "roles": [
       "laboratory"
     ]
   },
-  "example-curriculum-u": {
-    "publicKey": "XZsHOSm06+6NXz/NjVvqYo68qWBItRrlFoAEsvvkTAE=",
-    "party": "example-curriculum-u",
+  "example-curr-uni": {
+    "publicKey": "mdTievcK9G7GnWK3dxCpuL/bpwsw4p5Is85QyYQvuv4=",
+    "party": "example-curr-uni",
     "roles": [
       "institution"
     ]
   },
   "example-accreditor": {
-    "publicKey": "fL6CD2kez78xKIS4xCdQ+/VrEcKM7AFQmz7TZiZkuD0=",
+    "publicKey": "Addohsy56OmqFu4sLnK0H53kwlMXT9PAzJRptW/gUws=",
     "party": "example-accreditor",
     "roles": [
       "accreditor"
     ]
   },
   "example-artist": {
-    "publicKey": "p7SqbGUKZuQGx6pUwXdthVJUsQkE6Qp7FtGUMfoAR1Y=",
+    "publicKey": "rPaNqukV78Jg6f/rXswCYSVtRHYalAuppYNS76907R4=",
     "party": "example-artist",
     "roles": []
   },
-  "example-archive": {
-    "publicKey": "4h9AS2F2+SBREFjCOZHq4kcgcIS0rK/HxpQEjxlGgtU=",
-    "party": "example-archive",
-    "roles": [
-      "authenticator"
-    ]
-  },
-  "example-producer": {
-    "publicKey": "ItNwtDAr4MZPR0LhcIYm8P4lXLVUxLKy0DQlO9D9BE4=",
-    "party": "example-producer",
+  "example-print-studio": {
+    "publicKey": "M2xEoYDH3cBHkIjpWcdfyewhl2faCuv9nKlWmrZuB8A=",
+    "party": "example-print-studio",
     "roles": [
       "manufacturer"
     ]
   },
-  "example-supply-lab": {
-    "publicKey": "Dj7sjZHBkCerXBFI8v+rIP7QtlfiPj7uaVoc+tnEfyE=",
-    "party": "example-supply-lab",
+  "example-art-publisher": {
+    "publicKey": "wC00RSsT9gQeSiwkxDvcqm267Se6JsUjiy8fHa4poM0=",
+    "party": "example-art-publisher",
+    "roles": [
+      "publisher"
+    ]
+  },
+  "example-museum": {
+    "publicKey": "7WHbZkCPjSJMZ6Gbr+HgZW3XbQIppRg88hqOAVwwF5A=",
+    "party": "example-museum",
+    "roles": [
+      "institution",
+      "authenticator"
+    ]
+  },
+  "example-coffee-coop": {
+    "publicKey": "/8woGE/nd+FBmNdsUMh3BpmZWDdafym/p2VadTGSBdI=",
+    "party": "example-coffee-coop",
+    "roles": [
+      "manufacturer"
+    ]
+  },
+  "example-food-lab": {
+    "publicKey": "b9ij3eWJa7d0q6ElgeOKEOrQS0gJa3tPKcfP5Lq20Cs=",
+    "party": "example-food-lab",
     "roles": [
       "laboratory"
     ]
   },
-  "example-certifier": {
-    "publicKey": "22EVT3OJAzXqeru1SqtkPmDFBtwMrokYDL56OJ6wyes=",
-    "party": "example-certifier",
+  "example-organic-cert": {
+    "publicKey": "CkSv+DbMXmJh3mdKT8IryY9fgS39Ysv68B2BrMLsDHA=",
+    "party": "example-organic-cert",
     "roles": [
       "certifier"
     ]
   },
-  "example-engineer": {
-    "publicKey": "yrEnP7HQX7qJ97mtuKwxtIixHu9itZaj9BDUtJGfahA=",
-    "party": "example-engineer",
+  "example-food-authority": {
+    "publicKey": "DEkPEbHUPZGZgVK7Z6qnqk+uhk3yf9NLVemFW51fyn8=",
+    "party": "example-food-authority",
+    "roles": [
+      "authority"
+    ]
+  },
+  "example-bridge-pe": {
+    "publicKey": "Zw3W3TPku81xP5JOSOPEnaIL6tNmQZhR2SZskxuRFxY=",
+    "party": "example-bridge-pe",
     "roles": [
       "engineer"
     ]
   },
-  "example-bridge-inspector": {
-    "publicKey": "wz5jnZPViqJmMs/cJWnqKC4rlifnEkCfOUxJUe/jn/E=",
-    "party": "example-bridge-inspector",
-    "roles": [
-      "inspector"
-    ]
-  },
   "example-dot": {
-    "publicKey": "ezBuKtNN/dcWhvKfXeiQqOJ4orQ3tlaaKm54tgD03rU=",
+    "publicKey": "5/sRsYlWDIW/diFFBkbprH+/wPeVCocab8IDKlyYtBU=",
     "party": "example-dot",
     "roles": [
       "authority"
     ]
   },
+  "example-bridge-inspector": {
+    "publicKey": "PcGI9/YlhBMQusnuxUkSHhhykOGAJdrsK95FsYsx1ws=",
+    "party": "example-bridge-inspector",
+    "roles": [
+      "inspector"
+    ]
+  },
   "example-patient": {
-    "publicKey": "sTypN/Ipkn0Rl4j+DOCFpK44A/c8Bg5ZafZNsr+6ReM=",
+    "publicKey": "AD5EaltF/K5JCs6SEvELFelEVRL74SijLMCKd8NaeUs=",
     "party": "example-patient",
     "roles": []
   },
   "example-clinician": {
-    "publicKey": "9bkQtuWfYaAoulVFDQWv7NTkws+PBrJt29grsjutjbs=",
+    "publicKey": "Cjp1VXFAjiCGzgHAEoJwJnHlmKbgzjD+SL7DUqLnCBY=",
     "party": "example-clinician",
     "roles": [
       "clinician"
     ]
   },
-  "example-clinlab": {
-    "publicKey": "Yr62mNqGtR1qq0zD3AeLECi/i+5zcRIzZcEgIRGN+10=",
-    "party": "example-clinlab",
+  "example-clinical-lab": {
+    "publicKey": "FpHPZ+XbwMuBmHpXtcYicBfC2aGOKxyb5tQ+CBqwZBw=",
+    "party": "example-clinical-lab",
     "roles": [
       "laboratory"
     ]
   },
+  "example-health-registry": {
+    "publicKey": "MIZKS4V4TtfFJCoxev3FSwCh50tdBGi1jGKYJkDpgsA=",
+    "party": "example-health-registry",
+    "roles": [
+      "registry"
+    ]
+  },
   "example-ai-dev": {
-    "publicKey": "5Fs8wrdPhtJZ3XRTl3fxSm84PuztPxFLfpyliDracWg=",
+    "publicKey": "1QPkHAYCRjgjBtoP5wSmqYHbaQhIsQpCWeNs27z6Npk=",
     "party": "example-ai-dev",
     "roles": [
       "manufacturer"
     ]
   },
-  "example-redteam": {
-    "publicKey": "WK0aQ55W+bjuTjs/5mj+l8GP5xxvsgmi57/+st8USA0=",
-    "party": "example-redteam",
+  "example-ai-auditor": {
+    "publicKey": "kDPmZkF5151UFLsUxTCy23l+fsIq0n/ydXWlh1gq9dQ=",
+    "party": "example-ai-auditor",
     "roles": [
-      "auditor"
+      "auditor",
+      "laboratory"
     ]
   },
-  "example-env-steward": {
-    "publicKey": "uTWGCaIAoQOLY+BOm7QPuDuWI1/uQQHtOKuxwuB9xbc=",
-    "party": "example-env-steward",
+  "example-ai-regulator": {
+    "publicKey": "S01PeKYPcZRBVkW5maSMt+8EQFCBEh0O5McQyo+oyyM=",
+    "party": "example-ai-regulator",
+    "roles": [
+      "authority"
+    ]
+  },
+  "example-forest-steward": {
+    "publicKey": "NdxJvzgbPMc0qE1gjbh95XuaI5y8JgWd9tTdZuBHpc0=",
+    "party": "example-forest-steward",
     "roles": []
   },
-  "example-carbon-reg": {
-    "publicKey": "daMOr7IJDB4nm1fbD0rMkeFHFt3TkO4LIQuhem6CWng=",
-    "party": "example-carbon-reg",
+  "example-carbon-registry": {
+    "publicKey": "Dkwgx3GI3465lXh9XUrqt+rx5BaT+ZwhGy8eH0bA234=",
+    "party": "example-carbon-registry",
     "roles": [
       "registry"
     ]
   },
   "example-mrv-auditor": {
-    "publicKey": "9R/u76589wBR0WgVO3xiZJ7sYu9Qp9/BbpmKO9UUIyA=",
+    "publicKey": "7Hmbe53qSIRLMZae+JxWDATszssAgGQbOUTEqyF30n0=",
     "party": "example-mrv-auditor",
     "roles": [
-      "auditor"
+      "auditor",
+      "laboratory"
     ]
   },
+  "example-photojourno": {
+    "publicKey": "YY9UdpEaEaP7qtp0AinfJJwaqfUyyYht19ALu/I7ok4=",
+    "party": "example-photojourno",
+    "roles": []
+  },
   "example-newsroom": {
-    "publicKey": "ItYhjNClLe7qfhG142s4a/HxM6XW0pGQWUpsgWftuc4=",
+    "publicKey": "fSJlWSZobvRvTrDNgcHrj7VhaKvCmu4YO02TZ9geErY=",
     "party": "example-newsroom",
     "roles": [
       "publisher"
     ]
   },
-  "example-factchecker": {
-    "publicKey": "06W8R8L1rkd5CKlYkS91m5iDARYu71Di1IRb1jO1TGY=",
-    "party": "example-factchecker",
+  "example-fact-checker": {
+    "publicKey": "scVDxt/Pgf2s7/599Mw75zZHrYHevWjmJvk319jEESc=",
+    "party": "example-fact-checker",
     "roles": [
       "fact_checker"
     ]
   },
   "example-pilot": {
-    "publicKey": "DelVAbqtASNeWaY/Urb8cUbhIld4/iGzKqYcRqw0Pqg=",
+    "publicKey": "ET/lyd2BsY9oQ7VXH2eiKVv92OJukkLHVKVIr3c81AU=",
     "party": "example-pilot",
     "roles": []
   },
-  "example-chief-pilot": {
-    "publicKey": "ZqeFfz2ZmtbytHvjYmMKlQyy1eHzmTRwRWWb6KWZCwA=",
-    "party": "example-chief-pilot",
+  "example-cfi": {
+    "publicKey": "C4Vq/V8Nfg1Ipa7id5jjJVR4t0pXOriIxkRawZLCGkg=",
+    "party": "example-cfi",
     "roles": [
       "examiner"
     ]
   },
-  "example-coop": {
-    "publicKey": "Me9cjTSaj4WAXa+XKpS8D0zvXxxWZiVZzHuBHyC84ZE=",
-    "party": "example-coop",
+  "example-dpe": {
+    "publicKey": "AKq1O8vlAp4agaxM/jc0cWlnHHI6EY1WPWJaYAsXbgk=",
+    "party": "example-dpe",
+    "roles": [
+      "examiner",
+      "authority"
+    ]
+  },
+  "example-coop-sec": {
+    "publicKey": "ZtzNqkwe/cSmU5hGqbOkV1EnT/cJ7Os2eblIS6LziaQ=",
+    "party": "example-coop-sec",
     "roles": []
   },
-  "example-cpa-auditor": {
-    "publicKey": "oYs1itX00cXpo+78ZDlL3DXRwyJ2SXwTbg+A2AIDqag=",
-    "party": "example-cpa-auditor",
+  "example-state-sos": {
+    "publicKey": "YGcR8EWFIfUHIhq7IYUosWiRNYL9FLOaSb9nxlrS9dQ=",
+    "party": "example-state-sos",
+    "roles": [
+      "registry",
+      "authority"
+    ]
+  },
+  "example-soc2-auditor": {
+    "publicKey": "E8WrllT69ketyuXxrtJJEPWqX6LZz8sSElny4e/13YA=",
+    "party": "example-soc2-auditor",
     "roles": [
       "auditor"
     ]
   },
-  "example-hw-vendor": {
-    "publicKey": "Lqaj2nNHtcm4t5zg8wD25u1gR4Rp/G9qQ34YFhY5YCQ=",
-    "party": "example-hw-vendor",
+  "example-hsm-oem": {
+    "publicKey": "fcv4p/edamjeivFCEmWehzZMbrTOm+pzSPwFdDPD43A=",
+    "party": "example-hsm-oem",
     "roles": [
       "manufacturer"
     ]
   },
   "example-fips-lab": {
-    "publicKey": "fjw/gf4/KxWu1EGVkfjdBsKrISDTXv2RM1EKS7Sc1zc=",
+    "publicKey": "A7fv5wPSwsaHa+Txy/cG63bcCJyq/kD6wwqSUk+/ywo=",
     "party": "example-fips-lab",
     "roles": [
-      "laboratory"
+      "laboratory",
+      "auditor"
     ]
   },
+  "example-dc-ops": {
+    "publicKey": "KSCqPkbiOoO37g+bepttIs6f6WeQ6jWVerDkaznchio=",
+    "party": "example-dc-ops",
+    "roles": []
+  },
   "example-executor": {
-    "publicKey": "PrSuFqEFLeE6HEfx54vl1SM0Z/ozUIboJaxI3dtjvgw=",
+    "publicKey": "rnD1T5SSC1EiYGc9OHfaO3R+7qfaz3nxaefZPFizvYU=",
     "party": "example-executor",
     "roles": []
   },
   "example-notary": {
-    "publicKey": "qPaZAKHH0CSh9WdnT9v4EYf4K0AhNyHtH70Bpbjt77E=",
+    "publicKey": "2cNlYKBMxN1lOwf68aH4wFlvU2b76QWQlxLEdtKQdu8=",
     "party": "example-notary",
     "roles": [
       "notary"
     ]
   },
   "example-probate-court": {
-    "publicKey": "DNwc/f5Yubmq3cI3J5IbEdPbG2sN+ph135MqcwsnXGg=",
+    "publicKey": "jwSsTYmJNWgcRo/oHOgCC/SMo8woTYThsnOUj2tC/XU=",
     "party": "example-probate-court",
     "roles": [
       "court"

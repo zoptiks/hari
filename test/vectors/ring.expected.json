@@ -1,54 +1,94 @@
 {
-  "id": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
+  "id": "urn:hari:sha256:9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870",
   "vocabulary": "valuable",
   "withheld": 0,
   "attachments": [
-    "920fa6a0e3776a431532306005a6fea0263172264bd706c29de233bb04a486d7"
+    "7f2e4391fc767be3a2a88444ea17ccc56224f3390ec74f72c5a64bb282293a31"
   ],
   "facts": [
     {
       "kind": "core/genesis",
-      "digest": "a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
+      "digest": "9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870",
       "level": 1,
       "signedBy": [
-        "example-collector"
-      ],
-      "isDisputed": false,
-      "isRetracted": false
-    },
-    {
-      "kind": "valuable/description",
-      "digest": "5277e01c708320129c386f8abb2fbea453f8131b67cd4774b43a3a3fdece7133",
-      "level": 1,
-      "signedBy": [
-        "example-collector"
+        "example-jeweler"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "core/identifier",
-      "digest": "4e7e66ce1624c4d3f9d91c2078184c071066cd68e530d04a5672b2c9038010c8",
+      "digest": "b5c07563dded29deecdfec09b926727c3abe0bf7936ef43bf02ecd47e47c514a",
       "level": 3,
       "signedBy": [
-        "example-gemlab"
+        "example-jeweler"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "valuable/description",
+      "digest": "25cf6a6ea17817886139968f89561acc92453d6f93ebcfd69dcecf1bbe88d2c6",
+      "level": 3,
+      "signedBy": [
+        "example-jeweler"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "valuable/creation",
+      "digest": "f320f3c9532883a4eb0d26ffaaee436213d6c38770c3b1736233e8644f30feb9",
+      "level": 3,
+      "signedBy": [
+        "example-jeweler"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "valuable/authentication",
-      "digest": "dd0e1fea9cc6033dbd33799b2a59e8f5312c929e8a16071a00d91a9a65c95432",
+      "digest": "d88ec097ff298ffd90f3538171d45babde44236b4fa1a86481367c654425fdf7",
       "level": 3,
       "signedBy": [
-        "example-gemlab"
+        "example-gem-lab"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "valuable/condition",
+      "digest": "c4f6daac2df45f99af0bccaeffe0808e1d7f3b70c60f2710607fb959458e399a",
+      "level": 3,
+      "signedBy": [
+        "example-appraiser"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "valuable/service",
+      "digest": "8c08621df12d92e3fe1d622a40ad53ef802503e8f1adc5a5c16f619f038ac2e9",
+      "level": 3,
+      "signedBy": [
+        "example-jeweler"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "valuable/provenance",
+      "digest": "2faa0676ecc5fda7d6dfa24e399c6fedcb30e08d34da90797e2a91cd6464237a",
+      "level": 3,
+      "signedBy": [
+        "example-art-registry"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "valuable/disclosure",
-      "digest": "656485081ba6377e17d099c73b4056c85a9c508d7b89091c54a341e5f55b3e1a",
+      "digest": "dca1c48d96f6260f815738559ead9f13e308cbbc26c0bf6237408c9c0d6bde5b",
       "level": 1,
       "signedBy": [
         "example-collector"
@@ -58,17 +98,27 @@
     },
     {
       "kind": "core/endorsement",
-      "digest": "051c77095156fc3ed6cb00a3e9f2f1bc114168bc0dad5c08851891037a4cacf4",
+      "digest": "8566fdb13c4a39f141f51acb446998019fc30a745cfc7c7d3bcc37148d6f97b0",
       "level": 1,
       "signedBy": [
-        "example-gemlab"
+        "example-gem-lab"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "valuable/encumbrance",
+      "digest": "a2b7d7d8c75187fddbbdaccf589e261772f5b48892aa19e10d99197fc537e340",
+      "level": 3,
+      "signedBy": [
+        "example-art-registry"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "valuable/valuation",
-      "digest": "4d117797a004d6608103bbfbe15cc4fdf987d28b3b974b08524d3a9a31c20387",
+      "digest": "45e8bf6124c3834913a84448eb52e06dc45c3ee12ec35f8da3c43c5f77a0daac",
       "level": 3,
       "signedBy": [
         "example-appraiser"
@@ -77,11 +127,11 @@
       "isRetracted": false
     },
     {
-      "kind": "valuable/provenance",
-      "digest": "26c78a6eaa242c63ec278ca42ce642edbb31f66a6e4af1564318e6bd08269bd4",
-      "level": 1,
+      "kind": "valuable/loss",
+      "digest": "5e8b5157149e5bd6aa93dc3165e241746b198ed96eb93024767e2d13f3332565",
+      "level": 3,
       "signedBy": [
-        "example-collector"
+        "example-art-registry"
       ],
       "isDisputed": false,
       "isRetracted": false

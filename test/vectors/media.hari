@@ -2,7 +2,7 @@
   "$schema": "https://w3id.org/hari/record/v0.1",
   "format": "hari",
   "specVersion": "0.1",
-  "id": "urn:hari:sha256:bb335f2b81e3e9bd951613b19041bd2e0503caf2bf86dc64907eeaff955b947b",
+  "id": "urn:hari:sha256:5640f1bf4dd240e5a01f5d2d209882b9aeee77e2feddb588428cedbfc2364eb7",
   "statements": [
     {
       "statement": {
@@ -17,8 +17,8 @@
         ],
         "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
         "predicate": {
-          "nonce": "a8bceca2712be43563ce7c7fedec2bdf",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "f0facbf5a7bd0e53d787f366b68d2930",
+          "recordedAt": "2026-04-02T07:15:00Z",
           "method": "observed",
           "vocabulary": "media",
           "subjectKind": "capture"
@@ -26,8 +26,8 @@
       },
       "signatures": [
         {
-          "keyid": "example-newsroom",
-          "sig": "mq4PHgDXAD8XsHst1aDlRFqfRG1QVsFCYGEERRr42iWwz+zcZbVhRCiv1D9qDXkcPlB+Ka0X5cCcDxtdL91NDg=="
+          "keyid": "example-photojourno",
+          "sig": "KokAmMck8+eWWiWVR+fabVrJp/R+W3vWQ3aHZlSmb8ZAtoA80FYJcoWg2jzZ0XM8MbXVu8rBmKWutj6PcHjGDA=="
         }
       ]
     },
@@ -36,36 +36,34 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:bb335f2b81e3e9bd951613b19041bd2e0503caf2bf86dc64907eeaff955b947b",
+            "name": "urn:hari:sha256:5640f1bf4dd240e5a01f5d2d209882b9aeee77e2feddb588428cedbfc2364eb7",
             "digest": {
-              "sha256": "bb335f2b81e3e9bd951613b19041bd2e0503caf2bf86dc64907eeaff955b947b"
+              "sha256": "5640f1bf4dd240e5a01f5d2d209882b9aeee77e2feddb588428cedbfc2364eb7"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/media/capture/v0.1",
         "predicate": {
-          "nonce": "6402129695d6fcab6a2b901062f5aa71",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "13eb54c7ffcea9b36731101b71b52de8",
+          "recordedAt": "2026-04-02T07:18:00Z",
           "method": "observed",
           "category": "photo",
-          "title": "Flooded riverside bridge at dawn",
-          "capturedOn": "2026-10-14",
-          "location": "Springfield, US",
-          "deviceSummary": "Mirrorless camera with C2PA signing enabled",
-          "c2paManifestSha256": "4f937fd096e6f5432b4054cb7d99ecd582a9115e085ab899b706a4c5d3a36b86",
+          "title": "Dawn floodwall breach inspection at South Harbor",
+          "location": "South Harbor, Pier 9",
           "attachments": [
             {
-              "sha256": "4f937fd096e6f5432b4054cb7d99ecd582a9115e085ab899b706a4c5d3a36b86",
+              "name": "capture-c2pa-summary.txt",
               "mediaType": "text/plain",
-              "name": "c2pa-summary.txt"
+              "sha256": "9b081e2e348dddf315cfc5144e146d203ebb89db7885fe04667e521ae6a0c1d4"
             }
-          ]
+          ],
+          "occurredAt": "2026-04-02T07:02:11Z"
         }
       },
       "signatures": [
         {
-          "keyid": "example-newsroom",
-          "sig": "97NadD8soFNNYSXxu7P/TfEf2XJeAOwCWWYWD2jROMbf1jd/huKAJLjrQ7PIAmbX4A2aV1zjSXa3AnLS9u+QBw=="
+          "keyid": "example-photojourno",
+          "sig": "jLLicgmP15KAEH0fKi2PdhQwJfsowVgob7SgAXvdSmFWFJXWR43n1fZlGdxbnl/hcTPd3pEQaQwyDyebCt2EBA=="
         }
       ]
     },
@@ -74,28 +72,57 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:bb335f2b81e3e9bd951613b19041bd2e0503caf2bf86dc64907eeaff955b947b",
+            "name": "urn:hari:sha256:5640f1bf4dd240e5a01f5d2d209882b9aeee77e2feddb588428cedbfc2364eb7",
             "digest": {
-              "sha256": "bb335f2b81e3e9bd951613b19041bd2e0503caf2bf86dc64907eeaff955b947b"
+              "sha256": "5640f1bf4dd240e5a01f5d2d209882b9aeee77e2feddb588428cedbfc2364eb7"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/media/source/v0.1",
+        "predicate": {
+          "nonce": "33ea2b6be661d318db14a0578f433e8d",
+          "recordedAt": "2026-04-02T08:00:00Z",
+          "method": "observed",
+          "category": "official",
+          "reliability": "corroborated",
+          "corroborated": true,
+          "summary": "Port Authority tide-gauge telemetry log confirming 4.1 m surge."
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-newsroom",
+          "sig": "8ETlf7vWWhsmye3BDhWoI7d6qos6KQJApiV9Rg7+nQucJWQLleNoIdBRxyypzErIpIqfY3Uk+ubPoLV2wDh8Bw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:5640f1bf4dd240e5a01f5d2d209882b9aeee77e2feddb588428cedbfc2364eb7",
+            "digest": {
+              "sha256": "5640f1bf4dd240e5a01f5d2d209882b9aeee77e2feddb588428cedbfc2364eb7"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/media/verification/v0.1",
         "predicate": {
-          "nonce": "ddfd7a85d13f92dc4d3b613f2d5e9e34",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "e8f562e596a20d2b65c90d43f5f3f63d",
+          "recordedAt": "2026-04-02T10:30:00Z",
           "method": "observed",
-          "occurredOn": "2026-10-14",
           "category": "geolocation",
-          "methodSummary": "Matched bridge piers, treeline and sun azimuth against satellite imagery.",
+          "methodSummary": "Matched Pier 9 crane silhouette, tidal shadows, and AIS ship positions.",
           "verdict": "verified",
-          "result": "Confirmed location and morning capture window on 2026-10-14."
+          "result": "Confirmed captured at Pier 9 between 07:00 and 07:05 UTC on 2026-04-02.",
+          "occurredOn": "2026-04-02"
         }
       },
       "signatures": [
         {
-          "keyid": "example-factchecker",
-          "sig": "RzSfQVwvExzQtuky/i+6iH+k+qsMG7xdu2pcLNmkhqdz5IXrT7buuCKo3CINio6Z7OTMfwKTIldwQUeSz6o8Bg=="
+          "keyid": "example-fact-checker",
+          "sig": "CvTvXMXJSrLMvYkWxjH15PRkC6EP4GSKbXXINX4YMe5qg7M9orttSOLwvf6+d/LdmEiTGDFzqooeHRx7EhbkAQ=="
         }
       ]
     },
@@ -104,35 +131,132 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:bb335f2b81e3e9bd951613b19041bd2e0503caf2bf86dc64907eeaff955b947b",
+            "name": "urn:hari:sha256:5640f1bf4dd240e5a01f5d2d209882b9aeee77e2feddb588428cedbfc2364eb7",
             "digest": {
-              "sha256": "bb335f2b81e3e9bd951613b19041bd2e0503caf2bf86dc64907eeaff955b947b"
+              "sha256": "5640f1bf4dd240e5a01f5d2d209882b9aeee77e2feddb588428cedbfc2364eb7"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/media/fact_check/v0.1",
+        "predicate": {
+          "nonce": "9560dcdfea17c5dadb9f334304c44465",
+          "recordedAt": "2026-04-03T12:00:00Z",
+          "method": "observed",
+          "claim": "Viral post claiming the Pier 9 floodwall image was AI-generated or from 2019",
+          "verdict": "false",
+          "standard": "IFCN Code of Principles",
+          "summary": "C2PA camera signature and independent shadow chronolocation confirm authentic 2026 capture.",
+          "url": "https://factcheck.example.org/2026/pier-9-floodwall",
+          "occurredOn": "2026-04-03"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-fact-checker",
+          "sig": "Lp9AmDKxU7Ay4E3FBSpb3SBMxdIatXO+btWIckQ9zLQjNewONDhp0vhSEF3b9aTYvBiY7zaMkgAtUbDN4CjZAQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:5640f1bf4dd240e5a01f5d2d209882b9aeee77e2feddb588428cedbfc2364eb7",
+            "digest": {
+              "sha256": "5640f1bf4dd240e5a01f5d2d209882b9aeee77e2feddb588428cedbfc2364eb7"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/media/publication/v0.1",
         "predicate": {
-          "nonce": "344e983d270755faeb006827200c44e3",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "552c9b493205c510fe943af2ee8c1481",
+          "recordedAt": "2026-04-02T13:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-10-14",
-          "title": "Autumn storm swells river past flood stage",
-          "outlet": "Example Daily",
+          "title": "Early Morning Surge Tests South Harbor Floodwall",
+          "outlet": "The Coastal Chronicle",
           "publisher": {
             "id": "example-newsroom",
             "kind": "organization"
-          }
+          },
+          "occurredOn": "2026-04-02"
         }
       },
       "signatures": [
         {
           "keyid": "example-newsroom",
-          "sig": "JwGXemjOch1XMKfh4C77djQsb3GafoYAHpMlXWkAPa2DfAuRm8noANi37I3ZxxQeL4PrsvbtRLfe6nAWLzKNDQ=="
+          "sig": "SLrglw/z1l/AnpfReqsFU+SBr4kOF0kFnReFjd99/QSssWfWIMVNSBd3nIBKVRL3w4n74i4vr8FCIHAdfjKRCA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:5640f1bf4dd240e5a01f5d2d209882b9aeee77e2feddb588428cedbfc2364eb7",
+            "digest": {
+              "sha256": "5640f1bf4dd240e5a01f5d2d209882b9aeee77e2feddb588428cedbfc2364eb7"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/media/correction/v0.1",
+        "predicate": {
+          "nonce": "dc09224a8237de12353e3f135a783d4b",
+          "recordedAt": "2026-04-03T09:00:00Z",
+          "method": "observed",
+          "category": "clarification",
+          "title": "Clarified tide-gauge datum reference",
+          "target": "c2200ee1ded912327bf1084f9f7bc86ec6a7482e2358d5807bf1e0bd3f533a04",
+          "details": "Specified that the 4.1 m reading is measured above Mean Lower Low Water (MLLW).",
+          "occurredOn": "2026-04-03"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-newsroom",
+          "sig": "BYVR7tAeUKgzt39Vz14NcLrTHEpMXd4moY4yzz4sZt1amuYUiStWcJbBD3ObB9QvT2RvetBJEzutbxJbh3OsDA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:5640f1bf4dd240e5a01f5d2d209882b9aeee77e2feddb588428cedbfc2364eb7",
+            "digest": {
+              "sha256": "5640f1bf4dd240e5a01f5d2d209882b9aeee77e2feddb588428cedbfc2364eb7"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/media/custody/v0.1",
+        "predicate": {
+          "nonce": "6b7eec36e3ceca453e0469284924c352",
+          "recordedAt": "2026-04-02T14:00:00Z",
+          "method": "observed",
+          "event": "archived",
+          "from": {
+            "id": "example-photojourno",
+            "kind": "person"
+          },
+          "to": {
+            "id": "example-newsroom",
+            "kind": "organization"
+          },
+          "location": "Coastal Chronicle WORM Archive",
+          "occurredOn": "2026-04-02"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-newsroom",
+          "sig": "iGdKlv5kaJFoAJsJwoOMt1yKGxiGU7RGKJ12yD9YJilL21/ufpV+Jdi4ypbt6C1X6O4xefDLqYN1SewNftXDCw=="
         }
       ]
     }
   ],
   "withheld": [
-    "e88c8cee12671d5141af188570358e652b3743c3ea31422a9cf8e45eed70055b"
+    "db99cf5d27068662e2437093e56fb9559f803f02865eec13b44979ee8090fff4"
   ]
 }

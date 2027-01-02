@@ -1,0 +1,130 @@
+{
+  "id": "urn:hari:sha256:0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4",
+  "vocabulary": "animal",
+  "withheld": 0,
+  "attachments": [
+    "9df6fb670c15b6cc0be5f92f39c712c3aaf1e05a79160f4c9c5c5156f0885ce4"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4",
+      "level": 1,
+      "signedBy": [
+        "example-kennel"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/identifier",
+      "digest": "3bed81f9df32d62f2f6714dc1326d40999a9600c27e77e7269c65968e1619540",
+      "level": 3,
+      "signedBy": [
+        "example-dog-vet"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "animal/identity",
+      "digest": "dd488f0ad99e8230d68ebe655f91e85326e16f1cf04d1fa8fd1b672b76317108",
+      "level": 1,
+      "signedBy": [
+        "example-kennel"
+      ],
+      "isDisputed": false,
+      "isRetracted": true
+    },
+    {
+      "kind": "animal/identity",
+      "digest": "ea762ffee9f568cde78a9bed07b57ab7ca366302e7351c10c272b43c62d3057e",
+      "level": 1,
+      "signedBy": [
+        "example-kennel"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/retraction",
+      "digest": "2ecf555e21e42e9642a079a64f0fc48f380bcb1427551683189dd475fe2e6437",
+      "level": 1,
+      "signedBy": [
+        "example-kennel"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "animal/parentage",
+      "digest": "096e4dbb3bda386e12288744c7de09ee0a83e0d955be616adb1763727d3a1215",
+      "level": 3,
+      "signedBy": [
+        "example-dna-lab"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "animal/genetic",
+      "digest": "a248e8d507b503be12c84c7a18203c13c4f1ada0d372552e37b8fe6bbad6b80c",
+      "level": 4,
+      "signedBy": [
+        "example-dna-lab"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "animal/care",
+      "digest": "b061d52143918b98da07621ea032963637e47f4a958b0a5068e20dd2eae95f0b",
+      "level": 1,
+      "signedBy": [
+        "example-handler"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "animal/welfare",
+      "digest": "0bee07532dd1647554020736fc12cc45d544b32ea0732a960855b96f56b92176",
+      "level": 3,
+      "signedBy": [
+        "example-dog-vet"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "animal/reproduction",
+      "digest": "ae2c4d5d2fd96282baf739cb1d8264010f1549330fadce0457d5bc595aa7068d",
+      "level": 3,
+      "signedBy": [
+        "example-dog-vet"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "animal/custody",
+      "digest": "b8443936d3387139490061c59f531383c99bac5d35ecc2d9bec415638a5aa747",
+      "level": 3,
+      "signedBy": [
+        "example-kennel-club"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "animal/death",
+      "digest": "6c059dbe67a1e37722dcdb00e36de59d5faa0cba4d84bf7044505f3cbab8be48",
+      "level": 3,
+      "signedBy": [
+        "example-dog-vet"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

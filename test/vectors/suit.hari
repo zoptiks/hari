@@ -1,0 +1,156 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:10bca204bd8a04af25d9c79181a7940c992aa4b841c48a3516eb0209ecc1a489",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "c5b6c3b36b6b49a1cc18a9ca3b8454c6",
+          "recordedAt": "2026-01-10T09:00:00Z",
+          "method": "observed",
+          "vocabulary": "case",
+          "subjectKind": "matter"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-civil-court",
+          "sig": "Pk7hopa3XKASkXHHPiog4AykmdnFQJMpzaU+Gc3sYVqUYsJKHQv1EuOKhFHDMwMyLucFp0QhSiUTDd2EeazKAQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:10bca204bd8a04af25d9c79181a7940c992aa4b841c48a3516eb0209ecc1a489",
+            "digest": {
+              "sha256": "10bca204bd8a04af25d9c79181a7940c992aa4b841c48a3516eb0209ecc1a489"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/case/caption/v0.1",
+        "predicate": {
+          "nonce": "d01e3bc08c55fd2aa5a681e6e07a9cfb",
+          "recordedAt": "2026-01-10T09:05:00Z",
+          "method": "observed",
+          "title": "Northwind Supply v. Harbor Logistics",
+          "type": "litigation",
+          "court": "Superior Court of Example County"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-civil-court",
+          "sig": "FK85pSh8Fvu6bRkSSU+E2Rb9kWYOFRQrYIITwDZB0csfT3BaVO5cPIQU+iXfBJF6o06D+Th1BFY7Pp27ma8QCQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:10bca204bd8a04af25d9c79181a7940c992aa4b841c48a3516eb0209ecc1a489",
+            "digest": {
+              "sha256": "10bca204bd8a04af25d9c79181a7940c992aa4b841c48a3516eb0209ecc1a489"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/case/hearing/v0.1",
+        "predicate": {
+          "nonce": "166ec4b8742623267a8d715fd20b055a",
+          "recordedAt": "2026-05-12T17:30:00Z",
+          "method": "observed",
+          "category": "mediation",
+          "title": "Court-annexed settlement conference",
+          "status": "held",
+          "startsAt": "2026-05-12T14:00:00Z",
+          "location": "Room 3B, Civil Courthouse"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-civil-court",
+          "sig": "SJ2hfhwcp1x4SGiiC8QNANqskUYXFOOwwSkiGc3aJOMn+FxgaBKrImewAoXRGFNcEVGg57Z6He7nILph9uSgAA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:10bca204bd8a04af25d9c79181a7940c992aa4b841c48a3516eb0209ecc1a489",
+            "digest": {
+              "sha256": "10bca204bd8a04af25d9c79181a7940c992aa4b841c48a3516eb0209ecc1a489"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/case/event/v0.1",
+        "predicate": {
+          "nonce": "54e237c49f2d127397185f021bfb0b44",
+          "recordedAt": "2026-05-18T16:15:00Z",
+          "method": "observed",
+          "title": "Parties executed written settlement stipulation",
+          "description": "Both counsel lodged executed settlement terms following mediation.",
+          "occurredOn": "2026-05-18"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-counsel",
+          "sig": "bs86a+nA32y69h9/NnPn9rmp50mRmwZ1XfE3e50QW+KUmMx8zJ3jqGKqRCGctmhZOFiFPvruh2vxHBwqYI0NDQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:10bca204bd8a04af25d9c79181a7940c992aa4b841c48a3516eb0209ecc1a489",
+            "digest": {
+              "sha256": "10bca204bd8a04af25d9c79181a7940c992aa4b841c48a3516eb0209ecc1a489"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/case/outcome/v0.1",
+        "predicate": {
+          "nonce": "08b2f106e9ddbbc507114d9164fd9da9",
+          "recordedAt": "2026-05-22T15:00:00Z",
+          "method": "observed",
+          "category": "settled",
+          "title": "Stipulated dismissal with prejudice",
+          "attachments": [
+            {
+              "name": "final-judgment.txt",
+              "mediaType": "text/plain",
+              "sha256": "8119a8b358b6d9f16b9d1043ae2a0a4b9ca4c41e32304f8e9c26a460f5fdf00e"
+            }
+          ],
+          "occurredOn": "2026-05-22"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-civil-court",
+          "sig": "zkRyqfmnTzhO+xgo3rXaKofVlnRu9rWi0ZOoghxv/wfYgRFQDiINijDyMNAugvrXp8hYu9k2fiI/0k5PCSVGDg=="
+        }
+      ]
+    }
+  ]
+}

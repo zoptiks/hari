@@ -2,7 +2,7 @@
   "$schema": "https://w3id.org/hari/record/v0.1",
   "format": "hari",
   "specVersion": "0.1",
-  "id": "urn:hari:sha256:416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac",
+  "id": "urn:hari:sha256:17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa",
   "statements": [
     {
       "statement": {
@@ -17,8 +17,8 @@
         ],
         "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
         "predicate": {
-          "nonce": "8772a9985baa2f1aaf62508e7027e675",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "07932c7f7ec7680d0ba1508dee34452a",
+          "recordedAt": "2025-01-15T09:00:00Z",
           "method": "observed",
           "vocabulary": "research",
           "subjectKind": "study"
@@ -26,8 +26,8 @@
       },
       "signatures": [
         {
-          "keyid": "example-researcher",
-          "sig": "AE0v3xmwSuJms/ww/wA0heAjXs7p86KsYnEbWTy+Q1wR6c21t/t+fm3vmnt2Zkkk+L8189Picf08opHm3FgGCg=="
+          "keyid": "example-research-uni",
+          "sig": "Z7gIudVd9UWYyujYK8+/Pk0ffHTOhWX8tuS3QRRGPyQsDaBOsphd14i9yIuxD5BzXRLgD9KCpEUY3yoII6AMAw=="
         }
       ]
     },
@@ -36,31 +36,27 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac",
+            "name": "urn:hari:sha256:17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa",
             "digest": {
-              "sha256": "416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac"
+              "sha256": "17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/research/preregistration/v0.1",
         "predicate": {
-          "nonce": "0f8d59148f78869485fbd3fe32f0652f",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "6b12c3d03472c8f40121ae7208cf7e8a",
+          "recordedAt": "2025-01-15T09:10:00Z",
           "method": "observed",
-          "occurredOn": "2025-09-01",
-          "title": "Low-carbon concrete curing under freeze-thaw cycles",
+          "title": "Low-Carbon Geopolymer Concrete Tensile Durability",
           "design": "experimental",
-          "hypotheses": "Blended slag cement achieves >= 40 MPa after 50 freeze-thaw cycles.",
-          "registry": {
-            "scheme": "osf",
-            "value": "osf.io/ex901"
-          }
+          "hypotheses": "Fly-ash geopolymer mixes retain >=95% tensile strength after 300 freeze-thaw cycles.",
+          "occurredOn": "2025-01-15"
         }
       },
       "signatures": [
         {
-          "keyid": "example-researcher",
-          "sig": "h0MiVcXB/E6cpNLf7tyhJZomIqyHo62d+eN83bpi2icFOU+/YsTRoOds3rj9/tJ1DiOtXgZfuy9tt6ZqcjjuAg=="
+          "keyid": "example-research-uni",
+          "sig": "lhQIjyN7JoJA3W6CIUpwUUVBCax2Ui9IrudyZMw6qOatzRY4ZXT7/QLg7OhR/asE1z72OH4WAa8T/loB8WIkDA=="
         }
       ]
     },
@@ -69,34 +65,31 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac",
+            "name": "urn:hari:sha256:17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa",
             "digest": {
-              "sha256": "416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac"
+              "sha256": "17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/research/ethics/v0.1",
         "predicate": {
-          "nonce": "321878974ba967890177d1a62b832151",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "e90368557306a4f96530f23a11cfaa06",
+          "recordedAt": "2025-01-21T11:00:00Z",
           "method": "observed",
-          "occurredOn": "2025-09-15",
+          "protocol": "IRB-2025-0088",
           "board": {
             "id": "example-irb",
             "kind": "organization"
           },
           "decision": "exempt",
-          "protocol": "Materials testing — no human or animal subjects",
-          "identifier": {
-            "scheme": "irb",
-            "value": "IRB-2025-0112"
-          }
+          "details": "No human subjects or animal testing involved.",
+          "occurredOn": "2025-01-20"
         }
       },
       "signatures": [
         {
           "keyid": "example-irb",
-          "sig": "IqMIN1vdpeh3433vYLWkHu26dakiFq298daXBSw+t2hVqBySk2dXujQv5uVeR6/poHSZlG/lmj93WLwFy6p1DQ=="
+          "sig": "Pq7yarT+DWOvAPqwxsMOpXMYeZvAKuYdGXQegf0bCAK7QM6gVcU0nfHs5gkpCz3Zrt5uVM/exsPeJOseANh2Dg=="
         }
       ]
     },
@@ -105,35 +98,104 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac",
+            "name": "urn:hari:sha256:17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa",
             "digest": {
-              "sha256": "416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac"
+              "sha256": "17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/research/funding/v0.1",
+        "predicate": {
+          "nonce": "8c5a30667d7e5f9fefe020af8220587d",
+          "recordedAt": "2025-01-22T10:00:00Z",
+          "method": "observed",
+          "funder": {
+            "id": "example-national-science",
+            "kind": "organization"
+          },
+          "title": "Sustainable Infrastructure Materials Initiative",
+          "grant": {
+            "scheme": "grant",
+            "value": "NSF-2025-77412"
+          },
+          "disclosure": "none",
+          "details": "No commercial conflicts of interest declared."
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-research-uni",
+          "sig": "20F7XErzF0+S9N4IhKz/T7tmVSNQbtukmUab/PbkUtfeXF6c510Q5pB4iQRgjZN9PDq2fIs3ZJ11X6ubdr58Cg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa",
+            "digest": {
+              "sha256": "17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/research/contributor/v0.1",
+        "predicate": {
+          "nonce": "f05ed5224722fa3b7bc3f72c2fa978df",
+          "recordedAt": "2025-01-22T10:05:00Z",
+          "method": "observed",
+          "party": {
+            "id": "example-pi-1",
+            "kind": "person"
+          },
+          "role": "methodology",
+          "event": "added",
+          "affiliation": {
+            "id": "example-research-uni",
+            "kind": "organization"
+          }
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-research-uni",
+          "sig": "IyAWD04c/IRSQlekXs3xMh8Ne3Sn2jNKeGZscmcYiphbJkqlC26nUZPDIzNDuLHEsaeA6Txq1wlQHEzU0DycBw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa",
+            "digest": {
+              "sha256": "17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/research/artifact/v0.1",
         "predicate": {
-          "nonce": "a69265087eddcbb3b14b69a0964df694",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "4eb91b96ee1f29a9519d3bcde4152b1a",
+          "recordedAt": "2025-08-10T14:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-04-10",
           "category": "dataset",
-          "title": "Freeze-thaw cylinder compression measurements",
-          "version": "1.0.0",
+          "title": "Freeze-thaw tensile test measurements (CSV)",
           "license": "CC-BY-4.0",
           "attachments": [
             {
-              "sha256": "44bc407d91a754020e317034d25b4b9a132ea038a026b837c49df364d8322780",
+              "name": "tensile-results.csv",
               "mediaType": "text/csv",
-              "name": "strength.csv"
+              "sha256": "9af506c8445c253c86899a11e23c56f852cae8d5d20e4b2718674eed70d385f7"
             }
           ]
         }
       },
       "signatures": [
         {
-          "keyid": "example-researcher",
-          "sig": "06OY7jAQoQnETBHLrnlyHMlRXj3fySyNI3j4IC0m3CHznMJAV16vJ27+bqbWFq3KiaFW8hgMAsAPscmY/MOwAA=="
+          "keyid": "example-research-uni",
+          "sig": "OCe63mVBb7c7NNbVXrnGxPsNr7QZpFKsrS3hkH/2/hmCzvseFlEv1WriSd9vL43m8L3msps48vVnYYi3xj7hBA=="
         }
       ]
     },
@@ -142,36 +204,37 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac",
+            "name": "urn:hari:sha256:17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa",
             "digest": {
-              "sha256": "416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac"
+              "sha256": "17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/research/publication/v0.1",
         "predicate": {
-          "nonce": "91aaed3e901bbe8d7534f6f35ed2edb5",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "d21efe58d26f7b2339db883e5c9a4cfc",
+          "recordedAt": "2025-11-01T12:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-08-01",
           "category": "journal_article",
-          "title": "Low-carbon concrete curing under freeze-thaw cycles",
-          "venue": "Journal of Example Materials",
+          "title": "Low-Carbon Geopolymer Concrete Tensile Durability Under 300 Freeze-Thaw Cycles",
+          "venue": "Journal of Open Materials",
           "publisher": {
             "id": "example-journal",
             "kind": "organization"
           },
-          "identifier": {
-            "scheme": "doi",
-            "value": "10.5555/jem.2026.0042"
-          },
-          "license": "CC-BY-4.0"
+          "codes": [
+            {
+              "scheme": "doi",
+              "value": "10.5555/jom.2025.0418"
+            }
+          ],
+          "occurredOn": "2025-11-01"
         }
       },
       "signatures": [
         {
           "keyid": "example-journal",
-          "sig": "sq1HMgVsE3qqMX9YIEqPCV6Su1dVjt64VsB+shZUu/+WjF02jO/xUTO+W/iYC5NIbYfcUiJjVpuIVXHLU90sDA=="
+          "sig": "XnxYXzOGAkQn8FG/hEMdt9+8hGZaNjGFsMClY3f2ylZ+fyZIdwzYYIFYBB5oHa4soXAFh5s6ihHhpymoxJoZDw=="
         }
       ]
     },
@@ -180,32 +243,91 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac",
+            "name": "urn:hari:sha256:17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa",
             "digest": {
-              "sha256": "416d8cac68c0ee0c288bcf3be28a9f0fb0b46a2d136a2509605530a1dd240aac"
+              "sha256": "17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/research/review/v0.1",
+        "predicate": {
+          "nonce": "5a55be6c3d8f9d92dfce0a91ac891644",
+          "recordedAt": "2025-10-13T09:00:00Z",
+          "method": "observed",
+          "category": "peer_review",
+          "recommendation": "accept",
+          "target": "0ff07614231321a2112d5fd477e331bcfc97885a90f96fd13566950e7d88eb70",
+          "summary": "Independent double-blind review verified statistical power and raw CSV reproducibility.",
+          "occurredOn": "2025-10-12"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-journal",
+          "sig": "m0pBzk7G9WATGsfVDdO9JwtQpYJ7hS1eF7PY8h9YA5JdCrE4xjzGwbuf+Pr/xQRZFr5N+LtJWxe884+Q7FF7Cw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa",
+            "digest": {
+              "sha256": "17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/research/replication/v0.1",
         "predicate": {
-          "nonce": "8932dfef881571fec75ad4f8e8c5de1c",
-          "recordedAt": "2027-01-01T12:00:00Z",
-          "method": "laboratory",
-          "occurredOn": "2026-11-20",
+          "nonce": "4e927461e968d59d4417cf4a3d23631d",
+          "recordedAt": "2026-04-20T15:00:00Z",
+          "method": "observed",
           "type": "direct",
           "outcome": "replicated",
-          "target": "5e040e0fee6b3119a0386e5edba92e823baf2e687adbf63950d60b757f6f0261",
-          "by": {
-            "id": "example-replicator",
-            "kind": "organization"
-          },
-          "summary": "Independent lab reproduced 42.8 MPa mean strength across 30 specimens."
+          "summary": "Independent lab reproduced 96.2% tensile retention across 40 test cylinders.",
+          "occurredOn": "2026-04-18"
         }
       },
       "signatures": [
         {
-          "keyid": "example-replicator",
-          "sig": "bw7o6mB2xW/qKSB5Np6OZuM95Rf6wy4j6HSYrf7s1VZUd80ckLHx5IVm2Iei4KB4YYHeyYv3NEHnr6IARPouDw=="
+          "keyid": "example-rep-lab",
+          "sig": "RuVISc0oyuCh8V1MNW/NEcMfmBOMi827SR2sYpFzQ3aV1Um8ZbbMxCtf7+ZTWioXSf+tnbpyjL8glsL4CWOIBg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa",
+            "digest": {
+              "sha256": "17a84bf6714a28164bbee7b37c97be7f54596330a3073006a2e6d4ac6fb4c7aa"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/research/correction/v0.1",
+        "predicate": {
+          "nonce": "81ee2419f480b527aba514d025b2a2b3",
+          "recordedAt": "2026-05-02T11:00:00Z",
+          "method": "observed",
+          "category": "erratum",
+          "title": "Table 2 curing humidity unit typo corrected",
+          "target": "0ff07614231321a2112d5fd477e331bcfc97885a90f96fd13566950e7d88eb70",
+          "issuer": {
+            "id": "example-journal",
+            "kind": "organization"
+          },
+          "details": "Corrected label from 'RH' to '% RH'; numerical values unchanged.",
+          "occurredOn": "2026-05-02"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-journal",
+          "sig": "ZrmOW3T6Weh/gYfp+6Zpky6+tZCB1K3SC7WcJn8KKzGvBTIcoYqzJgtS5gt6Bp/1Q2HtaeBxuxzwWOqzPzLpAQ=="
         }
       ]
     }

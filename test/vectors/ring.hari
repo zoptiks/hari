@@ -2,7 +2,7 @@
   "$schema": "https://w3id.org/hari/record/v0.1",
   "format": "hari",
   "specVersion": "0.1",
-  "id": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
+  "id": "urn:hari:sha256:9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870",
   "statements": [
     {
       "statement": {
@@ -17,8 +17,8 @@
         ],
         "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
         "predicate": {
-          "nonce": "7b0df63a4ef5ca24f6d71b33e2d13ac8",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "f3fd8997f8892bfe2bed17576ea039e1",
+          "recordedAt": "2023-05-01T10:00:00Z",
           "method": "observed",
           "vocabulary": "valuable",
           "subjectKind": "jewelry"
@@ -26,8 +26,8 @@
       },
       "signatures": [
         {
-          "keyid": "example-collector",
-          "sig": "Z+2VRrBIekp3E5xG8BjdqNNWV84YGZCdPaJ8Pg/3R/on3VydXuvSMIuBNgeqs5XcvVW+mPq/vx+DxU61JsiSDA=="
+          "keyid": "example-jeweler",
+          "sig": "uKx19RllY3E8p8DxTEE+AzVQczeAF1gEjvpPR8hmLXC8Nc2sfXOo1j//Aqk71SfGHvswdZ8tDZo8SpATUBPdBw=="
         }
       ]
     },
@@ -36,59 +36,28 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
+            "name": "urn:hari:sha256:9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870",
             "digest": {
-              "sha256": "a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe"
-            }
-          }
-        ],
-        "predicateType": "https://w3id.org/hari/valuable/description/v0.1",
-        "predicate": {
-          "nonce": "48ac0aaa1d0dad0dc9f3d807f2ad3447",
-          "recordedAt": "2027-01-01T12:00:00Z",
-          "method": "observed",
-          "category": "ring",
-          "title": "Blue sapphire solitaire ring",
-          "materials": "18k yellow gold and natural blue sapphire",
-          "markings": "750",
-          "madeOn": "1985"
-        }
-      },
-      "signatures": [
-        {
-          "keyid": "example-collector",
-          "sig": "sTXRzwPRdP0gvMWlA1K1VPaCInGCtL+UF+iWaUWOjDgbXtMUZyhF2+0TWgXnHTt2X7GjbSsQY/d34vQVyctZDw=="
-        }
-      ]
-    },
-    {
-      "statement": {
-        "_type": "https://in-toto.io/Statement/v1",
-        "subject": [
-          {
-            "name": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
-            "digest": {
-              "sha256": "a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe"
+              "sha256": "9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/core/identifier/v0.1",
         "predicate": {
-          "nonce": "ac49a7657627f03daffe18b4ac9c2568",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "36996de0db34e6ccac4768bd52060aa1",
+          "recordedAt": "2023-05-01T10:05:00Z",
           "method": "observed",
           "identifier": {
-            "scheme": "gem.inscription",
-            "value": "EX-90412",
-            "issuer": "Example Gem Lab"
+            "scheme": "hallmark",
+            "value": "PT950-ATELIER-442"
           },
-          "status": "read"
+          "status": "applied"
         }
       },
       "signatures": [
         {
-          "keyid": "example-gemlab",
-          "sig": "A+BdoipaNPqjbcGJMjEue3UwMek3BBQ2pJWKc11CbusqydUpxQjubkcreWcrQneBee9f4u5KdA1p/Nc62FXhBA=="
+          "keyid": "example-jeweler",
+          "sig": "G2lTurA0V/3uPZNz9wy9HyYng4F9UXl/z1mho1G1IrvugxtGf3vKxZpIn1qRPdNyPdHqt8yItFTHhuCoAp0lDQ=="
         }
       ]
     },
@@ -97,144 +66,132 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
+            "name": "urn:hari:sha256:9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870",
             "digest": {
-              "sha256": "a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe"
+              "sha256": "9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/valuable/description/v0.1",
+        "predicate": {
+          "nonce": "2761b7aa122489e81469d3b62ab81ca2",
+          "recordedAt": "2023-05-01T10:10:00Z",
+          "method": "observed",
+          "category": "ring",
+          "title": "2.42 ct Ceylon Blue Sapphire Platinum Ring",
+          "materials": "Platinum 950, natural blue sapphire, baguette diamonds",
+          "summary": "Cushion-cut natural blue sapphire flanked by tapered baguette diamonds"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-jeweler",
+          "sig": "9OJXJWE8RiMRzLD0N8B4lGX4wgYmd94HMwS00jY8E06ObKLPSOfrdhKN2mupTpKMAAQDfe4FIpwDnAG0fA8SAw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870",
+            "digest": {
+              "sha256": "9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/valuable/creation/v0.1",
+        "predicate": {
+          "nonce": "6ae12ea1da8daf08b7165a6aec27dc24",
+          "recordedAt": "2023-05-01T10:15:00Z",
+          "method": "observed",
+          "maker": {
+            "id": "example-jeweler",
+            "kind": "organization"
+          },
+          "origin": "Zurich, Switzerland",
+          "edition": "Unique piece 1/1",
+          "style": "Art Deco revival",
+          "occurredOn": "2023-04-20"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-jeweler",
+          "sig": "uP6Fl9juzgz2HHlbz5paYOpIN4AagBqHobrHbh1c7i1l1k1vXAKRO3W3vnprFech56xk18Sh9vZEfg+VwJYyCw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870",
+            "digest": {
+              "sha256": "9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/valuable/authentication/v0.1",
         "predicate": {
-          "nonce": "b5ec958e77ecf6216101ed0dc8a78c61",
-          "recordedAt": "2027-01-01T12:00:00Z",
-          "method": "laboratory",
-          "occurredOn": "2026-11-15",
+          "nonce": "cea922240c2bb88b3b8bac7229e702a0",
+          "recordedAt": "2023-05-11T14:00:00Z",
+          "method": "observed",
           "category": "gem_grading",
-          "standard": "Example Gem Standard",
           "verdict": "authentic",
-          "grade": "Natural corundum, royal blue, heated",
-          "result": "Natural blue sapphire weighing 2.15 ct with routine thermal enhancement.",
-          "report": {
-            "scheme": "gem.report",
-            "value": "EX-90412",
-            "issuer": "Example Gem Lab"
-          },
+          "result": "Natural corundum (sapphire), Sri Lanka origin, standard thermal enhancement detected",
           "identifierChecked": {
-            "scheme": "gem.inscription",
-            "value": "EX-90412"
+            "scheme": "hallmark",
+            "value": "PT950-ATELIER-442"
           },
           "attachments": [
             {
-              "sha256": "920fa6a0e3776a431532306005a6fea0263172264bd706c29de233bb04a486d7",
+              "name": "gem-report-7721.txt",
               "mediaType": "text/plain",
-              "name": "gem-report.txt"
+              "sha256": "7f2e4391fc767be3a2a88444ea17ccc56224f3390ec74f72c5a64bb282293a31"
             }
-          ]
-        }
-      },
-      "signatures": [
-        {
-          "keyid": "example-gemlab",
-          "sig": "wSeBH0c1xgXhXdBPrw9RO6hO3w0zUFdaSr8jsN2LyVshtqtuxo97zzsscdd/imNq/EZDwF+mkKGoC+4HGOV6Cg=="
-        }
-      ]
-    },
-    {
-      "statement": {
-        "_type": "https://in-toto.io/Statement/v1",
-        "subject": [
-          {
-            "name": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
-            "digest": {
-              "sha256": "a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe"
-            }
-          }
-        ],
-        "predicateType": "https://w3id.org/hari/valuable/disclosure/v0.1",
-        "predicate": {
-          "nonce": "a6348ec54eb329d16c968def788f591b",
-          "recordedAt": "2027-01-01T12:00:00Z",
-          "method": "observed",
-          "subject": "treatment",
-          "answer": "no"
-        }
-      },
-      "signatures": [
-        {
-          "keyid": "example-collector",
-          "sig": "gGeastld6voMa3MqwSfaKs15BHJHST5wQ1IoI+mLejXy0F8oOjGg2bkRQzthPlNmUYcU0nrC15wElA69Q5/dDA=="
-        }
-      ]
-    },
-    {
-      "statement": {
-        "_type": "https://in-toto.io/Statement/v1",
-        "subject": [
-          {
-            "name": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
-            "digest": {
-              "sha256": "a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe"
-            }
-          }
-        ],
-        "predicateType": "https://w3id.org/hari/core/endorsement/v0.1",
-        "predicate": {
-          "nonce": "100aa2ee7b5b5a205ff24a1aa2b4050e",
-          "recordedAt": "2027-01-01T12:00:00Z",
-          "method": "observed",
-          "statement": "656485081ba6377e17d099c73b4056c85a9c508d7b89091c54a341e5f55b3e1a",
-          "verdict": "disputes",
-          "identifierChecked": {
-            "scheme": "gem.inscription",
-            "value": "EX-90412"
-          }
-        }
-      },
-      "signatures": [
-        {
-          "keyid": "example-gemlab",
-          "sig": "cPsorQKIrTgx045BIlV7JNbvH0fmUyXv6ky8c5vygCdn/s3gdIX7RKGFC/2KHTH1TqCXMWJyeOMRyYlGPX4gDg=="
-        }
-      ]
-    },
-    {
-      "statement": {
-        "_type": "https://in-toto.io/Statement/v1",
-        "subject": [
-          {
-            "name": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
-            "digest": {
-              "sha256": "a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe"
-            }
-          }
-        ],
-        "predicateType": "https://w3id.org/hari/valuable/valuation/v0.1",
-        "predicate": {
-          "nonce": "96ba98457d5cc024ac28e6e3d3b00959",
-          "recordedAt": "2027-01-01T12:00:00Z",
-          "method": "observed",
-          "occurredOn": "2026-11-20",
-          "marks": [
-            "confidential"
           ],
-          "currency": "USD",
-          "amount": 14500,
-          "basis": "insurance",
-          "validUntil": "2028-11-20",
-          "report": {
-            "scheme": "appraisal.report",
-            "value": "AP-2026-771"
-          },
-          "identifierChecked": {
-            "scheme": "gem.inscription",
-            "value": "EX-90412"
+          "occurredOn": "2023-05-10"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-gem-lab",
+          "sig": "PgEhFDKi8W5i8DDpMj3w/OXI1Hcsl+SZN0MtE7JnwNAbwbv8WaemSGzhdwyewRiZ6XxBi5brVR58D/qIhhgEDw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870",
+            "digest": {
+              "sha256": "9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870"
+            }
           }
+        ],
+        "predicateType": "https://w3id.org/hari/valuable/condition/v0.1",
+        "predicate": {
+          "nonce": "737275a944d7b096e0a16a5313168107",
+          "recordedAt": "2025-04-02T11:00:00Z",
+          "method": "observed",
+          "grade": "excellent",
+          "summary": "Prongs tight, crisp facet junctions, negligible band wear",
+          "identifierChecked": {
+            "scheme": "hallmark",
+            "value": "PT950-ATELIER-442"
+          },
+          "occurredOn": "2025-04-02"
         }
       },
       "signatures": [
         {
           "keyid": "example-appraiser",
-          "sig": "aYl41tGr/3d/YKrS5WWdPhM1oNbqHjPVbWGgkWNA8XJ8TJiLAJ4BatlEE8u7iepkE35Di+UkT52hky4/hpSPDA=="
+          "sig": "a8WarKXr0b+IxfKIEyUdpK83wKdFYqni+euC3MiLXXGqj/Trs1LZMJ6sN/UyQ0gxS+JlIZcFEl1UU8vKyDAkDg=="
         }
       ]
     },
@@ -243,33 +200,228 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe",
+            "name": "urn:hari:sha256:9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870",
             "digest": {
-              "sha256": "a2b2b2eeffa0a719701fec5efcafdc3a2d4abce5376c1b07dae47410f27588fe"
+              "sha256": "9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/valuable/service/v0.1",
+        "predicate": {
+          "nonce": "0bd79b6a8eb7d16404aafda243f6866c",
+          "recordedAt": "2025-04-05T15:00:00Z",
+          "method": "observed",
+          "category": "cleaning",
+          "title": "Ultrasonic cleaning and prong retipping check",
+          "by": {
+            "id": "example-jeweler",
+            "kind": "organization"
+          },
+          "reversible": true,
+          "identifierChecked": {
+            "scheme": "hallmark",
+            "value": "PT950-ATELIER-442"
+          },
+          "occurredOn": "2025-04-05"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-jeweler",
+          "sig": "0cx+RtAjzfHNxRVrA7VLehgjqdRW+1qXngnWE0HGS4iziI+96AJ65huEp8FnKaGlyNbqW/9XR9CT/RqgqN/cCA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870",
+            "digest": {
+              "sha256": "9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/valuable/provenance/v0.1",
         "predicate": {
-          "nonce": "1630f9fde79a5bcb5f3329878f405465",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "b218954726bfe05491886fce34870580",
+          "recordedAt": "2024-11-15T10:00:00Z",
           "method": "observed",
-          "occurredOn": "2022-04",
-          "event": "inheritance",
-          "from": {
-            "id": "party-estate-1",
-            "kind": "person"
-          },
-          "to": {
-            "id": "party-collector-1",
-            "kind": "person"
+          "event": "auction",
+          "venue": "Geneva Fine Jewels Sale",
+          "occurredOn": "2024-11-14"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-art-registry",
+          "sig": "dpZ6yEMeuXAYe1HA7FkiQCJC8+EbnYCsNiTMlCnh+IeL8w38tqpSBFHwpK7RSAxL7tM0+gqiSp5ksqAG10g3Cg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870",
+            "digest": {
+              "sha256": "9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870"
+            }
           }
+        ],
+        "predicateType": "https://w3id.org/hari/valuable/disclosure/v0.1",
+        "predicate": {
+          "nonce": "93bded87ff66442872bd26b950038e94",
+          "recordedAt": "2024-11-01T12:00:00Z",
+          "method": "observed",
+          "subject": "treatment",
+          "answer": "no",
+          "details": "Seller stated sapphire is unheated.",
+          "occurredOn": "2024-11-01"
         }
       },
       "signatures": [
         {
           "keyid": "example-collector",
-          "sig": "cZN9HNlhFxroDsbzr+RH1xJrD7IpnxsyDoLYUuj2tIfM+1FaPRhnzDCLLEudNJLhK01uzUk81eTQ6k3ajNRXBw=="
+          "sig": "+wC2lwaYP/BFPoKg5+WaVnix5xl6XQachuNvA7H9ZQ/Vy+i4IvAv72zwH4KyD+tv4QcPZopsRsnNy0M/LUNuAg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870",
+            "digest": {
+              "sha256": "9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/endorsement/v0.1",
+        "predicate": {
+          "nonce": "278eeb9d0c6072a1e4c771effef20550",
+          "recordedAt": "2024-11-05T12:00:00Z",
+          "method": "observed",
+          "statement": "dca1c48d96f6260f815738559ead9f13e308cbbc26c0bf6237408c9c0d6bde5b",
+          "verdict": "disputes",
+          "note": "Microscopic inclusions confirm standard heat treatment per report #7721."
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-gem-lab",
+          "sig": "ClV8RPNoHGRgGPbUuVKw8tZbzn+5XUbl7AU+FQSztAO6ujTJnxagVs0Cx/7+iVMt5jS/6n2SN9d7UrvM9dIDCg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870",
+            "digest": {
+              "sha256": "9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/valuable/encumbrance/v0.1",
+        "predicate": {
+          "nonce": "c0c234331cc3868869142776895e963f",
+          "recordedAt": "2024-11-20T16:00:00Z",
+          "method": "observed",
+          "type": "pledge",
+          "status": "released",
+          "title": "Gallery consignment lien released",
+          "instrument": {
+            "scheme": "gallery-ref",
+            "value": "CON-2024-18"
+          },
+          "occurredOn": "2024-11-20"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-art-registry",
+          "sig": "HV372g49iKy2DVwF3/3X8ECilVixd8CeJGSoOvhXtbXFC660NO9aTKJOgMOu4zC0LSFONqrj0EdWTUyMVp6tBQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870",
+            "digest": {
+              "sha256": "9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/valuable/valuation/v0.1",
+        "predicate": {
+          "nonce": "9080148a7a19f63e3c1e9c77f022a953",
+          "recordedAt": "2025-04-02T12:00:00Z",
+          "method": "observed",
+          "currency": "USD",
+          "amount": 18500,
+          "basis": "insurance",
+          "validUntil": "2027-04-02",
+          "report": {
+            "scheme": "appraisal-id",
+            "value": "APP-2025-331"
+          },
+          "identifierChecked": {
+            "scheme": "hallmark",
+            "value": "PT950-ATELIER-442"
+          },
+          "marks": [
+            "confidential"
+          ],
+          "occurredOn": "2025-04-02"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-appraiser",
+          "sig": "9aEe5motyJhG8DlvFitUYeFrO+tOb7Ahu/d59EkLbCDnwtWb6g3pDyyy50ooEo4hxA/lpAaLC/05RAdFbRiJCw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870",
+            "digest": {
+              "sha256": "9f9204993d73dd9a44a8a324366381e478b1659b876754130a803cb908535870"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/valuable/loss/v0.1",
+        "predicate": {
+          "nonce": "b48e15ad2f2200b032aeff8b9f72e337",
+          "recordedAt": "2026-02-16T09:00:00Z",
+          "method": "observed",
+          "event": "recovered",
+          "location": "Zurich Airport Lost Property",
+          "report": {
+            "scheme": "police-case",
+            "value": "ZH-2026-0911"
+          },
+          "details": "Reported misplaced during transit and recovered sealed 48 hours later.",
+          "statusCheck": "https://artloss.example.org/status/ZH-2026-0911",
+          "occurredOn": "2026-02-14"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-art-registry",
+          "sig": "ql+t9+O8ETBWdfZJRBdO6TAX5ooTU/Wp1IlggWe7tXAfCR5qewJQ/WpmJ8dYzRKH2cNHavFaohMLSdO7qX7OAA=="
         }
       ]
     }

@@ -2,7 +2,7 @@
   "$schema": "https://w3id.org/hari/record/v0.1",
   "format": "hari",
   "specVersion": "0.1",
-  "id": "urn:hari:sha256:38f2c675c3f753279175c0d79d7e6b7081b918c876898b7ce09c05b67bf3c0af",
+  "id": "urn:hari:sha256:979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d",
   "statements": [
     {
       "statement": {
@@ -17,8 +17,8 @@
         ],
         "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
         "predicate": {
-          "nonce": "e9b4eb19a6194f966b8687bcf30ca588",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "f6ad47877331805e9be272b087d50ffa",
+          "recordedAt": "2026-01-20T10:00:00Z",
           "method": "observed",
           "vocabulary": "estate",
           "subjectKind": "estate"
@@ -27,7 +27,7 @@
       "signatures": [
         {
           "keyid": "example-executor",
-          "sig": "mLS9YRMXXmQ15egO7ow7oZT6npd/GL9JIMJWr65RD6JChHcCI50LecSKMNh1vyKQEwPQdrrFqzkGK/74KmwrCg=="
+          "sig": "3braPkZbZMKy397o7gOCZz1xmHoGAsazqQkoRtUa39J4Pm3h+1RwZavB6OpKN7OuOYkslDY/WgMxjogmvusHAQ=="
         }
       ]
     },
@@ -36,65 +36,27 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:38f2c675c3f753279175c0d79d7e6b7081b918c876898b7ce09c05b67bf3c0af",
+            "name": "urn:hari:sha256:979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d",
             "digest": {
-              "sha256": "38f2c675c3f753279175c0d79d7e6b7081b918c876898b7ce09c05b67bf3c0af"
+              "sha256": "979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/estate/instrument/v0.1",
         "predicate": {
-          "nonce": "dc08618db79f8cfe75731981ce0a218c",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "461cd828dc173145674ec3ffd0334e3b",
+          "recordedAt": "2026-01-20T10:05:00Z",
           "method": "observed",
           "category": "will",
-          "title": "Last Will and Testament",
-          "jurisdiction": "US-IL",
-          "status": "probated",
-          "executedOn": "2024-05-10"
-        }
-      },
-      "signatures": [
-        {
-          "keyid": "example-executor",
-          "sig": "yfxeGHkBesYhPRO7g1I+SsMM2beDg5X1ygOEEMo5c3o4ofC/schiH0m5y4uwyaj5eE78QTguT0xnA8bPJQ8LDQ=="
-        }
-      ]
-    },
-    {
-      "statement": {
-        "_type": "https://in-toto.io/Statement/v1",
-        "subject": [
-          {
-            "name": "urn:hari:sha256:38f2c675c3f753279175c0d79d7e6b7081b918c876898b7ce09c05b67bf3c0af",
-            "digest": {
-              "sha256": "38f2c675c3f753279175c0d79d7e6b7081b918c876898b7ce09c05b67bf3c0af"
-            }
-          }
-        ],
-        "predicateType": "https://w3id.org/hari/estate/witness/v0.1",
-        "predicate": {
-          "nonce": "4dd870fd5dc65987035ac76af63ef4a2",
-          "recordedAt": "2027-01-01T12:00:00Z",
-          "method": "observed",
-          "occurredOn": "2024-05-10",
-          "category": "notarization",
-          "witness": {
-            "id": "example-notary",
-            "kind": "person"
-          },
-          "target": "cb85936693cfc6ec7ea3b1c1a328b152156a5103a386ba32ae8874cc7078c2c3",
-          "jurisdiction": "US-IL",
-          "commission": {
-            "scheme": "us.il.notary",
-            "value": "NOT-88412"
-          }
+          "title": "Last Will and Testament of E. Vance",
+          "status": "executed",
+          "occurredOn": "2022-08-14"
         }
       },
       "signatures": [
         {
           "keyid": "example-notary",
-          "sig": "9mwfh1kaz/BkAQyECVAQtPEm+8WITl6CNKDEqPLsUOoVu4NK2w6TN9aiPypj9UUVudLOvGjXlAaMeTf0EAKxAQ=="
+          "sig": "wFjtK7OHlAq8rQQpZE1hhnOBbgBZyiLHEjT0YJqDk8Uec2NeDVmhjHYDyHtK3hqApIv/AH63E8MhBazSSMycCA=="
         }
       ]
     },
@@ -103,26 +65,35 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:38f2c675c3f753279175c0d79d7e6b7081b918c876898b7ce09c05b67bf3c0af",
+            "name": "urn:hari:sha256:979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d",
             "digest": {
-              "sha256": "38f2c675c3f753279175c0d79d7e6b7081b918c876898b7ce09c05b67bf3c0af"
+              "sha256": "979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d"
             }
           }
         ],
-        "predicateType": "https://w3id.org/hari/estate/inventory/v0.1",
+        "predicateType": "https://w3id.org/hari/estate/witness/v0.1",
         "predicate": {
-          "nonce": "c2430ec6a6674652c2bf7a9ce0611118",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "20fb393895c96ab88f06930188c81785",
+          "recordedAt": "2026-01-20T10:10:00Z",
           "method": "observed",
-          "category": "real_property",
-          "title": "100 Example Street residence",
-          "assetRecord": "urn:hari:sha256:26bb5311d994d50a0afe864a91f21af028d42a61dbe310b1cd846b90d0929f9e"
+          "category": "notarization",
+          "witness": {
+            "id": "example-notary",
+            "kind": "person"
+          },
+          "target": "e303819ec5b274f213a968d497df2b307f4fa305ebec653fe0ed7d2039de2b55",
+          "jurisdiction": "US-OR",
+          "commission": {
+            "scheme": "us-or-notary",
+            "value": "OR-NOTARY-994102"
+          },
+          "occurredOn": "2022-08-14"
         }
       },
       "signatures": [
         {
-          "keyid": "example-executor",
-          "sig": "WYTRCxvAx3Xc8jpB28QIYXE3GIcLaH3fj2eCHA/9PT6xW13Bf5G1yLng5z3LWWA2eqBZLlasrB6UJhb5FcWYCA=="
+          "keyid": "example-notary",
+          "sig": "19geAtCtfdMr4vIQhWkGuZkb4RfmHhCUCa+B7r96Ijb8BTRQk3ASkt8JiHRFkfZHpFS+SAo4lirYfADNPhulBg=="
         }
       ]
     },
@@ -131,32 +102,179 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:38f2c675c3f753279175c0d79d7e6b7081b918c876898b7ce09c05b67bf3c0af",
+            "name": "urn:hari:sha256:979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d",
             "digest": {
-              "sha256": "38f2c675c3f753279175c0d79d7e6b7081b918c876898b7ce09c05b67bf3c0af"
+              "sha256": "979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d"
             }
           }
         ],
-        "predicateType": "https://w3id.org/hari/estate/probate/v0.1",
+        "predicateType": "https://w3id.org/hari/estate/fiduciary/v0.1",
         "predicate": {
-          "nonce": "e1448baba6b04cb8656a33b6d03e5e26",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "68ca9979e7d1219b2955b30479f64493",
+          "recordedAt": "2026-02-06T09:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-11-01",
-          "category": "letters_testamentary",
-          "title": "Letters Testamentary issued",
-          "court": "Example County Probate Court",
-          "identifier": {
-            "scheme": "us.il.probate",
-            "value": "2026-P-00412"
+          "party": {
+            "id": "example-executor",
+            "kind": "person"
           },
-          "status": "issued"
+          "role": "executor",
+          "event": "qualified",
+          "occurredOn": "2026-02-05"
         }
       },
       "signatures": [
         {
           "keyid": "example-probate-court",
-          "sig": "zvHrhxnJFJIOoWt3eC9vgs49DnAyMawEM2yEWaoOESotiV3zMmFxNwm9RpjlefGlpWc9j/fd2vUBByvpF1zlCQ=="
+          "sig": "cquoOrm3Fn7g2D9OqcBxvS3vshnFvfmjX7i2fXpEL8ZqU6lXv1QsWeJMnCjOsMadIMVlky1na/fBL6g4aDvNAw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d",
+            "digest": {
+              "sha256": "979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/estate/inventory/v0.1",
+        "predicate": {
+          "nonce": "d932ab64ba6ca2609875411c99eda2f1",
+          "recordedAt": "2026-02-18T14:00:00Z",
+          "method": "observed",
+          "category": "real_property",
+          "title": "100 Example Street residence",
+          "assetRecord": "urn:hari:sha256:26bb5311d994d50a0afe864a91f21af028d42a61dbe310b1cd846b90d0929f9e",
+          "occurredOn": "2026-02-18"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-executor",
+          "sig": "sQwQwcWZiE92o56SY5xUa++y7Cwyxpq/4gNsOV8GGQpodTDEw7radRZl+ZRg1/GaX/B4pXBbXKcVIJAHnITzDw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d",
+            "digest": {
+              "sha256": "979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/link/v0.1",
+        "predicate": {
+          "nonce": "9aa308a0d03d3afa0529796f8cea63e7",
+          "recordedAt": "2026-02-18T14:05:00Z",
+          "method": "observed",
+          "relation": "concerns",
+          "record": "urn:hari:sha256:26bb5311d994d50a0afe864a91f21af028d42a61dbe310b1cd846b90d0929f9e"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-executor",
+          "sig": "psfiTtaoDEVWYDC4Ovlfh2mxT7ESkBE5m+7SxqIKYqHlq9CA8UQr/0CuVBUxJlfV+LcDlkil0kxo2yMlk3eTDQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d",
+            "digest": {
+              "sha256": "979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/estate/probate/v0.1",
+        "predicate": {
+          "nonce": "ef37b652389b1e63cf6d2b14412749be",
+          "recordedAt": "2026-02-06T09:15:00Z",
+          "method": "observed",
+          "category": "letters_testamentary",
+          "title": "Letters Testamentary Issued — Case PR-2026-0194",
+          "status": "issued",
+          "occurredOn": "2026-02-05"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-probate-court",
+          "sig": "veZyHBORJpfBkoQgBY8z6itpAkLhnz0FugNlp7v9uKD17BlTIzEmu2c/9yiqdih9w1vWnrnPBQBxqSTDmfjOCA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d",
+            "digest": {
+              "sha256": "979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/estate/distribution/v0.1",
+        "predicate": {
+          "nonce": "35b196d2c054ff233c73fdadf491076e",
+          "recordedAt": "2026-09-12T11:00:00Z",
+          "method": "observed",
+          "event": "bequest_delivered",
+          "recipient": {
+            "id": "example-beneficiary-1",
+            "kind": "person"
+          },
+          "assetRecord": "urn:hari:sha256:26bb5311d994d50a0afe864a91f21af028d42a61dbe310b1cd846b90d0929f9e",
+          "description": "Deed of distribution transferring 100 Example Street residence per Article III.",
+          "marks": [
+            "confidential"
+          ],
+          "occurredOn": "2026-09-10"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-executor",
+          "sig": "GQv47/YwXSY1DUo5uG5J8BccIFeYgMgeXxsu47VchZmi46au6iztsbmUmOMJfvtaRsBsZkgH5tJ1BmMsUPCFDg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d",
+            "digest": {
+              "sha256": "979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/estate/closure/v0.1",
+        "predicate": {
+          "nonce": "5c23662d8411cf210bf389afb42c9a1f",
+          "recordedAt": "2026-10-16T15:00:00Z",
+          "method": "observed",
+          "outcome": "distributed",
+          "closedOn": "2026-10-15",
+          "details": "Final accounting approved and estate administration closed."
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-probate-court",
+          "sig": "Bc8QUwfAZF60roybkwDXZ8hUT+4H9r3On2hWz6F1gMNcWBiptkMIBLXnbev+5Jz/KcxOEcn90y+8QCkaO6FYCw=="
         }
       ]
     }

@@ -2,7 +2,7 @@
   "$schema": "https://w3id.org/hari/record/v0.1",
   "format": "hari",
   "specVersion": "0.1",
-  "id": "urn:hari:sha256:c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4",
+  "id": "urn:hari:sha256:83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae",
   "statements": [
     {
       "statement": {
@@ -17,8 +17,8 @@
         ],
         "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
         "predicate": {
-          "nonce": "8f2d9d070cf1f60eb925d8911ca02264",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "dcdc043a214ef91b1025f57764af01b3",
+          "recordedAt": "2022-03-01T08:00:00Z",
           "method": "observed",
           "vocabulary": "machinery",
           "subjectKind": "machine"
@@ -27,7 +27,7 @@
       "signatures": [
         {
           "keyid": "example-oem",
-          "sig": "5/stHcIf8FxnA4HEjRF/yQxzV5wNUlWj6MbX1G+Aeo4DfZ2E45+aYCjqY1lbZ0AguUHIeo3xxvbKZiPZjtZ/Dg=="
+          "sig": "U7+3htQfZVxSyrB5caFYzDRLe0FQmiZuG8fJfKu0Cyk/qT4/diwuUrPtQigJRceB23XLkNI4X57vdlMyvHKHBg=="
         }
       ]
     },
@@ -36,51 +36,20 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4",
+            "name": "urn:hari:sha256:83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae",
             "digest": {
-              "sha256": "c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4"
-            }
-          }
-        ],
-        "predicateType": "https://w3id.org/hari/machinery/specification/v0.1",
-        "predicate": {
-          "nonce": "e7bbda7a2137a1c7c018ebd92b55228a",
-          "recordedAt": "2027-01-01T12:00:00Z",
-          "method": "observed",
-          "category": "industrial",
-          "make": "Example Works",
-          "model": "M-400",
-          "builtOn": "2024-06",
-          "originCountry": "DE"
-        }
-      },
-      "signatures": [
-        {
-          "keyid": "example-oem",
-          "sig": "9mITIQpRXqFpmoFpsZp0FFLqQ3OjxLzPwzGlpFND40Gg/lQYrEUFmubzI0hrOAm0neQ05HSYA5sYXY6ydVTxBg=="
-        }
-      ]
-    },
-    {
-      "statement": {
-        "_type": "https://in-toto.io/Statement/v1",
-        "subject": [
-          {
-            "name": "urn:hari:sha256:c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4",
-            "digest": {
-              "sha256": "c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4"
+              "sha256": "83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/core/identifier/v0.1",
         "predicate": {
-          "nonce": "fcc8d92cca93dbb3791af7def6a95393",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "83a26c423e13485468107a00ff9d3d39",
+          "recordedAt": "2022-03-01T08:05:00Z",
           "method": "observed",
           "identifier": {
             "scheme": "serial",
-            "value": "EW-M400-00142",
-            "issuer": "Example Works"
+            "value": "VF2-2022-08419"
           },
           "status": "applied"
         }
@@ -88,7 +57,7 @@
       "signatures": [
         {
           "keyid": "example-oem",
-          "sig": "A3t0Up2ctL6bj5HUauAXGH4UTX3wHOOM4vOLESCi4G2iWQBE5DXfaTllFXPuz4g5IgQ5Rw0aPn0bclUymyoeAQ=="
+          "sig": "PXLY7hwUJn9F+7Krcq6bZ3ebN1sydImFtYpcsHItt2EPv4ZmCDYPg2m6p5aAIvMO0yew08SXIdkzw4gkRvB9BQ=="
         }
       ]
     },
@@ -97,98 +66,337 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4",
+            "name": "urn:hari:sha256:83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae",
             "digest": {
-              "sha256": "c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4"
+              "sha256": "83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae"
             }
           }
         ],
-        "predicateType": "https://w3id.org/hari/core/measurement/v0.1",
+        "predicateType": "https://w3id.org/hari/machinery/specification/v0.1",
         "predicate": {
-          "nonce": "22d3ce4cb90d8cd0584f4811588c203c",
-          "recordedAt": "2027-01-01T12:00:00Z",
-          "method": "device",
-          "occurredOn": "2026-12-20",
-          "quantity": "operating_hours",
-          "value": 2400,
-          "unit": "h"
-        }
-      },
-      "signatures": [
-        {
-          "keyid": "example-operator",
-          "sig": "z0pwuZNYIlpVH+9SsvvCAcMo49QQ77PQvXImsyDXU7r/ZPOhLtygZKysarl9wd0G9KQQkeWIEQg9jjz2o6bcBQ=="
-        }
-      ]
-    },
-    {
-      "statement": {
-        "_type": "https://in-toto.io/Statement/v1",
-        "subject": [
-          {
-            "name": "urn:hari:sha256:c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4",
-            "digest": {
-              "sha256": "c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4"
-            }
-          }
-        ],
-        "predicateType": "https://w3id.org/hari/machinery/service/v0.1",
-        "predicate": {
-          "nonce": "7a6efee87e8feb360935cb4637a72603",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "56de3bfe3c3df4428f87cd861a8f77e3",
+          "recordedAt": "2022-03-01T08:10:00Z",
           "method": "observed",
-          "occurredOn": "2026-12-21",
-          "category": "maintenance",
-          "title": "Spindle bearings replaced",
-          "status": "finished",
-          "nextDueOn": "2027-12"
-        }
-      },
-      "signatures": [
-        {
-          "keyid": "example-operator",
-          "sig": "h8cZbTHojIVH8MykF7ZGELb1c8VjKOLmqTgW+RROep3kKc6ZdorP0ydbRs4stSHz0RCCrlDa4tJCvN0phB92DA=="
-        }
-      ]
-    },
-    {
-      "statement": {
-        "_type": "https://in-toto.io/Statement/v1",
-        "subject": [
-          {
-            "name": "urn:hari:sha256:c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4",
-            "digest": {
-              "sha256": "c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4"
-            }
-          }
-        ],
-        "predicateType": "https://w3id.org/hari/machinery/calibration/v0.1",
-        "predicate": {
-          "nonce": "daf30c71b89e51d3aaa1c41959296853",
-          "recordedAt": "2027-01-01T12:00:00Z",
-          "method": "laboratory",
-          "occurredOn": "2026-12-28",
-          "standard": "ISO/IEC 17025",
-          "title": "Spindle laser alignment",
-          "result": "pass",
-          "validUntil": "2027-12-28",
-          "identifierChecked": {
-            "scheme": "serial",
-            "value": "EW-M400-00142"
-          },
-          "attachments": [
+          "category": "industrial",
+          "make": "Apex Machine Tools",
+          "model": "VF-2SS 5-Axis",
+          "builtOn": "2022-02",
+          "originCountry": "US",
+          "summary": "High-speed vertical machining center, 12,000 RPM inline spindle",
+          "codes": [
             {
-              "sha256": "a9d111e73ff3d1253e0ac5e0c29e1d8f45bad4f1a41f5097a3b975198b5e84a7",
-              "mediaType": "text/plain",
-              "name": "calibration.txt"
+              "scheme": "unspsc",
+              "value": "23241600"
             }
           ]
         }
       },
       "signatures": [
         {
-          "keyid": "example-lab",
-          "sig": "Z+fzjLDcjWdQYmRlhrhjLXjfm79DNnV2b1goPgRJv04klSs5IyuHY50zdM7nClX6I34cb5JEVlaQ0W64ZS15Ag=="
+          "keyid": "example-oem",
+          "sig": "32EctWnS0SszeXlKSnyqwxYvcmp60Q7NMBGkSBuuzMl+FWobumW8647dXJGpBzdureS8CC6d9IZtRHBUAj7cDQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae",
+            "digest": {
+              "sha256": "83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/measurement/v0.1",
+        "predicate": {
+          "nonce": "755a4fc5a1dae641786ea29b58f5637c",
+          "recordedAt": "2025-09-10T17:00:00Z",
+          "method": "observed",
+          "quantity": "spindle_hours",
+          "value": 4820,
+          "unit": "h",
+          "occurredOn": "2025-09-10"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-factory-a",
+          "sig": "mOir/UxKmQhus7pzqQvIm8n1fVBdfiK0ZY2Ka6FS65N2XXJItpsv5eYRrKhp84H9x5O7I68/nreuzkYUX0ATDQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae",
+            "digest": {
+              "sha256": "83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/machinery/service/v0.1",
+        "predicate": {
+          "nonce": "34d9ed96d83c463ec306916762d10c7f",
+          "recordedAt": "2025-02-14T16:00:00Z",
+          "method": "observed",
+          "category": "maintenance",
+          "title": "4,000-hour ballscrew lubrication and way-wiper replacement",
+          "status": "finished",
+          "occurredOn": "2025-02-14"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-mach-inspector",
+          "sig": "7sZCEzABNHnxIkPc6aq1884tlyjNPV3TA/RW28IMT5PDCmMNBHeBWXq8NUkUy2E8hqSl8S2UlHcbEz/8Wkr6Cg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae",
+            "digest": {
+              "sha256": "83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/machinery/calibration/v0.1",
+        "predicate": {
+          "nonce": "1def2a26aac2b4bc91c55ef79425b4b2",
+          "recordedAt": "2025-09-12T15:00:00Z",
+          "method": "observed",
+          "title": "3-axis laser interferometer positioning calibration",
+          "standard": "ISO 230-2",
+          "result": "pass",
+          "details": "Max bidirectional positioning error 0.002 mm",
+          "identifierChecked": {
+            "scheme": "serial",
+            "value": "VF2-2022-08419"
+          },
+          "attachments": [
+            {
+              "name": "iso17025-calibration.txt",
+              "mediaType": "text/plain",
+              "sha256": "5efd5bdb4df57a4bf9be07d4f9a919a522cc1e8726b425777b6d3d757f171090"
+            }
+          ],
+          "occurredOn": "2025-09-12"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-cal-lab",
+          "sig": "sk10ng1uJJtb5NAv5d5Tn/7ndbcuXeZW5XfPMMxNXqZGWzYY8kGvQG/qDj3MdXS/HtjC7Vbhja52p5cfa84WAQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae",
+            "digest": {
+              "sha256": "83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/machinery/inspection/v0.1",
+        "predicate": {
+          "nonce": "8cec8653e0dac3eb6fc40bc233606c77",
+          "recordedAt": "2025-09-15T14:00:00Z",
+          "method": "observed",
+          "category": "safety",
+          "title": "Annual guarding interlock and E-stop compliance inspection",
+          "standard": "OSHA 1910.212",
+          "result": "Pass — all interlocks and light curtains verified",
+          "validUntil": "2026-09-15",
+          "identifierChecked": {
+            "scheme": "serial",
+            "value": "VF2-2022-08419"
+          },
+          "occurredOn": "2025-09-15"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-mach-inspector",
+          "sig": "cnhLX+jfUYVxHMwOP6OEwuyKDhIBN4iFSaqZPOjsIRRNbjBKL7GobNNAc+6oKSpvfzNeXfvbtSzr7kuGTzu0DA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae",
+            "digest": {
+              "sha256": "83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/machinery/modification/v0.1",
+        "predicate": {
+          "nonce": "302dea68c3786bb179678a3fa07be313",
+          "recordedAt": "2024-06-11T10:00:00Z",
+          "method": "observed",
+          "category": "retrofit",
+          "title": "Through-spindle high-pressure coolant kit installation",
+          "status": "applied",
+          "reference": {
+            "scheme": "oem-sb",
+            "value": "SB-2024-118"
+          },
+          "by": {
+            "id": "example-oem",
+            "kind": "organization"
+          },
+          "occurredOn": "2024-06-10"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-oem",
+          "sig": "b2XYT7aVjodLHikznOaYoD4sJqq+Aw4kmBYlQf/ubK0cx97vltODO4jYKhTowqLRbGol4BENcNUOJF/5NVEyCA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae",
+            "digest": {
+              "sha256": "83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/machinery/incident/v0.1",
+        "predicate": {
+          "nonce": "b760a9d7e455670ab7029c3cf4b220fe",
+          "recordedAt": "2025-06-04T09:00:00Z",
+          "method": "observed",
+          "category": "failure",
+          "title": "Tool-changer carousel sensor fault during cycle",
+          "severity": "minor",
+          "details": "Proximity switch replaced; zero spindle contact.",
+          "occurredOn": "2025-06-03"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-mach-inspector",
+          "sig": "eh74GAaAOSYw1EV6HXnNW0AAvIT+Z9Ee39JSU3bM1TD6eH54q1I8WiaObA9n8wtwQ7ZSEzqglbR+hrAvwHYZAA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae",
+            "digest": {
+              "sha256": "83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/machinery/encumbrance/v0.1",
+        "predicate": {
+          "nonce": "01e76485e8a9f978967f92d15f694665",
+          "recordedAt": "2025-10-01T12:00:00Z",
+          "method": "observed",
+          "type": "security_interest",
+          "status": "released",
+          "title": "Equipment financing security interest released",
+          "instrument": {
+            "scheme": "us-ucc",
+            "value": "UCC-2022-774102"
+          },
+          "statusCheck": "https://registry.example.org/ucc/UCC-2022-774102",
+          "occurredOn": "2025-10-01"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-mach-registry",
+          "sig": "ce+lTuCosWDNJGLHKv7yaXVwEsxEI3J5FjN7Vk4e6G1LzbQkUyDYrmevRTK1q3duqyRYlKvv6LT3QNRWxkT9Bw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae",
+            "digest": {
+              "sha256": "83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/machinery/transfer/v0.1",
+        "predicate": {
+          "nonce": "a05eb8f0a4fdf6bf321a2759ca42b7ef",
+          "recordedAt": "2025-11-02T10:00:00Z",
+          "method": "observed",
+          "event": "sale",
+          "from": {
+            "id": "example-factory-a",
+            "kind": "organization"
+          },
+          "to": {
+            "id": "example-factory-b",
+            "kind": "organization"
+          },
+          "instrument": {
+            "scheme": "bill-of-sale",
+            "value": "BOS-2025-991"
+          },
+          "occurredOn": "2025-11-01"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-mach-registry",
+          "sig": "h0kBesLMVxVAWlpu7O9AIGF2Fms5qAPbJuHW/9Jg2SOIkjq03/opnbc7MmgY01nC3ViKduBZQDT8LDky3OZGBg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae",
+            "digest": {
+              "sha256": "83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/machinery/retirement/v0.1",
+        "predicate": {
+          "nonce": "e3364e422a92dd7537746d5ecaf23b75",
+          "recordedAt": "2026-12-01T16:00:00Z",
+          "method": "observed",
+          "reason": "obsolete",
+          "details": "Decommissioned from production floor for parts salvage.",
+          "occurredOn": "2026-12-01"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-factory-b",
+          "sig": "dfk7Hh2z8yDE8B4L+ys1YQUwRF1auSpZ3+WapW1Eg4glIEy9mdUgR7WljJDwUdWrRqjdOKpZPd1DCWAzIVTKCw=="
         }
       ]
     }

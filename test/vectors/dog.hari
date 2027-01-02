@@ -1,0 +1,375 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "6f8ab6de786002cf0dad2cac2e3036ed",
+          "recordedAt": "2020-04-10T10:00:00Z",
+          "method": "observed",
+          "vocabulary": "animal",
+          "subjectKind": "individual"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-kennel",
+          "sig": "Yd7SdngV+YKmyxPjdd0zVax/RDbGPnR2ctfJA4Tw89gG+LLgMmh3vPGNvyhD/aC/OoMQi16Oxys+jMVe0mRSAA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4",
+            "digest": {
+              "sha256": "0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/identifier/v0.1",
+        "predicate": {
+          "nonce": "6e1db20ad2cdf8d9c97d2175d1ce68c5",
+          "recordedAt": "2020-05-15T09:00:00Z",
+          "method": "observed",
+          "identifier": {
+            "scheme": "iso11784",
+            "value": "985112009912345"
+          },
+          "status": "applied"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-dog-vet",
+          "sig": "6kn/h0gFDn0rFGGnRRSmSY4ijqesgA6ehpJwOIef01eU7ug/TuKPy3NVILRG8ZMaESA+iUvcNJesfIGI8owvCw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4",
+            "digest": {
+              "sha256": "0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/animal/identity/v0.1",
+        "predicate": {
+          "nonce": "18bd2a353a0a7ee5473bd63e822c0929",
+          "recordedAt": "2020-04-10T10:05:00Z",
+          "method": "observed",
+          "callName": "Pebble",
+          "scientificName": "Canis lupus familiaris",
+          "sex": "female",
+          "bornOn": "2020-04-08"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-kennel",
+          "sig": "aZrNEB62B5BsTjJ5UsGNFFi3TpjhObBy+ItF7cC2XqJOkyfmJEuxDW5El29LiQ5O0Nsm8lmyb9r2kygDrWqRCQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4",
+            "digest": {
+              "sha256": "0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/animal/identity/v0.1",
+        "predicate": {
+          "nonce": "0be31ef19a7d781059f8c8aaaaddd4eb",
+          "recordedAt": "2020-04-10T10:12:00Z",
+          "method": "observed",
+          "callName": "Pippin",
+          "scientificName": "Canis lupus familiaris",
+          "sex": "female",
+          "bornOn": "2020-04-08",
+          "markings": "Black and white rough coat, blaze on forehead"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-kennel",
+          "sig": "eQzD/G4x0AlBYkn7jEzCL0AsvyrW4+jk1CG7Lyjl83Xg/plNOpnYTPpxVBBsj//BGkIKV3QqRJwolr97d4R3Bw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4",
+            "digest": {
+              "sha256": "0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/retraction/v0.1",
+        "predicate": {
+          "nonce": "a7d533e48204ac637296e1b0fbf09266",
+          "recordedAt": "2020-04-10T10:13:00Z",
+          "method": "observed",
+          "statement": "dd488f0ad99e8230d68ebe655f91e85326e16f1cf04d1fa8fd1b672b76317108",
+          "replacedBy": "ea762ffee9f568cde78a9bed07b57ab7ca366302e7351c10c272b43c62d3057e",
+          "note": "Corrected call name spelling."
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-kennel",
+          "sig": "BlgEM2PPfmak40BT0YvCL723tt7sB/6Fwl9Zjcu3YJmz1WNFoP6bLA37kIjwSZx0nBgJblo0zlfECcLubdCdBQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4",
+            "digest": {
+              "sha256": "0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/animal/parentage/v0.1",
+        "predicate": {
+          "nonce": "792ebd752b838292351fae97e716dbcc",
+          "recordedAt": "2020-06-01T14:00:00Z",
+          "method": "laboratory",
+          "role": "sire",
+          "parentIdentifier": {
+            "scheme": "akc",
+            "value": "DN51234501"
+          },
+          "parentName": "Highland Moss",
+          "attachments": [
+            {
+              "name": "pippin-dna-profile.txt",
+              "mediaType": "text/plain",
+              "sha256": "9df6fb670c15b6cc0be5f92f39c712c3aaf1e05a79160f4c9c5c5156f0885ce4"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-dna-lab",
+          "sig": "2GiDlmtZzHmbQsG2Cx5HdHcMg03Dtc2+rASCiqrJaAExIsIxkKVucb4W17DO8kuaVrqY8AgGucEIHwNux+grAg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4",
+            "digest": {
+              "sha256": "0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/animal/genetic/v0.1",
+        "predicate": {
+          "nonce": "cba0e510a6d1a5d61cd2d0d40a8bf4cb",
+          "recordedAt": "2020-06-01T14:05:00Z",
+          "method": "laboratory",
+          "test": "Collie Eye Anomaly (NHEJ1)",
+          "result": "clear",
+          "identifierChecked": {
+            "scheme": "iso11784",
+            "value": "985112009912345"
+          },
+          "attachments": [
+            {
+              "name": "pippin-dna-profile.txt",
+              "mediaType": "text/plain",
+              "sha256": "9df6fb670c15b6cc0be5f92f39c712c3aaf1e05a79160f4c9c5c5156f0885ce4"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-dna-lab",
+          "sig": "48oU31ErKWbT3MdR4Q/10ypBwMrfWsOp8WfiOnX5Ia/J+2IFp38soMCZgjqvLTt5N6Xd3KiVhrcwCCCSsFS3CA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4",
+            "digest": {
+              "sha256": "0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/animal/care/v0.1",
+        "predicate": {
+          "nonce": "df5cd28368cd512dba8f7c6e9863f5c7",
+          "recordedAt": "2021-03-15T09:00:00Z",
+          "method": "observed",
+          "category": "training",
+          "title": "Herding instinct and recall foundation",
+          "occurredOn": "2021-03-14"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-handler",
+          "sig": "nG3JgHP1e06O8N0p2q7TjkIajtro712cU9h+Qq4/sUB+POzKqPKcnz+07+OtwnRFGQt1kl/2H/VlWHfsqypxDg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4",
+            "digest": {
+              "sha256": "0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/animal/welfare/v0.1",
+        "predicate": {
+          "nonce": "7f178a963448f878efc97c644a18dcc9",
+          "recordedAt": "2022-05-02T11:00:00Z",
+          "method": "observed",
+          "framework": "Five Domains Assessment",
+          "result": "Exceeds baseline across nutrition, environment, and behavior",
+          "occurredOn": "2022-05-01"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-dog-vet",
+          "sig": "4q7SUYA29YmDSQzuVPMH1xhPVe1YevyU8nk0sv9e/1gIcoYAH5D5r/3YSRgIPCStPbpmvjWaJG43V4q829m+CQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4",
+            "digest": {
+              "sha256": "0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/animal/reproduction/v0.1",
+        "predicate": {
+          "nonce": "82eed641399394da37f267c39ca558a3",
+          "recordedAt": "2023-02-19T08:30:00Z",
+          "method": "observed",
+          "event": "birth",
+          "offspring": 5,
+          "occurredOn": "2023-02-18"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-dog-vet",
+          "sig": "biwByu12LhdQ96983vR1qrIgGzVhdD+krr+87dmd8XIpgJVLof0sbTtONHsCbtVerLj+rDUUqQr6WiKGD1BJDg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4",
+            "digest": {
+              "sha256": "0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/animal/custody/v0.1",
+        "predicate": {
+          "nonce": "348f24f73666adae654690907051619f",
+          "recordedAt": "2020-06-21T12:00:00Z",
+          "method": "observed",
+          "event": "transferred",
+          "from": {
+            "id": "example-kennel",
+            "kind": "organization"
+          },
+          "to": {
+            "id": "example-handler",
+            "kind": "person"
+          },
+          "occurredOn": "2020-06-20"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-kennel-club",
+          "sig": "vvM6Ko20QAumRPaLsjRA5AWb+CSTZ/RbguQ3OjjwCKajbcuYemSceVKaUFqEfI5zDVDk88kGjtNhJLq6ytrAAg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4",
+            "digest": {
+              "sha256": "0ca97912b6f2e2684ad4e30763f6604439cf47f3643948fa1928149208a904e4"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/animal/death/v0.1",
+        "predicate": {
+          "nonce": "150a29a555669583b9cbe5ec8d229c45",
+          "recordedAt": "2026-11-13T15:00:00Z",
+          "method": "observed",
+          "manner": "natural",
+          "cause": "Age-related cardiac arrest",
+          "occurredOn": "2026-11-12"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-dog-vet",
+          "sig": "cYiSz6+ckGMFTFNhnsF8qc4NrewlLIllBC7RW0p6vvyFjCXcGZ39UjXYwwvrbwaUwW0Av5nHwfYgPrIMnZNKBQ=="
+        }
+      ]
+    }
+  ]
+}

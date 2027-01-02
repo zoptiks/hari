@@ -1,47 +1,87 @@
 {
-  "id": "urn:hari:sha256:924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e",
+  "id": "urn:hari:sha256:8633b295a0d889d2679c1c57e7c7388569e9f1c240c0acc4e53e95e71504a248",
   "vocabulary": "organization",
   "withheld": 0,
   "attachments": [
-    "68963d577be30be7af0d7c38ae9d644c2a9677f93ddcd7f940098364d24e0ce8"
+    "0800833f73a2f3c9a684817e70a065fd675b1c79ad12f1c5f92b5c551fa664e8"
   ],
   "facts": [
     {
       "kind": "core/genesis",
-      "digest": "924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e",
+      "digest": "8633b295a0d889d2679c1c57e7c7388569e9f1c240c0acc4e53e95e71504a248",
       "level": 1,
       "signedBy": [
-        "example-coop"
+        "example-coop-sec"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "organization/formation",
-      "digest": "b9960291f14ea6c4f124eeb6cd2609a8ae3fab7c03b8e898a3376eb60ef8788e",
+      "digest": "79dcf3b4e193ffd34ba08575161e96479016f2b95e9fb07f9308e17c4a63ffb8",
+      "level": 3,
+      "signedBy": [
+        "example-state-sos"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "organization/governance",
+      "digest": "f2e3fa87241c9b228aeba9f9edeead0616655312f3e732c6ca99e29c78a45caf",
       "level": 1,
       "signedBy": [
-        "example-coop"
+        "example-coop-sec"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "organization/resolution",
-      "digest": "ead74e7e47b3e00a4535068803c4904352fe4083185a988052284e37d95c2d3e",
+      "digest": "d42fcd77ccb6cbda7abcf2c3853e9192fb91db068edf94e1b2d5374206ba06c3",
       "level": 1,
       "signedBy": [
-        "example-coop"
+        "example-coop-sec"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "organization/officer",
+      "digest": "674b60f35b5adc2056f8a9a0145e548a1447d10819ce2e37039287154e20cbaf",
+      "level": 1,
+      "signedBy": [
+        "example-coop-sec"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "organization/audit",
-      "digest": "fa07fe7d2f5f894c82713fae84b084d632404582b0579ce87c1438dce7f685dd",
+      "digest": "dce88159080fba66e552fbe73498834cec470a0a42186ac4f1e524d514669844",
       "level": 3,
       "signedBy": [
-        "example-cpa-auditor"
+        "example-soc2-auditor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "organization/filing",
+      "digest": "7fc72e858896d041fcae94894b7e57dc3d18607c2070411d1f4253a1e684bcae",
+      "level": 3,
+      "signedBy": [
+        "example-state-sos"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "organization/dissolution",
+      "digest": "b946a65420f42769a1e902b7114114dcf3fcfca14c7f6d5f92587200d1ee25dc",
+      "level": 3,
+      "signedBy": [
+        "example-state-sos"
       ],
       "isDisputed": false,
       "isRetracted": false

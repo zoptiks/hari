@@ -2,7 +2,7 @@
   "$schema": "https://w3id.org/hari/record/v0.1",
   "format": "hari",
   "specVersion": "0.1",
-  "id": "urn:hari:sha256:924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e",
+  "id": "urn:hari:sha256:8633b295a0d889d2679c1c57e7c7388569e9f1c240c0acc4e53e95e71504a248",
   "statements": [
     {
       "statement": {
@@ -17,8 +17,8 @@
         ],
         "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
         "predicate": {
-          "nonce": "393c32dce0b84c3705b9f115e58e7c55",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "225836c2084e89496f29220a7cfeb045",
+          "recordedAt": "2023-01-15T10:00:00Z",
           "method": "observed",
           "vocabulary": "organization",
           "subjectKind": "cooperative"
@@ -26,8 +26,8 @@
       },
       "signatures": [
         {
-          "keyid": "example-coop",
-          "sig": "EbpI+RdibRZW2TT4T2s+EXQt2giWl/OVOdXYZ39/a8Ad/DPlogR4lsuuGo/6twXcXWi8JxICFHXBXYnK7QMyAA=="
+          "keyid": "example-coop-sec",
+          "sig": "tzA+TpTWAeTbyPg1KO509GXaL+QAMQKKGaAE9t2PPzPlK8sG4zt4Dcb37NSr06fZszv3q+76iDpZqCyYpoc9Bg=="
         }
       ]
     },
@@ -36,30 +36,31 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e",
+            "name": "urn:hari:sha256:8633b295a0d889d2679c1c57e7c7388569e9f1c240c0acc4e53e95e71504a248",
             "digest": {
-              "sha256": "924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e"
+              "sha256": "8633b295a0d889d2679c1c57e7c7388569e9f1c240c0acc4e53e95e71504a248"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/organization/formation/v0.1",
         "predicate": {
-          "nonce": "6e9ebfe1bff62abb3d2f5e37d54c3b11",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "20100fe453354c52c7820d960a01dc92",
+          "recordedAt": "2023-01-15T10:05:00Z",
           "method": "observed",
           "legalForm": "cooperative",
-          "jurisdiction": "US-VT",
-          "formedOn": "2021-04-15",
+          "jurisdiction": "US-OR",
+          "formedOn": "2023-01-10",
           "identifier": {
-            "scheme": "us.vt.corp",
-            "value": "COOP-04821"
-          }
+            "scheme": "us-or-sos",
+            "value": "COOP-2023-90124"
+          },
+          "summary": "Willamette Data Cooperative — worker-owned open-infrastructure cooperative."
         }
       },
       "signatures": [
         {
-          "keyid": "example-coop",
-          "sig": "N/SZleqjCLMhSbKHpwNyGQtAxNhgxEgB2kTfwBd+DBI9bDc8/HT/NaSODO2/UQOO6rnREyemzSoVJd61gzoLAw=="
+          "keyid": "example-state-sos",
+          "sig": "DjIR6xfewh5+tBWoqIDFv6icrTXR4TelgqqYGGM0iZEgm07xhyxZ22Y8mKmQNxzapHyGiVma5/ydwrLtvK+mAw=="
         }
       ]
     },
@@ -68,30 +69,57 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e",
+            "name": "urn:hari:sha256:8633b295a0d889d2679c1c57e7c7388569e9f1c240c0acc4e53e95e71504a248",
             "digest": {
-              "sha256": "924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e"
+              "sha256": "8633b295a0d889d2679c1c57e7c7388569e9f1c240c0acc4e53e95e71504a248"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/organization/governance/v0.1",
+        "predicate": {
+          "nonce": "5be6887bdc6b92d16711a41e0b803937",
+          "recordedAt": "2024-06-02T12:00:00Z",
+          "method": "observed",
+          "category": "bylaws",
+          "title": "Amended and Restated Cooperative Bylaws",
+          "version": "2.0",
+          "status": "adopted",
+          "occurredOn": "2024-06-01"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-coop-sec",
+          "sig": "lJSiZbpOP5Y9Vfe1xQu36mVacNW1e3K2cqIXsNK09NWoj5hI2FksVIaBJKcHM1VhC8LwIbX4LNAVaJS6QH5FDw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:8633b295a0d889d2679c1c57e7c7388569e9f1c240c0acc4e53e95e71504a248",
+            "digest": {
+              "sha256": "8633b295a0d889d2679c1c57e7c7388569e9f1c240c0acc4e53e95e71504a248"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/organization/resolution/v0.1",
         "predicate": {
-          "nonce": "3fa8ad7f671c294286e2e5f1436376c9",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "714f3044a6780dc4852d9a139402f91a",
+          "recordedAt": "2025-02-13T09:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-06-10",
           "category": "board",
-          "title": "Adopt 2026 information security policy",
+          "title": "Board Resolution 2025-04: Mandatory Hardware MFA & Annual SOC 2",
           "outcome": "passed",
-          "votesFor": 7,
-          "votesAgainst": 0,
-          "votesAbstain": 0
+          "occurredOn": "2025-02-12"
         }
       },
       "signatures": [
         {
-          "keyid": "example-coop",
-          "sig": "T3UrtugaAqrZwhUr0In02pKgIlNdTo3JFSm+dq3X01orKlBFbEaQXCYX9EHR5F0ETA+h5G3sU6CtTKetX6XDAg=="
+          "keyid": "example-coop-sec",
+          "sig": "XCFgtDL1TUsA5DNHd2glEBS+1lQzsIR4oq1/8bUjyU3ke2BoDVhMW3d78pEWROPqaDX9ysYtWqdfCQ78ymzmDw=="
         }
       ]
     },
@@ -100,40 +128,136 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e",
+            "name": "urn:hari:sha256:8633b295a0d889d2679c1c57e7c7388569e9f1c240c0acc4e53e95e71504a248",
             "digest": {
-              "sha256": "924d04b99076d98633e50cc5244f8276f1b2addcf42451e23830e20ba3e99b3e"
+              "sha256": "8633b295a0d889d2679c1c57e7c7388569e9f1c240c0acc4e53e95e71504a248"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/organization/officer/v0.1",
+        "predicate": {
+          "nonce": "9c674e6f501096e9ca5ab78f5011ce46",
+          "recordedAt": "2025-06-16T10:00:00Z",
+          "method": "observed",
+          "party": {
+            "id": "example-coop-sec",
+            "kind": "person"
+          },
+          "role": "secretary",
+          "event": "elected",
+          "occurredOn": "2025-06-15"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-coop-sec",
+          "sig": "Hiz7Ob0S3pGR2TZ0ZnBoR/yVHRdqpdZbq8TYAJemfVJvofSoiTQOqEyn1RjQofhmztpJDR8dcp5om0gDO0N2AA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:8633b295a0d889d2679c1c57e7c7388569e9f1c240c0acc4e53e95e71504a248",
+            "digest": {
+              "sha256": "8633b295a0d889d2679c1c57e7c7388569e9f1c240c0acc4e53e95e71504a248"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/organization/audit/v0.1",
         "predicate": {
-          "nonce": "501bc050c56cd856f807bf87f48c895d",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "6a319fa3868deaaf2195faaa1f1a6ed5",
+          "recordedAt": "2026-02-01T14:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-12-15",
           "category": "security",
           "standard": "SOC 2 Type II",
           "auditor": {
-            "id": "example-cpa-auditor",
+            "id": "example-soc2-auditor",
             "kind": "organization"
           },
           "opinion": "unqualified",
-          "period": "FY2026",
-          "validUntil": "2027-12-15",
           "attachments": [
             {
-              "sha256": "68963d577be30be7af0d7c38ae9d644c2a9677f93ddcd7f940098364d24e0ce8",
+              "name": "soc2-type2-2025.txt",
               "mediaType": "text/plain",
-              "name": "soc2-opinion.txt"
+              "sha256": "0800833f73a2f3c9a684817e70a065fd675b1c79ad12f1c5f92b5c551fa664e8"
             }
-          ]
+          ],
+          "occurredOn": "2026-01-30"
         }
       },
       "signatures": [
         {
-          "keyid": "example-cpa-auditor",
-          "sig": "cYue+aLfb+sB0goCokXKTPh5j9PIr4poFImZKPFD44FO7zxxLmOUP0eDbCxGv1T3TNWmR3FSoA/aG9+1k38FAQ=="
+          "keyid": "example-soc2-auditor",
+          "sig": "sms9ktK9EYUar7LvMj5IK38I1ZBwp3UZ9MlqN0zlZVKNxocRnneg8OShYXbKzUS3D5A6C7rRe7BxP/tUIoKQAw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:8633b295a0d889d2679c1c57e7c7388569e9f1c240c0acc4e53e95e71504a248",
+            "digest": {
+              "sha256": "8633b295a0d889d2679c1c57e7c7388569e9f1c240c0acc4e53e95e71504a248"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/organization/filing/v0.1",
+        "predicate": {
+          "nonce": "6b211c0458880ed2dd3be3dc2fe934be",
+          "recordedAt": "2026-01-13T11:00:00Z",
+          "method": "observed",
+          "category": "good_standing",
+          "title": "2026 Annual Cooperative Report",
+          "authority": {
+            "id": "example-state-sos",
+            "kind": "organization"
+          },
+          "identifier": {
+            "scheme": "us-or-sos",
+            "value": "COOP-2023-90124"
+          },
+          "status": "good_standing",
+          "statusCheck": "https://sos.example.gov/entities/COOP-2023-90124",
+          "occurredOn": "2026-01-12"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-state-sos",
+          "sig": "PVGAaK2DgWZko/NswiGz+IQuvILhjUZY25Bb1sOosBqzVY7Rzq/IjZaYMx1fpkeCGFgJ81gHyiNtcaOBzt74Cg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:8633b295a0d889d2679c1c57e7c7388569e9f1c240c0acc4e53e95e71504a248",
+            "digest": {
+              "sha256": "8633b295a0d889d2679c1c57e7c7388569e9f1c240c0acc4e53e95e71504a248"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/organization/dissolution/v0.1",
+        "predicate": {
+          "nonce": "37f82669a840d1ea0ad64e5d1d82128f",
+          "recordedAt": "2026-12-15T10:00:00Z",
+          "method": "observed",
+          "reason": "conversion",
+          "effectiveOn": "2026-12-31",
+          "details": "Converted to public benefit cooperative under successor charter."
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-state-sos",
+          "sig": "fcAUaCqnYuRMx0uxQOS7ksZ+gNd3Ih74UJJD0nXZ5CKdLFoepiBi/hZwG/ADU7xNhPhclQ6J/1GEjFQ+yST3Ag=="
         }
       ]
     }

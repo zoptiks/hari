@@ -1,14 +1,14 @@
 {
-  "id": "urn:hari:sha256:c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4",
+  "id": "urn:hari:sha256:83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae",
   "vocabulary": "machinery",
   "withheld": 0,
   "attachments": [
-    "a9d111e73ff3d1253e0ac5e0c29e1d8f45bad4f1a41f5097a3b975198b5e84a7"
+    "5efd5bdb4df57a4bf9be07d4f9a919a522cc1e8726b425777b6d3d757f171090"
   ],
   "facts": [
     {
       "kind": "core/genesis",
-      "digest": "c8a85fb972b16d5c18d0cbdf42677596f05f1ffbc4eac25154a6a0b2d16531c4",
+      "digest": "83d6a7daa7b7e0b36ffd2417cdff5321307e03acc09ece4d097d4ffb30cb87ae",
       "level": 1,
       "signedBy": [
         "example-oem"
@@ -17,8 +17,8 @@
       "isRetracted": false
     },
     {
-      "kind": "machinery/specification",
-      "digest": "62b3b52116ac3450eecd4ad1ddf41c7e442647b9110183821744c5a6c72575ed",
+      "kind": "core/identifier",
+      "digest": "b8e1f00aafdb3a7262ce23bafcb0c1a6afe3fde60997b80beea2928a04e0bac8",
       "level": 3,
       "signedBy": [
         "example-oem"
@@ -27,8 +27,8 @@
       "isRetracted": false
     },
     {
-      "kind": "core/identifier",
-      "digest": "005e96f1c34650154c2b6ea881dd0d85bf11b21d8d55cc1615531b92b0673bd0",
+      "kind": "machinery/specification",
+      "digest": "05a4d65498f1194b3a449164af59d10071f58a159275e475d93c427ff1d7ec7d",
       "level": 3,
       "signedBy": [
         "example-oem"
@@ -38,30 +38,90 @@
     },
     {
       "kind": "core/measurement",
-      "digest": "af83672a650a6489f8298c4c2838d57b8a0d0ee03a7865444bd87bfee4362a7b",
+      "digest": "bb79577306ff471d9a9dc1b0ad026dae5154087cc505aa73f9a8c198aa23d902",
       "level": 1,
       "signedBy": [
-        "example-operator"
+        "example-factory-a"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "machinery/service",
-      "digest": "7a1a9af33a5ca809b2167ce587e1039e35340e0273fff5434f45e36a24471355",
-      "level": 1,
+      "digest": "05b7ea9e92deb92ace4a79b67463cce3672aebd264af38223cd1b6587218b59c",
+      "level": 3,
       "signedBy": [
-        "example-operator"
+        "example-mach-inspector"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "machinery/calibration",
-      "digest": "285023437a87709f182310778a9d5cf8b210d61ffb346744b938836f81fd8f5f",
+      "digest": "6407ce67e1c1a93107a33870ab7b207eab5c924cf1eb54b3e84621e739f91e80",
       "level": 3,
       "signedBy": [
-        "example-lab"
+        "example-cal-lab"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "machinery/inspection",
+      "digest": "faca9482943ef568e35e19d0d740d119d1b44386a9e8b20d4eba81dc0dab57a1",
+      "level": 3,
+      "signedBy": [
+        "example-mach-inspector"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "machinery/modification",
+      "digest": "ed7d845d07913c344de3066a7a125b44bfe8509c8642bc5fa456245b664fa0c1",
+      "level": 3,
+      "signedBy": [
+        "example-oem"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "machinery/incident",
+      "digest": "c6171ba0874cb62bd41855dd21b0011a8ed7b8ba3136056296e8319ad8b99a86",
+      "level": 3,
+      "signedBy": [
+        "example-mach-inspector"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "machinery/encumbrance",
+      "digest": "b0c7d5a7568671efdca61bf9573dc0592a181b42e3b94f54d07c5aade68c2188",
+      "level": 3,
+      "signedBy": [
+        "example-mach-registry"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "machinery/transfer",
+      "digest": "4d9e13c7eb2f61cc4f327ac68ca1c546f562e33d5699d26f0defb22b8948d480",
+      "level": 3,
+      "signedBy": [
+        "example-mach-registry"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "machinery/retirement",
+      "digest": "f9a740b502a2540232824377223cf2670c72b92f97b0d58855b1d5e91ffed60a",
+      "level": 1,
+      "signedBy": [
+        "example-factory-b"
       ],
       "isDisputed": false,
       "isRetracted": false

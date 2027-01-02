@@ -1,12 +1,12 @@
 {
-  "id": "urn:hari:sha256:38f2c675c3f753279175c0d79d7e6b7081b918c876898b7ce09c05b67bf3c0af",
+  "id": "urn:hari:sha256:979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d",
   "vocabulary": "estate",
   "withheld": 0,
   "attachments": [],
   "facts": [
     {
       "kind": "core/genesis",
-      "digest": "38f2c675c3f753279175c0d79d7e6b7081b918c876898b7ce09c05b67bf3c0af",
+      "digest": "979c3cb36d49c41ffdde7580a491845baee1f1c6b978e48e75e26ca46cfef29d",
       "level": 1,
       "signedBy": [
         "example-executor"
@@ -16,17 +16,7 @@
     },
     {
       "kind": "estate/instrument",
-      "digest": "cb85936693cfc6ec7ea3b1c1a328b152156a5103a386ba32ae8874cc7078c2c3",
-      "level": 1,
-      "signedBy": [
-        "example-executor"
-      ],
-      "isDisputed": false,
-      "isRetracted": false
-    },
-    {
-      "kind": "estate/witness",
-      "digest": "1a0f4ea73c46c321f89145c5b2c6494917c878897fe2d2a19fd07be0762091f0",
+      "digest": "e303819ec5b274f213a968d497df2b307f4fa305ebec653fe0ed7d2039de2b55",
       "level": 3,
       "signedBy": [
         "example-notary"
@@ -35,8 +25,38 @@
       "isRetracted": false
     },
     {
+      "kind": "estate/witness",
+      "digest": "dce24587ba4fe421dba4d9eb22b47885bf037dc2928fd1a518567dda0ab8b8fa",
+      "level": 3,
+      "signedBy": [
+        "example-notary"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "estate/fiduciary",
+      "digest": "309378ad5b83205391f5c74f44c06c003c705c9d9ccfca6ba9e9ef481d7a1d7a",
+      "level": 1,
+      "signedBy": [
+        "example-probate-court"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
       "kind": "estate/inventory",
-      "digest": "e197d43ae83e72ee0e7b24be35637ac9de7895d776852eb982ac995a87a21026",
+      "digest": "7391bc1fe65c46707af89eb073670018ff9ee64d0927febc6c949e08c5a711d4",
+      "level": 1,
+      "signedBy": [
+        "example-executor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "core/link",
+      "digest": "8633937245e91ee78d5b511ec8282f7fa9cd2664fd6e23659b2442d0aaa4073b",
       "level": 1,
       "signedBy": [
         "example-executor"
@@ -46,7 +66,27 @@
     },
     {
       "kind": "estate/probate",
-      "digest": "fe02aa1ad3cd1203faeaadeae8bbb361506735827103e8453299805812a88cdf",
+      "digest": "f52c9711ca2a9754a728edade230fb5bd48920b82f74f7c3a86af23d27528beb",
+      "level": 3,
+      "signedBy": [
+        "example-probate-court"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "estate/distribution",
+      "digest": "51f4481c5e254b0444520e380e75feda8081cc6f8ffd91a24ce3e37e0f56c44f",
+      "level": 1,
+      "signedBy": [
+        "example-executor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "estate/closure",
+      "digest": "279b7b2ec03f75ca013c18bda79d45da7b93e82bbab612360b3acdfc54c95fae",
       "level": 3,
       "signedBy": [
         "example-probate-court"

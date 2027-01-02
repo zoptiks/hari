@@ -2,7 +2,7 @@
   "$schema": "https://w3id.org/hari/record/v0.1",
   "format": "hari",
   "specVersion": "0.1",
-  "id": "urn:hari:sha256:ecd4f8166b3fc256e62eb2cfb01a8a110b1b2eddea00f10cc2220c1c0c00b8e6",
+  "id": "urn:hari:sha256:82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148",
   "statements": [
     {
       "statement": {
@@ -17,8 +17,8 @@
         ],
         "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
         "predicate": {
-          "nonce": "9f5a3c37f21540053cf8274afc0d1b41",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "5a1f576c3c6ac45aca54f9ec3e1c59cb",
+          "recordedAt": "2024-03-01T09:00:00Z",
           "method": "observed",
           "vocabulary": "environment",
           "subjectKind": "project"
@@ -26,8 +26,8 @@
       },
       "signatures": [
         {
-          "keyid": "example-env-steward",
-          "sig": "7tOQhNqCky6xOhfrcNHJgFY/fruA3+aD9H5TDVYJEM635I1+PDFUATxr4nTbNn9+6h0EwER8g6hZv+KUBxMoCw=="
+          "keyid": "example-forest-steward",
+          "sig": "Gt51S4g88TMFdBMHQi15YJ3cNq+aDnrlFST8uKtP1SChepPjokpDvhMf1ECfc1AsAvw1psn18Eab2gFZOtknDA=="
         }
       ]
     },
@@ -36,108 +36,32 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:ecd4f8166b3fc256e62eb2cfb01a8a110b1b2eddea00f10cc2220c1c0c00b8e6",
+            "name": "urn:hari:sha256:82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148",
             "digest": {
-              "sha256": "ecd4f8166b3fc256e62eb2cfb01a8a110b1b2eddea00f10cc2220c1c0c00b8e6"
+              "sha256": "82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/environment/site/v0.1",
         "predicate": {
-          "nonce": "61532cfecfe56730ded37e9f4db791d4",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "18e8e32029e9dc617f892b809f9004e0",
+          "recordedAt": "2024-03-01T09:05:00Z",
           "method": "observed",
           "category": "forest",
-          "title": "Cedar Ridge Native Reforestation",
-          "country": "US",
-          "region": "Oregon",
-          "areaHectares": 420
-        }
-      },
-      "signatures": [
-        {
-          "keyid": "example-env-steward",
-          "sig": "3UN6Jhxu4jzne5343Yi+hv1plAnrEZU6iaqsSIftoaKSPcO4/uEOoM9anB8iFBdLJT2lzK2cbiz1TrdPxi73Aw=="
-        }
-      ]
-    },
-    {
-      "statement": {
-        "_type": "https://in-toto.io/Statement/v1",
-        "subject": [
-          {
-            "name": "urn:hari:sha256:ecd4f8166b3fc256e62eb2cfb01a8a110b1b2eddea00f10cc2220c1c0c00b8e6",
-            "digest": {
-              "sha256": "ecd4f8166b3fc256e62eb2cfb01a8a110b1b2eddea00f10cc2220c1c0c00b8e6"
-            }
-          }
-        ],
-        "predicateType": "https://w3id.org/hari/environment/issuance/v0.1",
-        "predicate": {
-          "nonce": "eed8b85c3831813bfadcd3ead89a43cb",
-          "recordedAt": "2027-01-01T12:00:00Z",
-          "method": "observed",
-          "occurredOn": "2026-03-01",
-          "registry": {
-            "id": "example-carbon-reg",
-            "kind": "organization"
-          },
-          "standard": "Example Carbon Standard v4",
-          "vintageYear": 2025,
-          "quantity": 12400,
-          "unit": "tCO2e",
-          "serialRange": {
-            "scheme": "carbon.serial",
-            "value": "ECS-2025-0001..12400"
-          }
-        }
-      },
-      "signatures": [
-        {
-          "keyid": "example-carbon-reg",
-          "sig": "grWbLJ2e+lYVgBOcG4VOp2LTNwC8gFfYyGef4xPCI4LAkc+xUySMV9aJVH1kvQuxJy/Rk0ZMSkji00+4oNYIDA=="
-        }
-      ]
-    },
-    {
-      "statement": {
-        "_type": "https://in-toto.io/Statement/v1",
-        "subject": [
-          {
-            "name": "urn:hari:sha256:ecd4f8166b3fc256e62eb2cfb01a8a110b1b2eddea00f10cc2220c1c0c00b8e6",
-            "digest": {
-              "sha256": "ecd4f8166b3fc256e62eb2cfb01a8a110b1b2eddea00f10cc2220c1c0c00b8e6"
-            }
-          }
-        ],
-        "predicateType": "https://w3id.org/hari/environment/audit/v0.1",
-        "predicate": {
-          "nonce": "141562cfb28d55e806454620ebd6b8f7",
-          "recordedAt": "2027-01-01T12:00:00Z",
-          "method": "observed",
-          "occurredOn": "2026-02-20",
-          "category": "verification",
-          "standard": "ISO 14064-3",
-          "body": {
-            "id": "example-mrv-auditor",
-            "kind": "organization"
-          },
-          "verdict": "verified",
-          "validUntil": "2028-02-20",
-          "result": "12,400 tCO2e verified; 15% buffer pool contribution confirmed.",
-          "attachments": [
+          "title": "Upper Cascade Watershed Native Conifer Restoration",
+          "region": "WA, US",
+          "codes": [
             {
-              "sha256": "10caa71652e9541b126b3eab8d4f59026cc839f520e68f0e9741f193501bc065",
-              "mediaType": "text/plain",
-              "name": "mrv-audit.txt"
+              "scheme": "iso3166-2",
+              "value": "US-WA"
             }
           ]
         }
       },
       "signatures": [
         {
-          "keyid": "example-mrv-auditor",
-          "sig": "aLI/EUejnL/ybDxv4rBK4WoyO6UUNgwlBqeDn7aMlYRcSpJ9r9HZ2KPzgiRbzpGS8N6esFkKyOvMcGCq2fqMAg=="
+          "keyid": "example-forest-steward",
+          "sig": "FTNs7wL2WgYhrHBOD9Xzuwa+ez7T7+l9uwOgeOSLNBYq2LBS4L9WWvdgAiD8b5b2tslhww1HYz7LWntvTYdqDw=="
         }
       ]
     },
@@ -146,29 +70,234 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:ecd4f8166b3fc256e62eb2cfb01a8a110b1b2eddea00f10cc2220c1c0c00b8e6",
+            "name": "urn:hari:sha256:82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148",
             "digest": {
-              "sha256": "ecd4f8166b3fc256e62eb2cfb01a8a110b1b2eddea00f10cc2220c1c0c00b8e6"
+              "sha256": "82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/environment/baseline/v0.1",
+        "predicate": {
+          "nonce": "c3be151d0f5ec424a415027d319c27d4",
+          "recordedAt": "2024-04-20T12:00:00Z",
+          "method": "observed",
+          "title": "2024 LiDAR canopy and soil organic carbon baseline",
+          "standard": "ISO 14064-2",
+          "result": "18.4 tC/ha pre-restoration biomass baseline across 620 hectares.",
+          "occurredOn": "2024-04-15"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-mrv-auditor",
+          "sig": "hmwgIoXbot4TUF7BHpePWxJvhCLxtRE7zwXZZ2fmMFiYje/ZRAZ1Zk9dOACfoURP9WTxfNOiorvqFn4eeKPNDw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148",
+            "digest": {
+              "sha256": "82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/environment/stewardship/v0.1",
+        "predicate": {
+          "nonce": "92508435aad15b5852faff6e115e821f",
+          "recordedAt": "2024-11-22T10:00:00Z",
+          "method": "observed",
+          "category": "planting",
+          "title": "Native Douglas fir and western redcedar planting (180,000 seedlings)",
+          "status": "completed",
+          "by": {
+            "id": "example-forest-steward",
+            "kind": "organization"
+          },
+          "occurredOn": "2024-11-20"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-forest-steward",
+          "sig": "RpFhELIfoXRsqTnWh/aO6lOGAPcVZSzNCd7rPjMXHe8cWa3bLfo/T/vAqD4DKm87RnrNeyQKNdIHOaT7UNnTAQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148",
+            "digest": {
+              "sha256": "82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/environment/audit/v0.1",
+        "predicate": {
+          "nonce": "3529a50ec765889ca5bb80b290477d5f",
+          "recordedAt": "2025-12-05T15:00:00Z",
+          "method": "observed",
+          "category": "verification",
+          "body": {
+            "id": "example-mrv-auditor",
+            "kind": "organization"
+          },
+          "verdict": "verified",
+          "result": "Reasonable assurance verified 12,400 tCO2e net removals for vintage 2025.",
+          "attachments": [
+            {
+              "name": "iso14064-mrv-2025.txt",
+              "mediaType": "text/plain",
+              "sha256": "20c3d07fcb6bfcad20c848d20098e21bab279d173a3f2dcedfe828a7943f518d"
+            }
+          ],
+          "occurredOn": "2025-12-01"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-mrv-auditor",
+          "sig": "jt/5vMh5/EY0GXL83Ijw//1zoYqoJ7xAZGp/xpIddlj9RXvyMchdWrQyirbQIeqStzAqxfV9g82sPs3hryJoAQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148",
+            "digest": {
+              "sha256": "82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/environment/issuance/v0.1",
+        "predicate": {
+          "nonce": "f42aad46e20d87b886e3051f937ebedb",
+          "recordedAt": "2025-12-15T12:00:00Z",
+          "method": "observed",
+          "standard": "Verra VCS",
+          "registry": {
+            "id": "example-carbon-registry",
+            "kind": "organization"
+          },
+          "quantity": 12400,
+          "unit": "tCO2e",
+          "occurredOn": "2025-12-15"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-carbon-registry",
+          "sig": "M7hI17eYySHfq3xnWah2OtoA0rnUd3UwfBJpMJtvbgP+fiLs6HI6G88ftNgEmhe/9AkHy1AaVyP1T88e+DFJCA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148",
+            "digest": {
+              "sha256": "82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/environment/retirement/v0.1",
+        "predicate": {
+          "nonce": "f8be46d188471a72154fb832417d4922",
+          "recordedAt": "2026-02-10T14:00:00Z",
+          "method": "observed",
+          "quantity": 2500,
+          "unit": "tCO2e",
+          "beneficiary": {
+            "id": "example-climate-buyer",
+            "kind": "organization"
+          },
+          "reason": "FY2025 corporate residual emissions neutralization",
+          "certificate": {
+            "scheme": "vcs-retire",
+            "value": "VCS-RET-2026-00912"
+          },
+          "occurredOn": "2026-02-10"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-carbon-registry",
+          "sig": "rY0xw4E0509xVjhO8uq7yUEF0VXtItfvkJ2S8hHedXDtetVQL3XRUyJYG4j8QNjuSu7MdQdFhGl11xNRvglxDQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148",
+            "digest": {
+              "sha256": "82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/environment/reversal/v0.1",
         "predicate": {
-          "nonce": "9808079cc8165e079f7725fec07bd02a",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "a782960fb97ac6f9ea7016cd4e165dcd",
+          "recordedAt": "2026-08-22T10:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-08-18",
           "category": "wildfire",
-          "title": "Lightning fire affected 18 ha of north sector",
-          "severity": "minor",
-          "quantityAffected": 520,
-          "unit": "tCO2e"
+          "title": "Lightning-ignited brush fire across 14-hectare north buffer",
+          "severity": "moderate",
+          "details": "Buffer pool compensated 420 tCO2e loss; core watershed unaffected.",
+          "occurredOn": "2026-08-19"
         }
       },
       "signatures": [
         {
-          "keyid": "example-env-steward",
-          "sig": "kWdCDti83WRabKPZYQqvmcJmoIqrad8C9gibiJe0YuAx8zjRuMBDzbSfVOtV0Ka1rWpUjEZCcxQFrHtzuNNWAg=="
+          "keyid": "example-forest-steward",
+          "sig": "0NJHGVEhSP2itjFBZL6x+1tSKiTi6TYBhkIWaAngdLxh9f6MQdFpP+jUfiF10bxJdf/jt1xgYQGUNpQTPnZrCg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148",
+            "digest": {
+              "sha256": "82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/environment/restriction/v0.1",
+        "predicate": {
+          "nonce": "d6649811bbec7355630d6b6cd4947f4a",
+          "recordedAt": "2024-05-02T09:00:00Z",
+          "method": "observed",
+          "type": "conservation_easement",
+          "status": "recorded",
+          "title": "Perpetual timber-harvest prohibition easement",
+          "instrument": {
+            "scheme": "county-deed",
+            "value": "CE-2024-05192"
+          },
+          "statusCheck": "https://landtrust.example.org/easements/CE-2024-05192",
+          "occurredOn": "2024-05-01"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-carbon-registry",
+          "sig": "HYUWgwLdfu943H4y83bxFUUJPeqLddQ19ON3A4rEUCvDzQA2LTt0LOMXGKdMSdh5OxRNF33bs2+HYpvo7PyRAw=="
         }
       ]
     }

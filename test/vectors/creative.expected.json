@@ -1,14 +1,14 @@
 {
-  "id": "urn:hari:sha256:34d41317830008f3d2d99c22223bdb354d87b7bf9d9a1bd8f55bd731daa80490",
+  "id": "urn:hari:sha256:72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f",
   "vocabulary": "creative",
   "withheld": 0,
   "attachments": [
-    "158d83e4b57c0c890bbd5c8246ecfcaf0d6e92ebae5bbdaf7f3014cca4b039a6"
+    "8cdb533a5934daf6133d79cfe79c21f10b010f09ec21ccab0056c25bca09de6d"
   ],
   "facts": [
     {
       "kind": "core/genesis",
-      "digest": "34d41317830008f3d2d99c22223bdb354d87b7bf9d9a1bd8f55bd731daa80490",
+      "digest": "72502be603395934c7bd2ef3d178676359f65018e7c38b3dc5169c208620a42f",
       "level": 1,
       "signedBy": [
         "example-artist"
@@ -18,7 +18,7 @@
     },
     {
       "kind": "creative/work",
-      "digest": "357b1a5d24523fb7c3857d6177fa9706d108416996b35e8451b73b6c6e76bfac",
+      "digest": "1dd339783c273e8692f1c32f2e8fde8329cdcc07781013e78745542aa56e3646",
       "level": 1,
       "signedBy": [
         "example-artist"
@@ -28,7 +28,7 @@
     },
     {
       "kind": "creative/contributor",
-      "digest": "da52266941f02faa6dc77e580e12a207af5ac3837aa3b451049abe6edaf9410e",
+      "digest": "9b29707d18444a1c2983b101936081f57c16052f879f87c86d816c5e9b6327fd",
       "level": 1,
       "signedBy": [
         "example-artist"
@@ -38,40 +38,60 @@
     },
     {
       "kind": "creative/edition",
-      "digest": "5261c3c5384593bc5d8809fd8c5bcddb022792b8bd1074d906e26fcba651c506",
-      "level": 1,
+      "digest": "46a9aaf05f98fc353e88fcbb44e742a11f37dd7310aac26f590b374b4bb0cd38",
+      "level": 3,
       "signedBy": [
-        "example-artist"
+        "example-print-studio"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "creative/rights",
-      "digest": "bb31918a8b58fcb94d6e07d4f020f479c1226524dfd38331ea24ea65b96fbd8d",
-      "level": 1,
+      "digest": "ce7241030104d7d6db00e9ab2de36c3f010ae985186603e6e6705772c7d9b540",
+      "level": 3,
       "signedBy": [
-        "example-artist"
+        "example-art-publisher"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "creative/release",
+      "digest": "44480963118c12631587b28ec088683f03c0adfe71985de9a97cfe81b14e0ee3",
+      "level": 3,
+      "signedBy": [
+        "example-art-publisher"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "creative/exhibition",
-      "digest": "01d8b8a8346c50fb3c9e1d0323502b4d38c82ef7aa77cc767a848e481eb7cc5b",
-      "level": 1,
+      "digest": "d647d8cc77afee3d99b1c6fe488d86e0f287fa9a41b0428110fa6d4bb4f6700b",
+      "level": 3,
       "signedBy": [
-        "example-artist"
+        "example-museum"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "creative/attribution",
-      "digest": "6f82b6bac1745bdf04da57394d2fb6e7d4b77a0a292a36845b5e12ab553cc62b",
+      "digest": "150bdc28490156482965e77510133cc8d825c103b976ae7d1a731620675a8c1b",
       "level": 3,
       "signedBy": [
-        "example-archive"
+        "example-museum"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "creative/derivative",
+      "digest": "d8f9e31f925926337a2b67866091abcf4d17cb26ceda81b6e1caf53b353028ff",
+      "level": 1,
+      "signedBy": [
+        "example-artist"
       ],
       "isDisputed": false,
       "isRetracted": false
