@@ -4,8 +4,8 @@ One signed record for the whole life of an animal, property, legal case,
 machine, valuable, learner, research study, curriculum, creative work,
 supply-chain batch, civil asset, clinical summary, AI model, environmental
 site, news capture, professional logbook, organization, regulated hardware
-device or estate, in a file any program can read and check. One reader opens
-all nineteen.
+device, estate or law, in a file any program can read and check. One reader
+opens all twenty.
 
 This is a draft. Anything in it may change before v1, so don't rely on a v0.1
 file lasting. It takes its approach to JSON from
@@ -189,6 +189,7 @@ its own version, so one can change without touching the rest.
 | `organization`   | proposal | A company, nonprofit, cooperative, association or HOA               | `formation`, `governance`, `resolution`, `officer`, `audit`, `filing`, `dissolution`                                         |
 | `hardware`       | proposal | A regulated or security-critical hardware device                    | `build`, `attestation`, `firmware`, `seal`, `custody`, `vulnerability`, `decommission`                                       |
 | `estate`         | proposal | An estate, trust, family archive or heirloom collection             | `instrument`, `fiduciary`, `inventory`, `witness`, `probate`, `distribution`, `closure`                                      |
+| `law`            | proposal | A section, act, regulation or local rule                            | `identity`, `version`, `amendment`, `repeal`                                                                                 |
 
 The genesis statement names the record's vocabulary, and the id is the digest
 of that statement, so a record can't change what it is about. Its JSON Schema
@@ -318,6 +319,22 @@ These seven `proposal` vocabularies follow the same conventions:
   asset inventories linked to `property`/`valuable`/`creative` records via
   `core/link`, probate orders and distributions.
 
+### Law
+
+A `law` record is about one law, usually one section, and holds its words over
+time. The words are an attached text file, so a long section fits and the
+signature covers every letter. `version` says which day the words were current
+on, and never that they still are.
+
+Anyone can sign a copy, and that is a level 1 claim: this is what we took from
+the publisher on that day. Only the official `publisher` signing it makes it
+level 3. Name the publisher in `publisher` and its file in `source`, so a
+reader can check the copy against the original. `jurisdiction` is an ISO 3166
+code. Names from other systems, such as Akoma Ntoso (`akn`) or the European
+Legislation Identifier (`eli`), go in `core/identifier`.
+
+A case that relies on a law points at the exact `version` with `core/link`.
+
 ## Trust levels
 
 Levels belong to facts, not to the record. The same record can hold a
@@ -346,13 +363,13 @@ vet". Each reader keeps its own list of keys and roles.
 | `authority`     | Animal: identifiers, identity, welfare, custody, death. Property: all but transfer, encumbrance, occupancy. Machinery: identifiers, inspection, modification, incident, retirement. Valuable: identifiers, encumbrance, loss. Education: identifiers, credential, license |
 | `inspector`     | Property: description, work, inspection, disclosure. Machinery: specification, service, inspection, incident                                                                                                          |
 | `surveyor`      | Property: identifiers, location, description                                                                                                                                                                          |
-| `court`         | Case: identifiers, caption, participant, filing, hearing, outcome                                                                                                                                                     |
+| `court`         | Case: identifiers, caption, participant, filing, hearing, outcome. Law: repeal                                                                                                                                        |
 | `manufacturer`  | Machinery: identifiers, specification, modification. Valuable: identifiers, description, creation, service                                                                                                              |
 | `authenticator` | Valuable: identifiers, description, creation, authentication, condition                                                                                                                                               |
 | `appraiser`     | Valuable: condition, valuation                                                                                                                                                                                        |
 | `institution`   | Education: identifiers, enrollment, coursework, credential, experience, work, honor, standing. Research: identifiers, preregistration, ethics, funding, contributor, artifact, correction. Curriculum: identifiers, overview, outcome, module, material, assessment, alignment, revision, retirement. Creative: exhibition, attribution |
 | `examiner`      | Education: identifiers, assessment, credential, license                                                                                                                                                               |
-| `publisher`     | Research: identifiers, review, publication, correction. Creative: identifiers, release, rights                                                                                                                        |
+| `publisher`     | Research: identifiers, review, publication, correction. Creative: identifiers, release, rights. Law: identifiers, identity, version, amendment, repeal                                                                |
 | `ethics_board`  | Research: ethics                                                                                                                                                                                                      |
 | `accreditor`    | Curriculum: identifiers, accreditation, alignment                                                                                                                                                                     |
 | `certifier`     | Supply: identifiers, certification, origin                                                                                                                                                                            |

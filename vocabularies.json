@@ -427,6 +427,26 @@
         "distribution",
         "closure"
       ]
+    },
+    {
+      "name": "law",
+      "status": "proposal",
+      "summary": "A law: a section, act, regulation or local rule, with its words over time. Shows which wording someone relied on, and that nobody changed it since.",
+      "subjectKinds": [
+        "section",
+        "act",
+        "regulation",
+        "ordinance",
+        "constitution",
+        "treaty",
+        "court_rule"
+      ],
+      "kinds": [
+        "identity",
+        "version",
+        "amendment",
+        "repeal"
+      ]
     }
   ],
   "roles": {
@@ -567,7 +587,8 @@
       "case:case/hearing",
       "case:case/outcome",
       "estate:estate/probate",
-      "estate:estate/closure"
+      "estate:estate/closure",
+      "law:law/repeal"
     ],
     "manufacturer": [
       "machinery:core/identifier",
@@ -652,7 +673,12 @@
       "creative:creative/rights",
       "media:core/identifier",
       "media:media/publication",
-      "media:media/correction"
+      "media:media/correction",
+      "law:core/identifier",
+      "law:law/identity",
+      "law:law/version",
+      "law:law/amendment",
+      "law:law/repeal"
     ],
     "ethics_board": [
       "research:research/ethics"
@@ -725,7 +751,10 @@
     "logbook/signoff": "instructor",
     "logbook/checkride": "examiner",
     "organization/audit": "auditor",
-    "estate/witness": "witness"
+    "estate/witness": "witness",
+    "law/version": "publisher",
+    "law/amendment": "issuer",
+    "law/repeal": "issuer"
   },
   "nonSchemaRules": [
     {
@@ -807,6 +836,10 @@
     {
       "where": "`hardware/build`",
       "rule": "Must state at least one of its own fields."
+    },
+    {
+      "where": "`law/version`",
+      "rule": "Must have `attachments`. The first is the whole wording as plain UTF-8 text."
     }
   ],
   "display": {
@@ -1742,6 +1775,32 @@
       "label": "Estate closure",
       "statusField": "outcome",
       "summaryField": "details"
+    },
+    "law/identity": {
+      "label": "Law",
+      "categoryField": "jurisdiction",
+      "titleField": "citation",
+      "summaryField": "title"
+    },
+    "law/version": {
+      "label": "Wording",
+      "categoryField": "language",
+      "titleField": "asOf",
+      "statusField": "standing",
+      "summaryField": "history"
+    },
+    "law/amendment": {
+      "label": "Change",
+      "categoryField": "category",
+      "titleField": "by",
+      "summaryField": "summary"
+    },
+    "law/repeal": {
+      "label": "No longer applies",
+      "categoryField": "category",
+      "titleField": "by",
+      "statusField": "scope",
+      "summaryField": "summary"
     }
   }
 }

@@ -3,8 +3,8 @@
 One signed record for the whole life of an animal, property, legal case,
 machine, valuable, learner, research study, curriculum, creative work,
 supply-chain batch, civil structure, clinical summary, AI model, environmental
-project, news capture, career logbook, organization, regulated hardware or
-estate. It holds facts, who stands behind each one, and the files that back
+project, news capture, career logbook, organization, regulated
+hardware, estate or law. It holds facts, who stands behind each one, and the files that back
 them up, in a JSON file that people can read and any program can load.
 
 **Status: v0.1, a draft.** Anything may change before v1, including the

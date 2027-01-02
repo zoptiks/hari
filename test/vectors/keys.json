@@ -541,5 +541,24 @@
     "roles": [
       "court"
     ]
+  },
+  "example-legislature": {
+    "publicKey": "BxIOrXLeHpKfdcqaPh9aE/7O/1jo4kbvEZpe0kYAZR8=",
+    "party": "example-legislature",
+    "roles": [
+      "publisher"
+    ]
+  },
+  "example-law-library": {
+    "publicKey": "H0vtxhUlqlSY29pYUl/WorSYSyELwdRik6xY6tjz/es=",
+    "party": "example-law-library",
+    "roles": []
+  },
+  "example-high-court": {
+    "publicKey": "nGps0ATM7lxxDIiC2ezis134VwU+UuTL1JrS25rQ6lg=",
+    "party": "example-high-court",
+    "roles": [
+      "court"
+    ]
   }
 }
