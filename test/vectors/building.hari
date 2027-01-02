@@ -1,0 +1,233 @@
+{
+  "$schema": "https://w3id.org/hari/record/v0.1",
+  "format": "hari",
+  "specVersion": "0.1",
+  "id": "urn:hari:sha256:8c1b425230af300c18cd88059ce3027ae47cba39de255d2f0c72c24dd97b3835",
+  "statements": [
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:genesis",
+            "digest": {
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
+        "predicate": {
+          "nonce": "6bb70a6e57cb6934df3f2973ab9db992",
+          "recordedAt": "2024-02-01T10:00:00Z",
+          "method": "observed",
+          "vocabulary": "property",
+          "subjectKind": "building"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-seller",
+          "sig": "cEVZ+cqSL1mEgSr6HpDu9w6ZlnHrXhO9dWiiLc8vidAe0PtKtY59toEAzKnnfL174nQPXGAD8iR9i5gPZndECw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:8c1b425230af300c18cd88059ce3027ae47cba39de255d2f0c72c24dd97b3835",
+            "digest": {
+              "sha256": "8c1b425230af300c18cd88059ce3027ae47cba39de255d2f0c72c24dd97b3835"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/property/location/v0.1",
+        "predicate": {
+          "nonce": "ac156e207dffbff94dafc95f0f240855",
+          "recordedAt": "2024-02-01T10:05:00Z",
+          "method": "observed",
+          "street": "420 Cedar Avenue",
+          "city": "Portland",
+          "region": "OR",
+          "country": "US"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-surveyor",
+          "sig": "neRq+W+Hdd8IjDo+VzX8dnquCn/ad4ITtB/RKPrUBnnK67IPBUF+lAo64WgZfKdPc0zCqWi0Tb/XbOicjJQDDQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:8c1b425230af300c18cd88059ce3027ae47cba39de255d2f0c72c24dd97b3835",
+            "digest": {
+              "sha256": "8c1b425230af300c18cd88059ce3027ae47cba39de255d2f0c72c24dd97b3835"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/property/description/v0.1",
+        "predicate": {
+          "nonce": "a6d2dd0eb26e2d080a0f84ceac9ad9e9",
+          "recordedAt": "2024-02-05T14:00:00Z",
+          "method": "observed",
+          "use": "mixed",
+          "type": "Three-story brick storefront with two upper flats",
+          "bedrooms": 4,
+          "bathrooms": 2.5,
+          "builtOn": "1928",
+          "summary": "Ground-floor retail bay plus two residential apartments"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-surveyor",
+          "sig": "3E2/ashiAQRSfQ/2tE9iy+/YvcjgZqKb7V7zCghP65miPQxsiYbKVGiBNd3SPFM8LLpQwUREioKiN/dEgVvkBw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:8c1b425230af300c18cd88059ce3027ae47cba39de255d2f0c72c24dd97b3835",
+            "digest": {
+              "sha256": "8c1b425230af300c18cd88059ce3027ae47cba39de255d2f0c72c24dd97b3835"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/property/permit/v0.1",
+        "predicate": {
+          "nonce": "fc985013cd3c2bd23af8fca0288dc30b",
+          "recordedAt": "2024-09-20T11:00:00Z",
+          "method": "observed",
+          "identifier": {
+            "scheme": "us-or-pdx-permit",
+            "value": "BP-2024-8821"
+          },
+          "title": "Rooftop photovoltaic array and seismic parapet bracing",
+          "status": "closed",
+          "attachments": [
+            {
+              "name": "solar-permit-2024.txt",
+              "mediaType": "text/plain",
+              "sha256": "605871918055332b28c524c78ba9712ea08fc70ae1d300fc9c12a0c023b32f76"
+            }
+          ],
+          "occurredOn": "2024-09-18"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-city-building",
+          "sig": "Qh8E+KJ7/asxt9HWvZkNnX+0PQOGQzst4OCXBS+hh2HIxwA/g4mmxIA6/2yeGjnDM2qk3JZZGQTGnlFq8olDDg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:8c1b425230af300c18cd88059ce3027ae47cba39de255d2f0c72c24dd97b3835",
+            "digest": {
+              "sha256": "8c1b425230af300c18cd88059ce3027ae47cba39de255d2f0c72c24dd97b3835"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/property/encumbrance/v0.1",
+        "predicate": {
+          "nonce": "5121d3ffaf02ec28065bbaec3fca3aad",
+          "recordedAt": "2024-10-02T09:00:00Z",
+          "method": "observed",
+          "type": "easement",
+          "status": "recorded",
+          "title": "Shared alley utility and access easement",
+          "instrument": {
+            "scheme": "county-deed-book",
+            "value": "2024-091844"
+          },
+          "occurredOn": "2024-10-01"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-land-registry",
+          "sig": "Ea+1cPXgDgi7Kr5feoy1zZeTmVgGAzUFhP1hPGHwp0Vfb9RYUrLF4hKhuq8LbNQYFjEIONTpyh92I56P3HvVAQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:8c1b425230af300c18cd88059ce3027ae47cba39de255d2f0c72c24dd97b3835",
+            "digest": {
+              "sha256": "8c1b425230af300c18cd88059ce3027ae47cba39de255d2f0c72c24dd97b3835"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/property/transfer/v0.1",
+        "predicate": {
+          "nonce": "ba2929216270309639be5d7a560f662c",
+          "recordedAt": "2025-01-16T16:00:00Z",
+          "method": "observed",
+          "event": "sale",
+          "from": {
+            "id": "example-seller",
+            "kind": "person"
+          },
+          "to": {
+            "id": "example-buyer",
+            "kind": "person"
+          },
+          "instrument": {
+            "scheme": "county-deed-book",
+            "value": "2025-004120"
+          },
+          "occurredOn": "2025-01-15"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-land-registry",
+          "sig": "ZKOiIBLFKPp4cVVXxh6tOKdj1l3rnDo4yZZ3Kh1jUi94VzGzH05IgENIkGrnvKIUBc42N29CXaki0Srv+5W7DA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:8c1b425230af300c18cd88059ce3027ae47cba39de255d2f0c72c24dd97b3835",
+            "digest": {
+              "sha256": "8c1b425230af300c18cd88059ce3027ae47cba39de255d2f0c72c24dd97b3835"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/property/occupancy/v0.1",
+        "predicate": {
+          "nonce": "e3dd81067e05dc29769fb202b91dd51f",
+          "recordedAt": "2025-02-02T09:00:00Z",
+          "method": "observed",
+          "status": "let",
+          "occurredOn": "2025-02-01"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-buyer",
+          "sig": "Uj1aPwiLUsndGFNEEe/SuTgWYha568+bYVOgscb+EvSzeZ0/TnXs4OMUkJgFlnEzZHGrIJxnAsZJS/GgDSK0Cw=="
+        }
+      ]
+    }
+  ]
+}

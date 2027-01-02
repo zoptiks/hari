@@ -1,57 +1,107 @@
 {
-  "id": "urn:hari:sha256:0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a",
+  "id": "urn:hari:sha256:93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d",
   "vocabulary": "curriculum",
   "withheld": 0,
   "attachments": [
-    "096c91a49b7df80c9c95b3692dc37d472bf23adedb45d4ffbdbfe280dc3e95cd"
+    "c8e6c1a4643ebf9e50a6a85864810fc78a2789a683531fdfe4eea9885bb14a0c"
   ],
   "facts": [
     {
       "kind": "core/genesis",
-      "digest": "0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a",
+      "digest": "93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d",
       "level": 1,
       "signedBy": [
-        "example-curriculum-u"
+        "example-curr-uni"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "curriculum/overview",
-      "digest": "4c506574fef1b2e10eab790b9d7e5298de7a10fcc6e4539922df9fa82906983f",
+      "digest": "ed964a7eea048d2eaec5577a45f1f9d04d868ecd030b20d0b98981fdcd0b170b",
       "level": 3,
       "signedBy": [
-        "example-curriculum-u"
+        "example-curr-uni"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "curriculum/outcome",
-      "digest": "20e67f839450b619aae6ebadb543841df54c308d1c225522e7d184595a0ce03f",
+      "digest": "71b1e78a1ab4e2e9d3a07580b2be3c9ae7bed4a05971042abe42cb4dc21f14eb",
       "level": 3,
       "signedBy": [
-        "example-curriculum-u"
+        "example-curr-uni"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "curriculum/module",
+      "digest": "1c7ddad21a6b576ddc30375892aa56048499954f2fa54448fd52e86862fa0763",
+      "level": 3,
+      "signedBy": [
+        "example-curr-uni"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "curriculum/material",
-      "digest": "a6e342a61a68b767204d3fbc9c13e1551b8092371c89ab3a1e9c6e77142b9b24",
+      "digest": "b0a3b1f089b84af34691f32c6ba3d37bfc849347191346484af0674e79b93740",
       "level": 3,
       "signedBy": [
-        "example-curriculum-u"
+        "example-curr-uni"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "curriculum/assessment",
+      "digest": "53fe3ea72bc8ebe946857cb79a496a3e6816553c5b3d9f47a489a70cbad53b49",
+      "level": 3,
+      "signedBy": [
+        "example-curr-uni"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "curriculum/accreditation",
-      "digest": "87186b86ab74e6c7ce074be3952a2f1607900781bbebb11d8d76f5b2273fdf37",
+      "digest": "cf6d6cffedc8bfb9684ce1ad5e2d4175df5c2d82e97b9a6253d24d7186ab0a67",
       "level": 3,
       "signedBy": [
         "example-accreditor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "curriculum/alignment",
+      "digest": "20e70caad60f904a4b32ce0021163df9954fd7f1f13eeefe993b9d5c41399f74",
+      "level": 3,
+      "signedBy": [
+        "example-accreditor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "curriculum/revision",
+      "digest": "37b369dd72eb8b2377a46d74c82c3ad456ab6eb68f70b0fb4d8b1ce1ad4967ca",
+      "level": 3,
+      "signedBy": [
+        "example-curr-uni"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "curriculum/retirement",
+      "digest": "7125e13dedabfa561d2d7d680d545ea8a172bc103c534f9b72573abd8abe0b55",
+      "level": 3,
+      "signedBy": [
+        "example-curr-uni"
       ],
       "isDisputed": false,
       "isRetracted": false

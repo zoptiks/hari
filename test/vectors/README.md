@@ -1,29 +1,33 @@
 # Example files
 
-Twenty-two `.hari` files any reader can check itself against. Everyone and
-everything in them is made up.
+Twenty-five `.hari` files covering **all 20 vocabularies**, **all 165 fact
+kinds (100% coverage)**, and **all five trust levels (0 through 4)**. Everyone
+and everything in them is made up.
 
 | File                  | Shows                                                                                                                                      |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| `clover.hari`         | A cow: an eartag, and a vaccination signed by a vet, with its certificate                                                                  |
+| `clover.hari`         | A cow: an ear tag and a vet-signed vaccination with its certificate                                                                        |
+| `dog.hari`            | A Border Collie: microchip, typo + `core/retraction`, **level 4 Proven** DNA genetic test, parentage, care, welfare, litter, custody, death |
 | `house.hari`          | A house: repairs, an inspection, and a flood answer the inspector disputes                                                                 |
-| `case.hari`           | A case about both: an exhibit's custody, links to the two files above, and one privileged statement left out                               |
-| `machine.hari`        | A CNC mill: maker specification, operating hours, service, and an ISO/IEC 17025 lab calibration with its certificate                       |
-| `ring.hari`           | A sapphire ring: gem-lab grading report, a confidential appraisal, provenance, and a treatment disclosure the gem lab disputes             |
-| `learner.hari`        | A graduate: issuer-bound party & `holderCommitment`, degree, board exam, license, employer-confirmed internship, and one withheld course   |
-| `research.hari`       | A materials study: pre-registration, IRB exemption, CSV dataset, journal publication, and independent lab replication                      |
-| `curriculum.hari`     | A B.S. Civil Engineering curriculum: overview with ISCED code, outcomes, syllabus attachment, and accredited status with `statusCheck`     |
-| `creative.hari`       | A numbered photograph: work details, contributor credit, edition size, rights, museum exhibition, and archive master-file attribution      |
-| `supply.hari`         | A coffee lot: origin, HS-coded specification, ISO/IEC 17025 lab COA, organic certification, and sealed shipment custody                    |
-| `infrastructure.hari` | A highway bridge: stamped design & HL-93 load rating, biennial inspection with report, and renewed DOT operating permit with `statusCheck` |
-| `health.hari`         | A patient summary: clinician-bound party, `holderCommitment` allergy & Tdap vaccine, lab A1c with LOINC code, and one withheld condition   |
-| `ai.hari`             | An AI model: model card, independent red-team evaluation report, disclosure, and EU AI Act conformity with `statusCheck`                   |
-| `environment.hari`    | A reforestation project: site baseline, carbon credit issuance, ISO 14064-3 MRV audit attachment, and wildfire reversal                    |
-| `media.hari`          | A news photo: capture with C2PA summary, independent geolocation verification, publication, and one privileged source withheld             |
-| `logbook.hari`        | A pilot logbook: examiner-bound party, IFR flight entry with `holderCommitment`, and Instrument Proficiency Check                          |
-| `organization.hari`   | A cooperative: formation, board security resolution, and independent SOC 2 Type II unqualified audit report                                |
-| `hardware.hari`       | An HSM: build with CycloneDX HBOM attachment, FIPS 140-3 lab attestation, firmware digest, tamper seal, and VEX vulnerability notice       |
-| `estate.hari`         | An estate: executed will, notarized witness attestation, inventory linked to `house.hari`, and probate Letters Testamentary                |
+| `building.hari`       | A mixed-use building: description, closed solar/seismic permit, easement, recorded sale transfer, and occupancy                            |
+| `case.hari`           | A case about Clover and the house: exhibit custody, links to both files, and one privileged statement withheld                             |
+| `suit.hari`           | A civil contract suit: mediation hearing, settlement stipulation event, and stipulated dismissal outcome                                   |
+| `machine.hari`        | A CNC mill: all 9 `machinery/*` kinds from spec, hours, service, ISO 17025 calibration, safety inspection, retrofit, incident, lien, sale, retirement |
+| `ring.hari`           | A sapphire ring: all 10 `valuable/*` kinds—creation, gem-lab grading, condition, service, provenance, disputed disclosure, lien, confidential appraisal, loss/recovery |
+| `learner.hari`        | A graduate: all 9 `education/*` kinds—issuer-bound party, `holderCommitment`, coursework (+ withheld), degree, FE exam, EIT license, internship, capstone, honor, standing |
+| `research.hari`       | A materials study: all 9 `research/*` kinds—preregistration, IRB exemption, funding, contributor, CSV dataset, journal article, peer review, lab replication, erratum |
+| `curriculum.hari`     | A B.S. Civil Engineering program: all 9 `curriculum/*` kinds—overview (ISCED), outcomes, module, syllabus, capstone assessment, ABET accreditation, alignment, revision, retirement |
+| `creative.hari`       | A numbered photograph: all 8 `creative/*` kinds—work, contributor, edition, rights, portfolio release, museum exhibition, master-file attribution, derivative |
+| `supply.hari`         | A coffee lot: all 8 `supply/*` kinds—origin, HS-coded spec, processing, ISO 17025 COA, organic cert, custody, EUDR disclosure, cleared recall |
+| `infrastructure.hari` | A highway bridge: all 8 `infrastructure/*` kinds—stamped design, commissioning, HL-93 load rating, biennial inspection, maintenance, impact incident, DOT permit, decommissioning |
+| `health.hari`         | A patient summary: all 9 `health/*` kinds—clinician-bound party, conditions (+ withheld), `holderCommitment` allergy & vaccine, meds, ECG, LOINC A1c, encounter, care plan, directive |
+| `ai.hari`             | An AI model: all 8 `ai/*` kinds—model card, lineage, DPO training, red-team eval, copyright disclosure, EU AI Act compliance, security incident, deprecation |
+| `environment.hari`    | A reforestation project: all 8 `environment/*` kinds—site, LiDAR baseline, planting, ISO 14064-3 MRV audit, credit issuance, retirement, wildfire reversal, conservation easement |
+| `media.hari`          | A news photo: all 7 `media/*` kinds—C2PA capture, public + withheld privileged source, geolocation verification, IFCN fact-check, publication, clarification, WORM archive custody |
+| `logbook.hari`        | A pilot logbook: all 7 `logbook/*` kinds—examiner-bound party, profile, IFR flight (`holderCommitment`), sign-off, IPC checkride, currency, incident, verified summary |
+| `organization.hari`   | A cooperative: all 7 `organization/*` kinds—formation, bylaws, board resolution, elected officer, SOC 2 Type II audit, annual good-standing filing, conversion |
+| `hardware.hari`       | An HSM: all 7 `hardware/*` kinds—build with CycloneDX HBOM, FIPS 140-3 attestation, signed firmware, tamper seal, custody, patched CVE VEX, zeroized decommission |
+| `estate.hari`         | An estate: all 7 `estate/*` kinds—executed will, notarized witness, qualified executor, inventory + `core/link` to `house.hari`, probate letters, confidential distribution, closure |
 | `cross-issuer.hari`   | A negative trust test: a trusted `institution` signing a degree claiming a different `issuer` stays at level 1 instead of rising to level 3 |
 | `checkpoint.hari`     | Completeness check: `core/checkpoint`, `codes`, and `statusCheck` on a machinery record so silent omission by a holder is caught           |
 | `key-lifecycle.hari`  | Key lifecycle: a rotated key with a pre-rotation RFC 3161 timestamp stays level 3, while an untimestamped compromised key drops to level 0 |

@@ -2,7 +2,7 @@
   "$schema": "https://w3id.org/hari/record/v0.1",
   "format": "hari",
   "specVersion": "0.1",
-  "id": "urn:hari:sha256:b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149",
+  "id": "urn:hari:sha256:98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844",
   "statements": [
     {
       "statement": {
@@ -17,8 +17,8 @@
         ],
         "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
         "predicate": {
-          "nonce": "6d7c54146165c0ebeeeedeaba743a34f",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "67289a89dd10658d424e9333830573f9",
+          "recordedAt": "2026-01-20T08:00:00Z",
           "method": "observed",
           "vocabulary": "supply",
           "subjectKind": "lot"
@@ -26,8 +26,8 @@
       },
       "signatures": [
         {
-          "keyid": "example-producer",
-          "sig": "8j6VobtLAtwi0PAqc8hB383eBOZUxoHx7JAKkwblQDRZwNMgLIosLfcHlLWzP8an4J1YRV1tPG4H5rs4YSO8DA=="
+          "keyid": "example-coffee-coop",
+          "sig": "Lz5NEMO3uVkuXnV45lkWpMmAStJ45j1xnu58KvSHfGD4XCCRxLyLzgp2me9sVpdJ98o8i9CcDUwmoiqwba8QCg=="
         }
       ]
     },
@@ -36,31 +36,27 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149",
+            "name": "urn:hari:sha256:98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844",
             "digest": {
-              "sha256": "b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149"
+              "sha256": "98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/supply/origin/v0.1",
         "predicate": {
-          "nonce": "242a0e0a7b6534c71a00cdc8aee5407e",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "f0385949a413ec9982079191d0b4ef72",
+          "recordedAt": "2026-01-20T08:05:00Z",
           "method": "observed",
-          "producer": {
-            "id": "example-producer",
-            "kind": "organization"
-          },
           "country": "CO",
-          "region": "Huila",
-          "harvestedOn": "2026-05",
-          "details": "Washed Pink Bourbon arabica, 1850 m elevation."
+          "region": "Huila, Pitalito",
+          "details": "High-altitude smallholder washed Arabica harvest (1,850 m).",
+          "occurredOn": "2026-01-10"
         }
       },
       "signatures": [
         {
-          "keyid": "example-producer",
-          "sig": "RqbF5lkiLMxWhTVz3DEk4zdysC5NCJtKzMjhfjU1xKrnkyvFmbK8mbt/4HDu7/3RqJQ4bfvFfNVlFatGQphlAg=="
+          "keyid": "example-coffee-coop",
+          "sig": "MnMYD5uD0oW5imyZeCp8ZkigkR44YrtEejGscRdWu9algzIC3Ak42rY3L81u8tbQ0D2BYKxIIuQs3LsiJOsiBQ=="
         }
       ]
     },
@@ -69,33 +65,32 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149",
+            "name": "urn:hari:sha256:98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844",
             "digest": {
-              "sha256": "b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149"
+              "sha256": "98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/supply/specification/v0.1",
         "predicate": {
-          "nonce": "dd413de433640408057c3d562c1b73f5",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "01aba5b5f4490c3e7d4588225c438a47",
+          "recordedAt": "2026-01-20T08:10:00Z",
           "method": "observed",
           "category": "agricultural",
-          "name": "Green Arabica Coffee — Lot H-2026-14",
-          "grade": "Excelso EP",
-          "packaging": "35 kg GrainPro-lined jute bags",
+          "name": "Washed Pink Bourbon Green Coffee Lot #2601",
+          "summary": "60 bags x 70 kg GrainPro-lined jute sacks, screen 16+.",
           "codes": [
             {
               "scheme": "hs",
-              "value": "090111"
+              "value": "0901.11"
             }
           ]
         }
       },
       "signatures": [
         {
-          "keyid": "example-producer",
-          "sig": "GkoqHszbQyHko2gGOUF8v8qggGhnBGXVvwu9qHugCM5AecmkrBEiRItkd1OtQ0lOBmO5xwsNLou9fzIErOvcCQ=="
+          "keyid": "example-coffee-coop",
+          "sig": "xN7St8/o5wfPe75fEEgcsc6KgmSOFRMscABWVoDjLZ3UwxiX/198cOuOohp+W1ypyVYcTE05gbAf/StzwS4vDA=="
         }
       ]
     },
@@ -104,38 +99,67 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149",
+            "name": "urn:hari:sha256:98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844",
             "digest": {
-              "sha256": "b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149"
+              "sha256": "98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/supply/processing/v0.1",
+        "predicate": {
+          "nonce": "4e4468dc2d54826554caccb029a808c4",
+          "recordedAt": "2026-01-20T08:15:00Z",
+          "method": "observed",
+          "step": "washing",
+          "title": "36-hour submerged fermentation and raised-bed solar drying",
+          "facility": {
+            "id": "example-coffee-coop",
+            "kind": "organization"
+          },
+          "details": "Dried to 10.8% moisture over 14 days.",
+          "occurredOn": "2026-01-18"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-coffee-coop",
+          "sig": "TJpJMMNZbCj6BH0hZPrNQrumz6VkqgBZBLB/ejSsdarn+Kgass1RDmD3NPeLJttWoSjZCI59JkXyQZh7ifeFBg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844",
+            "digest": {
+              "sha256": "98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/supply/testing/v0.1",
         "predicate": {
-          "nonce": "11809d31a22cd9724d29f41326b5209d",
-          "recordedAt": "2027-01-01T12:00:00Z",
-          "method": "laboratory",
-          "occurredOn": "2026-06-12",
-          "test": "Moisture and mycotoxin screen",
-          "standard": "ISO/IEC 17025",
+          "nonce": "ac9ac770c5cc7f6f1e6b9489d1be642e",
+          "recordedAt": "2026-01-29T14:00:00Z",
+          "method": "observed",
+          "test": "Ochratoxin A & water activity assay",
           "result": "pass",
-          "report": {
-            "scheme": "lab.coa",
-            "value": "COA-7721"
-          },
+          "details": "Ochratoxin A < 0.5 ppb; aw = 0.56.",
           "attachments": [
             {
-              "sha256": "85f38f5fe718e927389a602dba5ce7dcb6877900623ee5de932166a1a83b956e",
+              "name": "lot-coa-2026.txt",
               "mediaType": "text/plain",
-              "name": "coa.txt"
+              "sha256": "4b91fe551db3add5bfffc87bdacf6826aa08be262f854b2f091c23e009fe341e"
             }
-          ]
+          ],
+          "occurredOn": "2026-01-28"
         }
       },
       "signatures": [
         {
-          "keyid": "example-supply-lab",
-          "sig": "XZmoJyVXFJKuZMxWi50qnc5g/oSsASv6CczqyeVZGvvVfTmKFvd/MomssaaDUR942sEY1RfHbyO6nlmxE/9jDg=="
+          "keyid": "example-food-lab",
+          "sig": "XQBLELBisGiY88FUkLGvz47/dZ+92oPThU/Eu0rXnCCGcGf50jlTGamOYqBRKf5R+9KnTaTch6eN0a7X32zZBA=="
         }
       ]
     },
@@ -144,35 +168,31 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149",
+            "name": "urn:hari:sha256:98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844",
             "digest": {
-              "sha256": "b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149"
+              "sha256": "98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/supply/certification/v0.1",
         "predicate": {
-          "nonce": "7b0e77b7c104ff834329be6d8f63f96b",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "c20cdfa02782f665630d9b124c2628a1",
+          "recordedAt": "2026-02-01T11:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-06-15",
+          "scheme": "USDA Organic / EU Organic",
           "body": {
-            "id": "example-certifier",
+            "id": "example-organic-cert",
             "kind": "organization"
           },
-          "scheme": "EU Organic",
           "status": "certified",
-          "certificate": {
-            "scheme": "cert.org",
-            "value": "CO-BIO-2026-991"
-          },
-          "validUntil": "2027-06-15"
+          "details": "Transaction certificate TC-2026-88412.",
+          "occurredOn": "2026-02-01"
         }
       },
       "signatures": [
         {
-          "keyid": "example-certifier",
-          "sig": "A+soOn1QPlzSbsra6+ST/uIftoDER71/JDk5EteWg85IHaFar+N57Bl80cDR9bjKRpHki6P4FqG2ipmPmyAQBg=="
+          "keyid": "example-organic-cert",
+          "sig": "2t1In6oWNQTAGzraNFz5Ph9eXmN674rhjCHocUQ/JqM2ZpvEH0KXCzGgDt7/3Czl0rvOgLiW6RIImYpZpBccBA=="
         }
       ]
     },
@@ -181,35 +201,90 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149",
+            "name": "urn:hari:sha256:98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844",
             "digest": {
-              "sha256": "b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149"
+              "sha256": "98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/supply/custody/v0.1",
         "predicate": {
-          "nonce": "4ffd2123c421e9e929e3348f7497378b",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "19b86e1c5943d2ceeca171254ab307d6",
+          "recordedAt": "2026-02-10T16:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-07-02",
           "event": "shipped",
-          "from": {
-            "id": "example-producer",
-            "kind": "organization"
-          },
-          "to": {
-            "id": "party-roaster-1",
-            "kind": "organization"
-          },
-          "location": "Cartagena, CO",
-          "seal": "SEAL-884210"
+          "location": "Port of Buenaventura — Container MSCU-481920",
+          "occurredOn": "2026-02-10"
         }
       },
       "signatures": [
         {
-          "keyid": "example-producer",
-          "sig": "J7qGMrrwyY9TmZiTvuTmDOLNQUW4z/m3Z5FmYNvmfF/rfnwarpD02748kmy2v8UqoI2gvPTAP7hsQTd8RCcUDg=="
+          "keyid": "example-coffee-coop",
+          "sig": "GXDCqTSnrtuB/ro8Q2FIX2gotiFItWj4MXq0vvR6qxdKj8y+nOhqY7G+47+wbGrj8yUvb7TVzg63A6EboVShCg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844",
+            "digest": {
+              "sha256": "98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/supply/disclosure/v0.1",
+        "predicate": {
+          "nonce": "f535c22a692dcf40ece2714d8afabde2",
+          "recordedAt": "2026-02-05T10:00:00Z",
+          "method": "observed",
+          "subject": "deforestation_free",
+          "answer": "yes",
+          "details": "Polygon coordinates verified deforestation-free post-2020 under EUDR.",
+          "occurredOn": "2026-02-05"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-coffee-coop",
+          "sig": "YhKETbUMsTrOwKYy1YSsx/5lPLH54/hIb5YdR1wIva98o4pEVsisyHGlyO/LXcitl59z6bcjjuL24aWpGgOlAg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844",
+            "digest": {
+              "sha256": "98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/supply/recall/v0.1",
+        "predicate": {
+          "nonce": "8c783b9d2e13f6c62c3892104f317e6f",
+          "recordedAt": "2026-03-05T09:00:00Z",
+          "method": "observed",
+          "status": "cleared",
+          "severity": "voluntary",
+          "reason": "Hold placed on 2 pallet units due to outer container moisture; inspected and cleared.",
+          "notice": {
+            "scheme": "fda-recall",
+            "value": "ADV-2026-0042"
+          },
+          "statusCheck": "https://foodsafety.example.org/notices/ADV-2026-0042",
+          "details": "Inner GrainPro liners intact; moisture re-test passed.",
+          "occurredOn": "2026-03-04"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-food-authority",
+          "sig": "ghwmJg9v7GK6LDvlm+MQ3Js0NTXZO3SXOePDq/5hnvK4Us0+pOZBl0QceUPjaaTDt/9/fw8VGXmzhT6LNEa7BA=="
         }
       ]
     }

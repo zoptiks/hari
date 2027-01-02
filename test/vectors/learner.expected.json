@@ -1,88 +1,128 @@
 {
-  "id": "urn:hari:sha256:ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0",
+  "id": "urn:hari:sha256:63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e",
   "vocabulary": "education",
   "withheld": 1,
   "attachments": [
-    "830371d1fb0bdeadea75190d1b4966c9f17f05b3830691d1c77944cb7e932e16"
+    "1b2348c3c39eb84ac4b508dd385a352e56b717c4f24384f67e40ca88bc55348b"
   ],
   "facts": [
     {
       "kind": "core/genesis",
-      "digest": "ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0",
+      "digest": "63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e",
       "level": 1,
       "signedBy": [
-        "example-learner"
+        "example-grad-learner"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "core/party",
-      "digest": "b0d50b523673851e28b2f6cbddc3332b5119ae27fcb4ef2fc9be0a654fece2fb",
+      "digest": "f5c544512b6d09477fa308b42ab9b697dbb44698e23d495e8c7122181b392cd6",
       "level": 2,
       "signedBy": [
-        "example-learner",
-        "example-university"
+        "example-grad-learner",
+        "example-state-uni"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "education/enrollment",
-      "digest": "8afaa41b7f9b41b9e2a6a3667b8e0a4da44352e0d67cbfeaffd23a30c966c0f4",
+      "digest": "57ab56f2f4b1cfc9cac360713185f2ae1e5cb6569d6756c0c8f92a66125a33ee",
       "level": 3,
       "signedBy": [
-        "example-university"
+        "example-state-uni"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "education/coursework",
+      "digest": "46d2ce18cfeeee044889e14a3d835b1f3b449c0f3200c935aa92b3087597d8c9",
+      "level": 3,
+      "signedBy": [
+        "example-state-uni"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "education/credential",
-      "digest": "4004b3a120d008e73d465a9c2d02c621d6ad41dedc8c52c27897b24641374be4",
+      "digest": "93508b99bfdb869eb40bd3257f839be941c49dc4d182da512ecfba0857ea5d15",
       "level": 3,
       "signedBy": [
-        "example-university"
+        "example-state-uni"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "education/assessment",
-      "digest": "34e2989d37e9f4e5c93d25718a5e21fe6dd571c4932cade809b6169161f36f11",
+      "digest": "d24f1de2badb024cc8ab0f88b2a93ce77c2262c3c6c2210e2d7f937400849b5c",
       "level": 3,
       "signedBy": [
-        "example-board"
+        "example-exam-board"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "education/license",
-      "digest": "4c01693027d38efdf2a1eb0cf3c18b2752ef0a369e373140ed096dc1307cae03",
+      "digest": "ff978609026fea1506ccb3f68ccf3fea23b8613286302ab2112d85c07dbc5ac2",
       "level": 3,
       "signedBy": [
-        "example-board"
+        "example-exam-board"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "education/experience",
-      "digest": "194d72a603525c3b40b78f2335e9f7d1fc13191ba6dc7156250b7bc81b375fd1",
+      "digest": "fe59410e1f1e9c1349cdaf0ce9ad9d3899823f9059aa42bc386553dc7acccbcc",
       "level": 2,
       "signedBy": [
-        "example-learner"
+        "example-grad-learner"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "core/endorsement",
-      "digest": "75509392eeb1423611dbc5a97cec357276d52f5ef70be7ac6c99c83f6eba6671",
+      "digest": "62dd03f10da01494f8009d301081972b10f74b8be0e54f076bfc823449dc4a5d",
       "level": 1,
       "signedBy": [
-        "example-employer"
+        "example-eng-firm"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "education/work",
+      "digest": "74686d52d297078a71e2e29906c483e2cf9e7ea5c60544d3852d9a5a067718e5",
+      "level": 3,
+      "signedBy": [
+        "example-state-uni"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "education/honor",
+      "digest": "ec08978626ea52b6b68e4abc353209b849adc61a597c1df6472d665340b9a298",
+      "level": 3,
+      "signedBy": [
+        "example-state-uni"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "education/standing",
+      "digest": "a534663ea5b5dd4a61a92b9919bf63a72ff337026f0b89fa8324fe7880cd4505",
+      "level": 3,
+      "signedBy": [
+        "example-state-uni"
       ],
       "isDisputed": false,
       "isRetracted": false

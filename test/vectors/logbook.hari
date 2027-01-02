@@ -2,7 +2,7 @@
   "$schema": "https://w3id.org/hari/record/v0.1",
   "format": "hari",
   "specVersion": "0.1",
-  "id": "urn:hari:sha256:d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25",
+  "id": "urn:hari:sha256:eb1595e977d96c76d645b9bed59dff3acbcfeae38b0160c6e273d77c91b156ad",
   "statements": [
     {
       "statement": {
@@ -17,8 +17,8 @@
         ],
         "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
         "predicate": {
-          "nonce": "fafbb03f16bb4e3b65ff027103fde9a4",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "c23164f664f47b407fd13445106452b6",
+          "recordedAt": "2025-06-01T08:00:00Z",
           "method": "observed",
           "vocabulary": "logbook",
           "subjectKind": "pilot"
@@ -27,7 +27,7 @@
       "signatures": [
         {
           "keyid": "example-pilot",
-          "sig": "7Ye7qRcGY8EcqVPDkCLltGRIEwayqF1newnWXZ+s4SsyijSJG6Pe2PvSJnMFNvkXlxctFsPTG3LgMyndEFj9CQ=="
+          "sig": "KYTnoD5aIVI639CQ7VyoHMwu3G3NJdYxdbHNJDBbUJ8p3gPZzil9Nuw9AaYISIfs0W/fDZypba6P8K3L5l0pBw=="
         }
       ]
     },
@@ -36,33 +36,33 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25",
+            "name": "urn:hari:sha256:eb1595e977d96c76d645b9bed59dff3acbcfeae38b0160c6e273d77c91b156ad",
             "digest": {
-              "sha256": "d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25"
+              "sha256": "eb1595e977d96c76d645b9bed59dff3acbcfeae38b0160c6e273d77c91b156ad"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/core/party/v0.1",
         "predicate": {
-          "nonce": "747fca6975be9ab9ab4a6f42d48aff76",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "f854ac54e820300d98a3c49214649795",
+          "recordedAt": "2025-06-01T08:05:00Z",
           "method": "observed",
           "party": {
-            "id": "pilot-1",
+            "id": "example-pilot",
             "kind": "person"
           },
-          "name": "Jordan Example",
+          "name": "Sam Example",
           "capacity": "pilot"
         }
       },
       "signatures": [
         {
           "keyid": "example-pilot",
-          "sig": "VZRVMMaFcp+W7HiCrd94aGsjBq5Rss5K0GxmfQnvgLZN4y6G/jgOmV0lSAs15C8dx5ymOC7Jpp5ecJc2gprLCg=="
+          "sig": "fPq1xbpZI3ijxV/sOAlSGkWL+4PvMU8El3lPLRodITn1cElWZUuPSIfXK4NSht6DQXACs9XRGCYT1UIimrpCDw=="
         },
         {
-          "keyid": "example-chief-pilot",
-          "sig": "oFF76fJr/3o3TwfmpVYmdUivL9muZYJoADjFTPtVtQgmS53D8ju63a2d3jFE0o0bTXNnMf157+Ya8/cU0UKSDA=="
+          "keyid": "example-dpe",
+          "sig": "bAUgsC4YHzbs24OvX3+7HT29kYfFyQzBkBuGoG5Ds7+YZ7fzQlQdYVjXtPJNBD72/j1uXe/gD0wCIoD7y2oMCA=="
         }
       ]
     },
@@ -71,26 +71,26 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25",
+            "name": "urn:hari:sha256:eb1595e977d96c76d645b9bed59dff3acbcfeae38b0160c6e273d77c91b156ad",
             "digest": {
-              "sha256": "d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25"
+              "sha256": "eb1595e977d96c76d645b9bed59dff3acbcfeae38b0160c6e273d77c91b156ad"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/logbook/profile/v0.1",
         "predicate": {
-          "nonce": "142e5a8bdddf40b1d881047230ae2f15",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "0be84ef1c40947c03bd46a830b1d8f65",
+          "recordedAt": "2025-06-01T08:10:00Z",
           "method": "observed",
-          "profession": "Commercial Pilot",
           "category": "aviation",
-          "summary": "ASEL / AMEL / Instrument"
+          "profession": "Commercial Multi-Engine Instrument Pilot",
+          "summary": "Part 91/135 turbine and piston logbook."
         }
       },
       "signatures": [
         {
           "keyid": "example-pilot",
-          "sig": "U0oU0ERW439AVb/nhkcMpqHehBNiOP4KTagAc5CK8Awe8Zw0BoB1CsEsxMMJSdcAst6uAo26gOHI/2jpEwnWBQ=="
+          "sig": "EIAH3RcTBnmgGgvY7o4izCrBI3eQBTjBFHFsbvC9u9Fmx58Yw7k2pX7cRPObZOhNqz5a96OV+rUJ/8Giz/JgDA=="
         }
       ]
     },
@@ -99,40 +99,31 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25",
+            "name": "urn:hari:sha256:eb1595e977d96c76d645b9bed59dff3acbcfeae38b0160c6e273d77c91b156ad",
             "digest": {
-              "sha256": "d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25"
+              "sha256": "eb1595e977d96c76d645b9bed59dff3acbcfeae38b0160c6e273d77c91b156ad"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/logbook/entry/v0.1",
         "predicate": {
-          "nonce": "cd62e447f8d3c20da7fc23652be81a2a",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "8f9c151479ce05d4dad45cc1076b364f",
+          "recordedAt": "2026-01-12T20:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-11-04",
           "category": "flight",
-          "title": "KORD to KMSN IFR cross-country",
-          "craftIdentifier": {
-            "scheme": "icao.reg",
-            "value": "N402EX"
-          },
-          "role": "PIC",
+          "title": "KPDX to KSEA — Actual IMC ILS RWY 16R",
           "hours": 1.8,
-          "distance": 109,
-          "distanceUnit": "nmi",
-          "locationFrom": "KORD",
-          "locationTo": "KMSN",
           "holderCommitment": {
             "alg": "sha256",
-            "value": "8441923f5ae7bc9e2a2b15fb3b975c6028d822e2d263edb185423d2f3f47c9e4"
-          }
+            "value": "cb78c826a28f8f68a8530600cefeeb1eb3cbaa5115a9e3a4fb9b277eb62a9793"
+          },
+          "occurredOn": "2026-01-12"
         }
       },
       "signatures": [
         {
           "keyid": "example-pilot",
-          "sig": "ZKzdTTRCxHB6S73JKIR99joOPw36ddt6IJsJyI7XGEI9K6GEpaQXPSWDciP3hWdPiXvN4WB28tLVWgMzNUAXCg=="
+          "sig": "50gBQl+eCY52n/S7PKEzNU2m7wTQQofSE3aviSduU6vwcfgHaUr1YajT9A0HG48Fl1Iw44JaiMDW+1JT6Vw0DA=="
         }
       ]
     },
@@ -141,32 +132,159 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25",
+            "name": "urn:hari:sha256:eb1595e977d96c76d645b9bed59dff3acbcfeae38b0160c6e273d77c91b156ad",
             "digest": {
-              "sha256": "d7332a9e08f0515f649a5639ea1005254c4de699b8e9a72256305b978ebf6b25"
+              "sha256": "eb1595e977d96c76d645b9bed59dff3acbcfeae38b0160c6e273d77c91b156ad"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/logbook/signoff/v0.1",
+        "predicate": {
+          "nonce": "7b462ab7f063d6cf75c8a9bdf88c1716",
+          "recordedAt": "2025-11-08T18:00:00Z",
+          "method": "observed",
+          "category": "instrument",
+          "title": "High-altitude pressurized aircraft endorsement (14 CFR 61.31(g))",
+          "instructor": {
+            "id": "example-cfi",
+            "kind": "person"
+          },
+          "holderCommitment": {
+            "alg": "sha256",
+            "value": "cb78c826a28f8f68a8530600cefeeb1eb3cbaa5115a9e3a4fb9b277eb62a9793"
+          },
+          "occurredOn": "2025-11-08"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-cfi",
+          "sig": "0ISNQ161KzLYyYIILP74oyB40sEOkVHPwzkUgv0pp0NkqubLpThSS4H5ufkR0ZqqWDnZlnaODaVyvaC3xZsFBw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:eb1595e977d96c76d645b9bed59dff3acbcfeae38b0160c6e273d77c91b156ad",
+            "digest": {
+              "sha256": "eb1595e977d96c76d645b9bed59dff3acbcfeae38b0160c6e273d77c91b156ad"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/logbook/checkride/v0.1",
         "predicate": {
-          "nonce": "8c0001184a7067ca16d5f3febfeba445",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "7c96dd6b15e68378a59812b088d12a25",
+          "recordedAt": "2026-02-05T17:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-11-12",
           "category": "proficiency_check",
-          "title": "Instrument Proficiency Check",
+          "title": "Instrument Proficiency Check (IPC)",
           "examiner": {
-            "id": "example-chief-pilot",
+            "id": "example-dpe",
             "kind": "person"
           },
           "outcome": "pass",
-          "validUntil": "2027-05-12"
+          "occurredOn": "2026-02-05"
         }
       },
       "signatures": [
         {
-          "keyid": "example-chief-pilot",
-          "sig": "XEQti/p6nRHkuCNspLpwEWP8qsJPluUbKArtFN8ytq5cgGLQdeWyLco9BQBDDYC52URKJ4Usbq0q830EP5L9BA=="
+          "keyid": "example-dpe",
+          "sig": "B15za0Q1vI90JWitXF9KoI0DJPGFdfCU9l/s6SMuAjQdbFNZjykfU1svA5OFvPQDRhLkcEzvsMwUC2BvwcgLCw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:eb1595e977d96c76d645b9bed59dff3acbcfeae38b0160c6e273d77c91b156ad",
+            "digest": {
+              "sha256": "eb1595e977d96c76d645b9bed59dff3acbcfeae38b0160c6e273d77c91b156ad"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/logbook/currency/v0.1",
+        "predicate": {
+          "nonce": "db3c5a71987b6d99a1ce75e003896dd9",
+          "recordedAt": "2026-02-05T17:10:00Z",
+          "method": "observed",
+          "category": "instrument",
+          "title": "6-month IFR approach & holding currency (14 CFR 61.57(c))",
+          "status": "current",
+          "validUntil": "2026-08-05",
+          "occurredOn": "2026-02-05"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-dpe",
+          "sig": "9Qxfg+NaemCiuK69Fn2HLzpHC8xHT5dn1xAAY2WKpVBgTxTPusaxCSVvJzqVm/iIuDi8nIS9CIQUSJ2I1xBfCw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:eb1595e977d96c76d645b9bed59dff3acbcfeae38b0160c6e273d77c91b156ad",
+            "digest": {
+              "sha256": "eb1595e977d96c76d645b9bed59dff3acbcfeae38b0160c6e273d77c91b156ad"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/logbook/incident/v0.1",
+        "predicate": {
+          "nonce": "0f6bcf8defa68630be2b0486c8c136ca",
+          "recordedAt": "2026-03-11T19:00:00Z",
+          "method": "observed",
+          "category": "mechanical",
+          "title": "Alternator offline warning in climb — precautionary return to KPDX",
+          "severity": "minor",
+          "details": "Landed uneventfully on battery; voltage regulator replaced by A&P.",
+          "occurredOn": "2026-03-11"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-pilot",
+          "sig": "OfQMgb6kcbl9XFEaemPYXSCqaNn9Hxq68uNLIPzWNcMYyh9avOd7+K/87ECwFgsoCazf3kYZDofxLdTbMIXZAg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:eb1595e977d96c76d645b9bed59dff3acbcfeae38b0160c6e273d77c91b156ad",
+            "digest": {
+              "sha256": "eb1595e977d96c76d645b9bed59dff3acbcfeae38b0160c6e273d77c91b156ad"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/logbook/summary/v0.1",
+        "predicate": {
+          "nonce": "c3851780c511527d119411f0f63a5f85",
+          "recordedAt": "2026-04-01T10:00:00Z",
+          "method": "observed",
+          "period": "2025-Q1 through 2026-Q1",
+          "totalHours": 1420.5,
+          "verifier": {
+            "id": "example-cfi",
+            "kind": "person"
+          },
+          "breakdown": "PIC: 1,180.0 | Multi-Engine: 340.5 | Actual IMC: 165.0 | Night: 210.0"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-cfi",
+          "sig": "3YpdcaYBndQFX0o7Dfw/udmJVj8Co1y5PqlF/+tlgdJHat/a0DyjVFuTSt/lzK5cXtBCask7l/3B01RtgnPkDQ=="
         }
       ]
     }

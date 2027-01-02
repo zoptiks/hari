@@ -2,7 +2,7 @@
   "$schema": "https://w3id.org/hari/record/v0.1",
   "format": "hari",
   "specVersion": "0.1",
-  "id": "urn:hari:sha256:ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0",
+  "id": "urn:hari:sha256:63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e",
   "statements": [
     {
       "statement": {
@@ -17,8 +17,8 @@
         ],
         "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
         "predicate": {
-          "nonce": "7053fcc9ed2c5937e8dc636382a9a169",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "c2167494927ec075e7089e18a69f2fca",
+          "recordedAt": "2022-09-01T09:00:00Z",
           "method": "observed",
           "vocabulary": "education",
           "subjectKind": "learner"
@@ -26,8 +26,8 @@
       },
       "signatures": [
         {
-          "keyid": "example-learner",
-          "sig": "tiXJv4ptqYP/zh9ghYHihKD3r7YOIo+5Fc/1/5xEnxVQemHtj65sntjI9OxeOPyK4gBv5f75ARj7SVDAyGCZCQ=="
+          "keyid": "example-grad-learner",
+          "sig": "VlRH08QH7a7sIk7kibxwFmVclmI8FismYH6+vth8zh+6z7ZyWHy9QWH2DXIz/WpiZ4PEzczNI4tYIaPyykpZAg=="
         }
       ]
     },
@@ -36,19 +36,19 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0",
+            "name": "urn:hari:sha256:63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e",
             "digest": {
-              "sha256": "ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0"
+              "sha256": "63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/core/party/v0.1",
         "predicate": {
-          "nonce": "17ae388bef719c4123918ab5316ddabb",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "43f61a0a3c6ce4aef1c1679fea46c2a3",
+          "recordedAt": "2022-09-01T09:05:00Z",
           "method": "observed",
           "party": {
-            "id": "learner-1",
+            "id": "example-grad-learner",
             "kind": "person"
           },
           "name": "Alex Example",
@@ -57,12 +57,12 @@
       },
       "signatures": [
         {
-          "keyid": "example-learner",
-          "sig": "vnsmLMAqFflexBLSh1oANpM7kCRW2vKOdJWHeY7urfVV/4xOo7OfEWaC76IEHdj6o68OsoW09Tl0c6uDR4/SBQ=="
+          "keyid": "example-grad-learner",
+          "sig": "s+b/8q0BqjArmghKasREHG57R5jVougICrvBw6VVvjRbFOfg7DXBMYz9xRSnqoufaqQ2kGyWAaJ6BazW+UR4Ag=="
         },
         {
-          "keyid": "example-university",
-          "sig": "noNv9uFh1nvJSTVLCrK4GNClNoFT9u9HuQfwtrxBl9II+DULgHbRUjqCQapjJMzXbBuzDWh2RlIlLB7Y1PDiBg=="
+          "keyid": "example-state-uni",
+          "sig": "SkJozvAVKe++L5UwHMjcrp1y9Ac1EH74lNbOAlv3b3AM79sXrZfLDkqqIOfAJLilx4NsKvkikNFjEa44LwPBCg=="
         }
       ]
     },
@@ -71,33 +71,31 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0",
+            "name": "urn:hari:sha256:63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e",
             "digest": {
-              "sha256": "ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0"
+              "sha256": "63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/education/enrollment/v0.1",
         "predicate": {
-          "nonce": "8e0996945a9606dd9593a4128ede6adc",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "713cab97aa83a927a5827cdb217cd82e",
+          "recordedAt": "2026-05-20T10:00:00Z",
           "method": "observed",
           "institution": {
-            "id": "example-university",
+            "id": "example-state-uni",
             "kind": "organization"
           },
           "program": "Bachelor of Science in Civil Engineering",
-          "field": "Civil Engineering",
           "level": "bachelor",
           "event": "graduated",
-          "startedOn": "2021-09",
-          "endedOn": "2025-05"
+          "occurredOn": "2026-05-15"
         }
       },
       "signatures": [
         {
-          "keyid": "example-university",
-          "sig": "Kbf1ZKJ8Y+jpyLE1+WxikBqe4vZDXjXjs/35KymqvGf8AslnizbUGbphHPwSzQAZvAe2K8xy8TEewZx44igfDA=="
+          "keyid": "example-state-uni",
+          "sig": "HCLArMqANpk39KEpfqmw7y6zwjTH1clbO5enNYsP/1yp+bYkGmrb/w4949+G1XGmwv5mKvyzZED3D6NAR1O7Bw=="
         }
       ]
     },
@@ -106,49 +104,84 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0",
+            "name": "urn:hari:sha256:63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e",
             "digest": {
-              "sha256": "ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0"
+              "sha256": "63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/education/coursework/v0.1",
+        "predicate": {
+          "nonce": "a3ec14b84769a00987eec20fbe2f3cbd",
+          "recordedAt": "2025-12-20T10:00:00Z",
+          "method": "observed",
+          "institution": {
+            "id": "example-state-uni",
+            "kind": "organization"
+          },
+          "code": "CE-410",
+          "title": "Structural Steel Design",
+          "term": "Fall 2025",
+          "status": "completed",
+          "grade": "A",
+          "credits": 4,
+          "creditSystem": "US semester"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-state-uni",
+          "sig": "HhPIyxx//AvEaSuvybdq9JRUxDCYPY1pnvO2lyq2rW+VSidouvNTEysHij+2aR3YV96jWjuki+y0oSdwq75gAQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e",
+            "digest": {
+              "sha256": "63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/education/credential/v0.1",
         "predicate": {
-          "nonce": "6c401160ab2a7671b922b60f78a26942",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "b3c04c84b11c2a62645128ce35a5b942",
+          "recordedAt": "2026-05-20T10:10:00Z",
           "method": "observed",
-          "occurredOn": "2025-05-18",
-          "issuer": {
-            "id": "example-university",
-            "kind": "organization"
-          },
           "category": "degree",
           "title": "Bachelor of Science in Civil Engineering",
-          "field": "Civil Engineering",
-          "level": "bachelor",
-          "honors": "Cum Laude",
-          "identifier": {
-            "scheme": "eu.diploma",
-            "value": "EU-2025-0419",
-            "issuer": "Example University"
+          "issuer": {
+            "id": "example-state-uni",
+            "kind": "organization"
           },
+          "honors": "Cum Laude",
           "holderCommitment": {
             "alg": "sha256",
-            "value": "63ce986d59a2c9c949769654decb9783971f3d06dfcf882be4f20fa0d17cfa35"
+            "value": "1186e0def5cae73986500729e9c0df833c438a8db6f1b8489ee202778d022ff1"
           },
+          "codes": [
+            {
+              "scheme": "isced",
+              "value": "6"
+            }
+          ],
           "attachments": [
             {
-              "sha256": "830371d1fb0bdeadea75190d1b4966c9f17f05b3830691d1c77944cb7e932e16",
+              "name": "bs-civil-diploma.txt",
               "mediaType": "text/plain",
-              "name": "diploma.txt"
+              "sha256": "1b2348c3c39eb84ac4b508dd385a352e56b717c4f24384f67e40ca88bc55348b"
             }
-          ]
+          ],
+          "occurredOn": "2026-05-15"
         }
       },
       "signatures": [
         {
-          "keyid": "example-university",
-          "sig": "LxSWqktbsPezFVZaRJ4rDr69DXn+2hs8xH8O/T2wdMMZdZqrsyGemNw7vqcKxASDTM12PoufVrOeTOCyJv+tAw=="
+          "keyid": "example-state-uni",
+          "sig": "p+EYyntBlBQ9Rbj7VrilG2yly4Gv2batkD80Etjpi4YPMddDw+PBy+vqeX0uVxY6UQpUH1H7c1OeydYPCuroDA=="
         }
       ]
     },
@@ -157,34 +190,30 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0",
+            "name": "urn:hari:sha256:63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e",
             "digest": {
-              "sha256": "ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0"
+              "sha256": "63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/education/assessment/v0.1",
         "predicate": {
-          "nonce": "afe893395cc69256365262cb6b04b8d5",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "8ce789e069ca0d4a8234711ea701bd4e",
+          "recordedAt": "2026-06-18T12:00:00Z",
           "method": "observed",
-          "occurredOn": "2025-07-10",
+          "title": "Fundamentals of Engineering (FE Civil) Exam",
           "body": {
-            "id": "example-board",
+            "id": "example-exam-board",
             "kind": "organization"
           },
-          "title": "Fundamentals of Engineering Exam",
           "outcome": "pass",
-          "identifier": {
-            "scheme": "board.exam",
-            "value": "FE-2025-8831"
-          }
+          "occurredOn": "2026-06-10"
         }
       },
       "signatures": [
         {
-          "keyid": "example-board",
-          "sig": "+hdEa2e+gqAGwZsDRpxp/cFdOTiEqmPx8A17Z+DENn7OnwIpipu2EcP9YzbtoVzFi3tYlW+yX4sN9Su+mvHCBg=="
+          "keyid": "example-exam-board",
+          "sig": "KYN4U+jUff4YedPIPuo0EHhZWAMcEMrg2rZQpBrNjimAG+eiI8PF4t4jZy3ieIHRabQ5W5GSPcaEAX8pN6TNDw=="
         }
       ]
     },
@@ -193,40 +222,40 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0",
+            "name": "urn:hari:sha256:63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e",
             "digest": {
-              "sha256": "ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0"
+              "sha256": "63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/education/license/v0.1",
         "predicate": {
-          "nonce": "530fff693b3f04db63bb8567e4477d75",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "d654204e435880e22e0a8e7fb5677acd",
+          "recordedAt": "2026-07-02T09:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-10-01",
+          "identifier": {
+            "scheme": "us-or-osbeels",
+            "value": "EIT-99214"
+          },
+          "title": "Engineer-in-Training (EIT) Certification",
           "issuer": {
-            "id": "example-board",
+            "id": "example-exam-board",
             "kind": "organization"
           },
-          "title": "Engineer in Training",
-          "jurisdiction": "US-IL",
           "status": "granted",
-          "identifier": {
-            "scheme": "us.il.eit",
-            "value": "EIT-004921"
-          },
-          "validUntil": "2030-10-01",
+          "jurisdiction": "US-OR",
           "holderCommitment": {
             "alg": "sha256",
-            "value": "63ce986d59a2c9c949769654decb9783971f3d06dfcf882be4f20fa0d17cfa35"
-          }
+            "value": "1186e0def5cae73986500729e9c0df833c438a8db6f1b8489ee202778d022ff1"
+          },
+          "statusCheck": "https://board.example.org/license/EIT-99214",
+          "occurredOn": "2026-07-01"
         }
       },
       "signatures": [
         {
-          "keyid": "example-board",
-          "sig": "rADLMbjiwjKQvuDz8ncmHpGcuwmopLpA/5gtH9Z/0UY2aNV1dk+FyGFIP+WR90Ci4k3kEjR9/S8+XzseNMwaAw=="
+          "keyid": "example-exam-board",
+          "sig": "/eAKjinsvkX9j4PQIICour5Cywu8ezLEbZiooWsgc1o+q1350LRrcRMkP8pfYsDRZKqGx2Bfq8mRpvCGeUiCAA=="
         }
       ]
     },
@@ -235,32 +264,31 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0",
+            "name": "urn:hari:sha256:63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e",
             "digest": {
-              "sha256": "ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0"
+              "sha256": "63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/education/experience/v0.1",
         "predicate": {
-          "nonce": "a25a84ee23449a244dbb02dd3fca8140",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "783c8e8ffe5879dc554c20877ff3b89a",
+          "recordedAt": "2025-08-25T16:00:00Z",
           "method": "observed",
+          "category": "internship",
           "host": {
-            "id": "example-employer",
+            "id": "example-eng-firm",
             "kind": "organization"
           },
-          "category": "internship",
-          "title": "Structural design intern",
-          "hours": 640,
-          "startedOn": "2024-05",
-          "endedOn": "2024-08"
+          "title": "Bridge Inspection Summer Intern",
+          "hours": 480,
+          "occurredOn": "2025-08-22"
         }
       },
       "signatures": [
         {
-          "keyid": "example-learner",
-          "sig": "wwv5gL+UBxJBXE/NheCj0UZ/U4i1SrzKqAszaXg22Lmm+qqBfs884oKqF0Gc+itsQQ9olh68QMiVah++hZ3eDA=="
+          "keyid": "example-grad-learner",
+          "sig": "/tFCBE7w/N18db1gcW+n9nGcYsn/mkuE1H3Gi54bCgPF7gxsqN2bNMf5Mm1MBR0JfQSNyqo0m6C94S2sHjLUDg=="
         }
       ]
     },
@@ -269,30 +297,134 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0",
+            "name": "urn:hari:sha256:63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e",
             "digest": {
-              "sha256": "ce48e08ccb1af2850e22100845f569c028a99fb637129d20b4b4916433c73ff0"
+              "sha256": "63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/core/endorsement/v0.1",
         "predicate": {
-          "nonce": "246958e6e00a4b9cede90e0fcb409ce7",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "63d602c2727272fda20b5e8c18971ffa",
+          "recordedAt": "2025-08-26T10:00:00Z",
           "method": "observed",
-          "statement": "194d72a603525c3b40b78f2335e9f7d1fc13191ba6dc7156250b7bc81b375fd1",
+          "statement": "fe59410e1f1e9c1349cdaf0ce9ad9d3899823f9059aa42bc386553dc7acccbcc",
           "verdict": "agrees"
         }
       },
       "signatures": [
         {
-          "keyid": "example-employer",
-          "sig": "yjDWUxeHIiGhz6XeOnViKrN/O9plS52YtIMLKKXDhxWzGF+gRu4lZh4VwWPQ/zkb8jsrTN2W31OE8IbAmblhBw=="
+          "keyid": "example-eng-firm",
+          "sig": "tneEVqxegAqrZwLKMsb19PAI6yzmMvZc5OvsVdmLKuzSlje5jURpXFYD//RYlheFKvA0myGDPH24N70cnpzHCw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e",
+            "digest": {
+              "sha256": "63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/education/work/v0.1",
+        "predicate": {
+          "nonce": "ea2dc83f1d59dc3644a76ba4acd3c0b3",
+          "recordedAt": "2026-05-10T11:00:00Z",
+          "method": "observed",
+          "category": "capstone",
+          "title": "Seismic Retrofit Feasibility Study for Timber Truss Spans",
+          "institution": {
+            "id": "example-state-uni",
+            "kind": "organization"
+          },
+          "identifier": {
+            "scheme": "hdl",
+            "value": "10000/ce-2026-014"
+          },
+          "summary": "Finite-element comparison of base-isolation retrofits.",
+          "occurredOn": "2026-05-01"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-state-uni",
+          "sig": "DM3TuFdLOQS4eMniBEQztUDoGTsgumD1665F89qGm3Y3Ua9HdjHE41KMWWB/pvuPSR3M832hjmSqvycZnzMBCQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e",
+            "digest": {
+              "sha256": "63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/education/honor/v0.1",
+        "predicate": {
+          "nonce": "e27aafdb834bf3b21c31dbfa3f190281",
+          "recordedAt": "2025-04-15T10:00:00Z",
+          "method": "observed",
+          "issuer": {
+            "id": "example-state-uni",
+            "kind": "organization"
+          },
+          "title": "Tau Beta Pi Engineering Honor Society",
+          "details": "Inducted top eighth of junior civil engineering class.",
+          "occurredOn": "2025-04-12"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-state-uni",
+          "sig": "i/B8JabI3DFaT2uCtJyOdAx6vey4/E5Ab9u7xif5T7GkjBwYtP9Nhbl27VGDb7xfl0noKtnrYrPdObNn0J8OAA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e",
+            "digest": {
+              "sha256": "63bba98a8919f5b8ff8679644be0c2bacf79cf225dd7de83ca28718320b22a8e"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/education/standing/v0.1",
+        "predicate": {
+          "nonce": "6a3945d1fff94b88c7448e3b86fe13e2",
+          "recordedAt": "2026-05-21T10:00:00Z",
+          "method": "observed",
+          "institution": {
+            "id": "example-state-uni",
+            "kind": "organization"
+          },
+          "status": "deans_list",
+          "term": "Spring 2026",
+          "details": "Term GPA 3.92.",
+          "marks": [
+            "confidential"
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-state-uni",
+          "sig": "urAs8FzyZ52/VEO5jfhbq2rEv0Tqcu5Znm6qsKbZIv8e60reZdDIq4XDchgkUOHW5EhyKlSrIDf50T6qAhXNAw=="
         }
       ]
     }
   ],
   "withheld": [
-    "07d269e8dbaee09886342bb0bbf4e2b09b7b35e5e49131fec0688c430b332090"
+    "b58d2f98bf6c224aad1acc51f735359497ac62c4bcfc9d793ccba97274b1f811"
   ]
 }

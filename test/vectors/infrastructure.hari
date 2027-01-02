@@ -2,7 +2,7 @@
   "$schema": "https://w3id.org/hari/record/v0.1",
   "format": "hari",
   "specVersion": "0.1",
-  "id": "urn:hari:sha256:6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf",
+  "id": "urn:hari:sha256:b381cb882821431f76d8bc81ee959142548528a726bdfd14ec4db871ccc66ebf",
   "statements": [
     {
       "statement": {
@@ -17,8 +17,8 @@
         ],
         "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
         "predicate": {
-          "nonce": "1ffb7959661fc9b976b0155f7d1f5c07",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "886281f2eb404feb84cd40f26749c3a8",
+          "recordedAt": "2018-04-01T09:00:00Z",
           "method": "observed",
           "vocabulary": "infrastructure",
           "subjectKind": "bridge"
@@ -26,8 +26,8 @@
       },
       "signatures": [
         {
-          "keyid": "example-engineer",
-          "sig": "pu+e8LR2A4FyE8nTAjiSIZ3NXciPGfA5AJXsbjml1c6FWOuiHw+igKqDn+PjhMPImnRepdX5FgEFHJQNK9d5BA=="
+          "keyid": "example-dot",
+          "sig": "pFyW0H2QXBWhBpohNbSb9Xptz6+TJAf82fp9WAx3tDEgY5VBtCXzS3Bvqu51xATJAdWjrVhjyQdz9UwDjeNTBQ=="
         }
       ]
     },
@@ -36,33 +36,31 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf",
+            "name": "urn:hari:sha256:b381cb882821431f76d8bc81ee959142548528a726bdfd14ec4db871ccc66ebf",
             "digest": {
-              "sha256": "6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf"
+              "sha256": "b381cb882821431f76d8bc81ee959142548528a726bdfd14ec4db871ccc66ebf"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/infrastructure/design/v0.1",
         "predicate": {
-          "nonce": "0dcc0462e298a6f97405364bfe1e5e2e",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "b311a0dd9e2aab01453e810dea9c85fc",
+          "recordedAt": "2018-04-01T09:10:00Z",
           "method": "observed",
           "category": "bridge",
-          "title": "North Creek Span #14",
-          "standard": "AASHTO LRFD",
+          "title": "Alder Creek Composite Steel-Girder Span",
           "engineer": {
-            "id": "example-engineer",
-            "kind": "organization"
+            "id": "example-bridge-pe",
+            "kind": "person"
           },
-          "builtOn": "2018-10",
-          "location": "Springfield County, US",
-          "summary": "Single-span 32 m prestressed concrete girder bridge."
+          "summary": "Two-span 84 m weathering-steel girder bridge with reinforced concrete deck.",
+          "occurredOn": "2018-03-15"
         }
       },
       "signatures": [
         {
-          "keyid": "example-engineer",
-          "sig": "J+2QB+dcpf1t5P7Qnm3gK8NILe/5wgn3Qaouh8PXga+H4ufuJOPnA51w00wo0BdWmiQuO15CCHI7PyZ+AAw/CA=="
+          "keyid": "example-bridge-pe",
+          "sig": "zJnliWolrDs9EE/e6JJMGc1eBdEHi8I149nBDsnVSXyWen+4dGuC0QYnoIojZbfs67r0iwqcuvw9clioqf38AQ=="
         }
       ]
     },
@@ -71,28 +69,61 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf",
+            "name": "urn:hari:sha256:b381cb882821431f76d8bc81ee959142548528a726bdfd14ec4db871ccc66ebf",
             "digest": {
-              "sha256": "6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf"
+              "sha256": "b381cb882821431f76d8bc81ee959142548528a726bdfd14ec4db871ccc66ebf"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/infrastructure/commissioning/v0.1",
+        "predicate": {
+          "nonce": "f4d805033d57c9694b1974fcbf0817c9",
+          "recordedAt": "2019-10-15T14:00:00Z",
+          "method": "observed",
+          "title": "Initial load test and opening acceptance",
+          "standard": "AASHTO LRFD",
+          "result": "accepted",
+          "by": {
+            "id": "example-bridge-pe",
+            "kind": "person"
+          },
+          "details": "Static deflection measurements within 3% of finite-element predictions.",
+          "occurredOn": "2019-10-12"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-bridge-pe",
+          "sig": "rDAJC3NHXwxCyOJrkuPzdwIBiJhsUeVMNojwEsvcafYOkp8vP0LVBnAYg2pnLysMwNyqY5SJftGymAg3VHUcAQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:b381cb882821431f76d8bc81ee959142548528a726bdfd14ec4db871ccc66ebf",
+            "digest": {
+              "sha256": "b381cb882821431f76d8bc81ee959142548528a726bdfd14ec4db871ccc66ebf"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/infrastructure/load_rating/v0.1",
         "predicate": {
-          "nonce": "2f280836d670e44527809368157c2b4b",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "b1b08fa8b6dc52d5ba21e37f986700c5",
+          "recordedAt": "2019-10-16T10:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-09-10",
-          "rating": "40 t legal load (HL-93)",
-          "standard": "AASHTO MBE",
+          "rating": "HL-93 RF 1.42",
           "status": "unrestricted",
-          "validUntil": "2028-09-10"
+          "details": "Stamped LRFR inventory and operating load rating.",
+          "occurredOn": "2019-10-15"
         }
       },
       "signatures": [
         {
-          "keyid": "example-engineer",
-          "sig": "grmgPWcuENzYCu1Bo1TFZGC2xEH4F8yrza3iqf/7V9d5uCHmNzJUSqmJ0UoIwr0ccmUzCFD/2io46qmG4v2kAA=="
+          "keyid": "example-bridge-pe",
+          "sig": "VXIEzsRKeUwritUZrGm9IPrEDY4+XPlrzRPMrZxUt7MW31+BzteUXJGiH+WSvgjD3u4yJTLg61D6aaVo/yUGCg=="
         }
       ]
     },
@@ -101,37 +132,35 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf",
+            "name": "urn:hari:sha256:b381cb882821431f76d8bc81ee959142548528a726bdfd14ec4db871ccc66ebf",
             "digest": {
-              "sha256": "6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf"
+              "sha256": "b381cb882821431f76d8bc81ee959142548528a726bdfd14ec4db871ccc66ebf"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/infrastructure/inspection/v0.1",
         "predicate": {
-          "nonce": "1f476d533fb1672c7672599dcbd0263b",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "601ad721835bef47df8d5badc099a2ce",
+          "recordedAt": "2025-07-25T11:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-09-12",
-          "category": "structural",
-          "title": "Biennial NBIS structural inspection",
-          "standard": "NBIS",
+          "category": "routine",
+          "title": "Biennial NBIS fracture-critical and deck inspection",
           "condition": "good",
-          "result": "Minor hairline shrinkage cracks on east abutment; no spalling.",
-          "nextDueOn": "2028-09",
+          "result": "No active fatigue cracks; expansion joint seals due for routine replacement.",
           "attachments": [
             {
-              "sha256": "d60e94a9827cf0148e826a2e57f0aa76fa7470bcb7705d5d5614e00c0b19ed6b",
+              "name": "nbis-inspection-2025.txt",
               "mediaType": "text/plain",
-              "name": "bridge-inspection.txt"
+              "sha256": "343dad8fab3da815d5fa02ef5e6af38b6cb88bcdcdab6de8092f4d369cd64d8a"
             }
-          ]
+          ],
+          "occurredOn": "2025-07-22"
         }
       },
       "signatures": [
         {
           "keyid": "example-bridge-inspector",
-          "sig": "ZqONnrPTJGh0CXzdpNDj1D8lvVYKZA8utWHwWbGjAzgf5lMbzd25qr9ELPA66xytwQBExOsTARVKEL6ncMjXDw=="
+          "sig": "emP+3ReAkhy7VZ9tNX8SJh2SYrDfPG0Mui2+iF4187mfbXJx3CLuAPsl3zZ5vs1Q0DriURa7q2oed8oEA1TZAA=="
         }
       ]
     },
@@ -140,32 +169,123 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf",
+            "name": "urn:hari:sha256:b381cb882821431f76d8bc81ee959142548528a726bdfd14ec4db871ccc66ebf",
             "digest": {
-              "sha256": "6ab67a2b85686af3d70920c8f9b1d1da236bb6764504bbd08e92a0f84c06e9cf"
+              "sha256": "b381cb882821431f76d8bc81ee959142548528a726bdfd14ec4db871ccc66ebf"
             }
           }
         ],
-        "predicateType": "https://w3id.org/hari/infrastructure/permit/v0.1",
+        "predicateType": "https://w3id.org/hari/infrastructure/maintenance/v0.1",
         "predicate": {
-          "nonce": "6784dafc39bdedcdbb27d948a60aaa3f",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "6adc76a0f97b0db6363576f8b2ba7e7f",
+          "recordedAt": "2025-09-10T15:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-09-20",
-          "identifier": {
-            "scheme": "us.dot.bridge",
-            "value": "BR-0014-2026"
+          "category": "preventive",
+          "title": "Compression joint seal replacement and deck silane sealing",
+          "status": "finished",
+          "by": {
+            "id": "example-dot",
+            "kind": "organization"
           },
-          "title": "Unrestricted highway bridge operating certificate",
-          "status": "renewed",
-          "validUntil": "2028-09-30",
-          "statusCheck": "https://dot.example/bridges/BR-0014-2026"
+          "nextDueOn": "2030-08-01",
+          "occurredOn": "2025-09-08"
         }
       },
       "signatures": [
         {
           "keyid": "example-dot",
-          "sig": "BzmWcAXWrAYVQsxXrPjE3RbBo7MtD5dimUmL7CAtrm4kajzcOWj/5UPYp/9nE5po7M5t6bjNllWejZUKABP9CA=="
+          "sig": "CL46OMQutmHbZ8oYlz967rK0Wp+5lPHsHxdNVgZFMrVO/VUcj7vdTem/u0MM0ZqfdUIEKLeCtMCLpnnLG2f1Cw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:b381cb882821431f76d8bc81ee959142548528a726bdfd14ec4db871ccc66ebf",
+            "digest": {
+              "sha256": "b381cb882821431f76d8bc81ee959142548528a726bdfd14ec4db871ccc66ebf"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/infrastructure/incident/v0.1",
+        "predicate": {
+          "nonce": "c2c8d4b41631d5eaf83120827a1e7878",
+          "recordedAt": "2026-01-20T13:00:00Z",
+          "method": "observed",
+          "category": "impact",
+          "title": "Over-height vehicle scrape on west fascia girder flange",
+          "severity": "minor",
+          "details": "Superficial patina scrape only; ultrasonic inspection confirmed zero section loss.",
+          "occurredOn": "2026-01-19"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-bridge-inspector",
+          "sig": "vTxn8wv89iNq/JRTTXOi+J/snfQNrAPGHILtjnR1laJZB5kL89uJmj8vSm1Ea5AHWyGEmNhTb2sAz8tZUF8vDQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:b381cb882821431f76d8bc81ee959142548528a726bdfd14ec4db871ccc66ebf",
+            "digest": {
+              "sha256": "b381cb882821431f76d8bc81ee959142548528a726bdfd14ec4db871ccc66ebf"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/infrastructure/permit/v0.1",
+        "predicate": {
+          "nonce": "f61ac2f0edf4a68a34ea97efc5c69e82",
+          "recordedAt": "2025-08-01T10:00:00Z",
+          "method": "observed",
+          "identifier": {
+            "scheme": "us-or-dot-bridge",
+            "value": "OR-4412"
+          },
+          "title": "State Highway Structure Operating Permit",
+          "status": "renewed",
+          "statusCheck": "https://dot.example.gov/bridges/OR-4412",
+          "occurredOn": "2025-08-01"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-dot",
+          "sig": "Mdw6xp6L3Iuf95M7SwVxCm5Q+v0zvVFGzx7bXtjbt3KJeeCfcd0LpF0jWRvKCBo9agInqAMqpSvzrYeHbgUgCg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:b381cb882821431f76d8bc81ee959142548528a726bdfd14ec4db871ccc66ebf",
+            "digest": {
+              "sha256": "b381cb882821431f76d8bc81ee959142548528a726bdfd14ec4db871ccc66ebf"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/infrastructure/decommissioning/v0.1",
+        "predicate": {
+          "nonce": "ce20af4b6d6aa963b2041e48758b3bd7",
+          "recordedAt": "2026-11-01T10:00:00Z",
+          "method": "observed",
+          "reason": "replaced",
+          "details": "Planned future replacement corridor designated for 2068 lifecycle.",
+          "occurredOn": "2026-11-01"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-dot",
+          "sig": "rpy4eTtE/RsQiyAWyp/KxPyEPhR47u94Qy0xTPiJQMuPkWmxCl7JsQtcZvCPY86DWgHgFjByBWKWhnEtZPkMAw=="
         }
       ]
     }

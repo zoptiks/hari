@@ -1,67 +1,97 @@
 {
-  "id": "urn:hari:sha256:b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149",
+  "id": "urn:hari:sha256:98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844",
   "vocabulary": "supply",
   "withheld": 0,
   "attachments": [
-    "85f38f5fe718e927389a602dba5ce7dcb6877900623ee5de932166a1a83b956e"
+    "4b91fe551db3add5bfffc87bdacf6826aa08be262f854b2f091c23e009fe341e"
   ],
   "facts": [
     {
       "kind": "core/genesis",
-      "digest": "b62aeede33b7e77f7ce3070f72df8f101f71582ea42c39ab809d2d7d7ea5b149",
+      "digest": "98d0466117962cb627bf25737a7663d1f55c264d20b9e21407042624e9493844",
       "level": 1,
       "signedBy": [
-        "example-producer"
+        "example-coffee-coop"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "supply/origin",
-      "digest": "142dbfb797967a9477a2aa8032a4fb5b4aecee4ca802a271999ef21e29948aab",
+      "digest": "ef79abf3c497c4a1404ad2fbe430210309d5bf61b25b225082282df319db38f5",
       "level": 3,
       "signedBy": [
-        "example-producer"
+        "example-coffee-coop"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "supply/specification",
-      "digest": "3b0ee34aba7039e21ced96cb22ec7c341e1ab4f4058193c724a54214ab2b2e46",
+      "digest": "89cdbe10c25f52177b205f155edd3041cce67f5e0ba11e6998dbd450cd5a2b12",
       "level": 3,
       "signedBy": [
-        "example-producer"
+        "example-coffee-coop"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "supply/processing",
+      "digest": "e1afa5fbfad050e5c92e1c24fc0150d3b7cefd7e59d250494a4156aa4a152fb1",
+      "level": 3,
+      "signedBy": [
+        "example-coffee-coop"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "supply/testing",
-      "digest": "cb65f4cae2ee2aa43f692677d66f20cccbd3f7e358e359e577b9741c78bf0771",
+      "digest": "0bb0d32688964b164c989a6c4436a3b4e6641cf259a59c9d51618cb7b420d938",
       "level": 3,
       "signedBy": [
-        "example-supply-lab"
+        "example-food-lab"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "supply/certification",
-      "digest": "4f7c4e4998b381f499aa06960c9879300f3990d794b8001203e6f1924328500f",
+      "digest": "d9db4812ed6245939f9487de93acb51cc3555d1170fd27e29e661c5dad662f96",
       "level": 3,
       "signedBy": [
-        "example-certifier"
+        "example-organic-cert"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "supply/custody",
-      "digest": "5df56e85093802b48fd7e59c4f361b23f7c878f12a019913df0dac1201efa51f",
+      "digest": "5ab4d7c9ff4264f1b798a24820d6fa5170193982bed9a3c850c549309000f791",
       "level": 1,
       "signedBy": [
-        "example-producer"
+        "example-coffee-coop"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "supply/disclosure",
+      "digest": "b3a9c0b1399f5d9742e4a705238566d86a0f3b58bf66c22faafca18268a6ae44",
+      "level": 1,
+      "signedBy": [
+        "example-coffee-coop"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "supply/recall",
+      "digest": "8d0b323a946351c4f2c3fe9e4d8de982e0e2760e54ba8317afa1ee51f307bc6f",
+      "level": 3,
+      "signedBy": [
+        "example-food-authority"
       ],
       "isDisputed": false,
       "isRetracted": false

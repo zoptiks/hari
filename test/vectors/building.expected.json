@@ -1,0 +1,80 @@
+{
+  "id": "urn:hari:sha256:8c1b425230af300c18cd88059ce3027ae47cba39de255d2f0c72c24dd97b3835",
+  "vocabulary": "property",
+  "withheld": 0,
+  "attachments": [
+    "605871918055332b28c524c78ba9712ea08fc70ae1d300fc9c12a0c023b32f76"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "8c1b425230af300c18cd88059ce3027ae47cba39de255d2f0c72c24dd97b3835",
+      "level": 1,
+      "signedBy": [
+        "example-seller"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "property/location",
+      "digest": "4184460d395caa0a1b9a5beb62168738217c0b451c810adced502ca4e7a79bbf",
+      "level": 3,
+      "signedBy": [
+        "example-surveyor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "property/description",
+      "digest": "8f229c3feacf06f1c6d3fef4267c347ba7eb812b4f8499d706ade1cdfb806215",
+      "level": 3,
+      "signedBy": [
+        "example-surveyor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "property/permit",
+      "digest": "489028d73c8d910356b61d8ca299ad92c6b6c4d524e051234200829751d73a34",
+      "level": 3,
+      "signedBy": [
+        "example-city-building"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "property/encumbrance",
+      "digest": "1e3cdde1250c26127b72a5b0d9ff78fefe3248dc7b401c5f9f4ceb85ce3e1b07",
+      "level": 3,
+      "signedBy": [
+        "example-land-registry"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "property/transfer",
+      "digest": "fa723944b8bc5660d01301ba158e698dea8cd489dc70c9c865adf5c53616dabc",
+      "level": 3,
+      "signedBy": [
+        "example-land-registry"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "property/occupancy",
+      "digest": "28b1615c789024bbf807b3d67e1dccc328b423703a4af53d862a0e280c48c32e",
+      "level": 1,
+      "signedBy": [
+        "example-buyer"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

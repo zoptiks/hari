@@ -1,14 +1,14 @@
 {
-  "id": "urn:hari:sha256:63cba1df1eb333484362c35a99b528f4f450d2739af74861d9ad30ffd96be8f6",
+  "id": "urn:hari:sha256:c8b86a2905a2cca0951e7b9a3c9c3cf7a80ef9ec1665228f8abaf81db028f860",
   "vocabulary": "ai",
   "withheld": 0,
   "attachments": [
-    "39b2b16a5d06d11d5ebc566e749aabece65282a7edc7a4d2566081a56f0414dd"
+    "7aa5ad7cdd559f25076b7bf9e96732fdffc26cc95e1f0a35795856d17937a1cc"
   ],
   "facts": [
     {
       "kind": "core/genesis",
-      "digest": "63cba1df1eb333484362c35a99b528f4f450d2739af74861d9ad30ffd96be8f6",
+      "digest": "c8b86a2905a2cca0951e7b9a3c9c3cf7a80ef9ec1665228f8abaf81db028f860",
       "level": 1,
       "signedBy": [
         "example-ai-dev"
@@ -18,7 +18,27 @@
     },
     {
       "kind": "ai/model_card",
-      "digest": "d6430876183a23ced8c7a6f8dc1fee3758b7e12a90f5c2822a7d12f78d75cbba",
+      "digest": "d23e5e8b4b36e5ff9a5e2a726aba075995ef0b4ade723a1ae91b70f3293ac79f",
+      "level": 3,
+      "signedBy": [
+        "example-ai-dev"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "ai/lineage",
+      "digest": "b3c5aece1c1ab3eb2b57a16c312f5d06ccdf8c01dd833320eea27de55707559f",
+      "level": 3,
+      "signedBy": [
+        "example-ai-dev"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "ai/training",
+      "digest": "e395e934f93b7dc25ecfc882fd3e7c60462f362839c53768ff209a0465c15367",
       "level": 3,
       "signedBy": [
         "example-ai-dev"
@@ -28,17 +48,17 @@
     },
     {
       "kind": "ai/evaluation",
-      "digest": "e7958f02f010a990182cc75195b865791a2ada8231a9ba407e4b02039c5c8281",
+      "digest": "b6408be3d11174e625cd3eb43b9b8dc92bb90a83af04c9aa5a310ee7d888b879",
       "level": 3,
       "signedBy": [
-        "example-redteam"
+        "example-ai-auditor"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "ai/disclosure",
-      "digest": "6e3a3e4e5a42846426c55bcd2a6b2ba7fb814031db723c8df57d47bf0d9c0286",
+      "digest": "0febbc0cfaa471706dbb57109e53611e6aa4ebe1d8ef5889581cb8d5da1b8cab",
       "level": 1,
       "signedBy": [
         "example-ai-dev"
@@ -48,10 +68,30 @@
     },
     {
       "kind": "ai/compliance",
-      "digest": "b44859c09fadcc3490c6c404a1bdc6482a33903eab45e4f094238136645bcc59",
+      "digest": "7a02e238c3e769245ca37c0943d22afb89cd441e61e579d3ac72dddf9d609bbf",
       "level": 3,
       "signedBy": [
-        "example-redteam"
+        "example-ai-regulator"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "ai/incident",
+      "digest": "1e6a60ee70278b77943e1d9ebdd53a7122e07c8d786ba9e5042e9ba580d102be",
+      "level": 3,
+      "signedBy": [
+        "example-ai-regulator"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "ai/deprecation",
+      "digest": "3c060381852d2cad14880c2f5872dde6a35b3c049454bacf30c6a3f78903f9ec",
+      "level": 3,
+      "signedBy": [
+        "example-ai-dev"
       ],
       "isDisputed": false,
       "isRetracted": false

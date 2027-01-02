@@ -1,0 +1,60 @@
+{
+  "id": "urn:hari:sha256:10bca204bd8a04af25d9c79181a7940c992aa4b841c48a3516eb0209ecc1a489",
+  "vocabulary": "case",
+  "withheld": 0,
+  "attachments": [
+    "8119a8b358b6d9f16b9d1043ae2a0a4b9ca4c41e32304f8e9c26a460f5fdf00e"
+  ],
+  "facts": [
+    {
+      "kind": "core/genesis",
+      "digest": "10bca204bd8a04af25d9c79181a7940c992aa4b841c48a3516eb0209ecc1a489",
+      "level": 1,
+      "signedBy": [
+        "example-civil-court"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "case/caption",
+      "digest": "a28ffc4c9527eabce1ea51e8eeb2579065a749c5f969b48390d2ab1abef9a755",
+      "level": 3,
+      "signedBy": [
+        "example-civil-court"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "case/hearing",
+      "digest": "f990499a7f31555b149854535296d0e234082a59753615b46fe5054dbde405ec",
+      "level": 3,
+      "signedBy": [
+        "example-civil-court"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "case/event",
+      "digest": "6b27923d3f1a9aee38fa0f8452584969d1e1112fe1d1c067306b0dc79a3ad46e",
+      "level": 1,
+      "signedBy": [
+        "example-counsel"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "case/outcome",
+      "digest": "c59cead5891a00fdaaf00f58e47b1830f88604b53675fe5166f9146e70ed2bb7",
+      "level": 3,
+      "signedBy": [
+        "example-civil-court"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    }
+  ]
+}

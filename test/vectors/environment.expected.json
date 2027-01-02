@@ -1,44 +1,34 @@
 {
-  "id": "urn:hari:sha256:ecd4f8166b3fc256e62eb2cfb01a8a110b1b2eddea00f10cc2220c1c0c00b8e6",
+  "id": "urn:hari:sha256:82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148",
   "vocabulary": "environment",
   "withheld": 0,
   "attachments": [
-    "10caa71652e9541b126b3eab8d4f59026cc839f520e68f0e9741f193501bc065"
+    "20c3d07fcb6bfcad20c848d20098e21bab279d173a3f2dcedfe828a7943f518d"
   ],
   "facts": [
     {
       "kind": "core/genesis",
-      "digest": "ecd4f8166b3fc256e62eb2cfb01a8a110b1b2eddea00f10cc2220c1c0c00b8e6",
+      "digest": "82b847d731a571765aa37dc7ad8491f45cd9846b0a88ac0c587a719c48f2f148",
       "level": 1,
       "signedBy": [
-        "example-env-steward"
+        "example-forest-steward"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
       "kind": "environment/site",
-      "digest": "e2849c1118a39bdd80a0101664427523fad43ed06e530f87a8bea34957d143a7",
+      "digest": "2e9fdc7a040dc2c3e8d52adb3e7836d5d5dcd80e00c17486e2b99ae80367f0f8",
       "level": 1,
       "signedBy": [
-        "example-env-steward"
+        "example-forest-steward"
       ],
       "isDisputed": false,
       "isRetracted": false
     },
     {
-      "kind": "environment/issuance",
-      "digest": "d39ee4edaf0ef41f17e257a591a0b0136d4a0ff9e331abac765c003104b6fa58",
-      "level": 3,
-      "signedBy": [
-        "example-carbon-reg"
-      ],
-      "isDisputed": false,
-      "isRetracted": false
-    },
-    {
-      "kind": "environment/audit",
-      "digest": "690ecb333a547db76705a08fd59dc3ec76e64d084e110b2efbd19d151ccded94",
+      "kind": "environment/baseline",
+      "digest": "4abd4b1c894eb6786b19699980007f1f2665df7a4cbde0ec40fba87bb308c5b6",
       "level": 3,
       "signedBy": [
         "example-mrv-auditor"
@@ -47,11 +37,61 @@
       "isRetracted": false
     },
     {
-      "kind": "environment/reversal",
-      "digest": "ca7ce99745ff1c3fe0d06d224915c73e4703d2b2d4cbc41f0b0d2e6190398446",
+      "kind": "environment/stewardship",
+      "digest": "276064e5ca6057cd8512bffa01813d1b50fc4b447d94a73350fcd321c0eded03",
       "level": 1,
       "signedBy": [
-        "example-env-steward"
+        "example-forest-steward"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "environment/audit",
+      "digest": "00a8a530a61fea4220e60f6f394461dc56aba5ad8b31b16759b3aac84e9d4df5",
+      "level": 3,
+      "signedBy": [
+        "example-mrv-auditor"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "environment/issuance",
+      "digest": "afa482ad09264130c94e1008015d068ac1701523bb51e2620b3fe5c864efd29c",
+      "level": 3,
+      "signedBy": [
+        "example-carbon-registry"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "environment/retirement",
+      "digest": "08efa7bbbd1d661bcac7ea2f11d091da409a735f6dc274d210f9e7aae9702b90",
+      "level": 3,
+      "signedBy": [
+        "example-carbon-registry"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "environment/reversal",
+      "digest": "784e2ac27d2623666af9b8aa58480ed552b2a761643a97fc05e5e26f26b522bf",
+      "level": 1,
+      "signedBy": [
+        "example-forest-steward"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "environment/restriction",
+      "digest": "ecd2167f4f0307451f79d458a8cac1652809875e657a03be3b6b1f3a17e3509a",
+      "level": 3,
+      "signedBy": [
+        "example-carbon-registry"
       ],
       "isDisputed": false,
       "isRetracted": false

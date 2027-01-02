@@ -2,7 +2,7 @@
   "$schema": "https://w3id.org/hari/record/v0.1",
   "format": "hari",
   "specVersion": "0.1",
-  "id": "urn:hari:sha256:0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a",
+  "id": "urn:hari:sha256:93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d",
   "statements": [
     {
       "statement": {
@@ -17,8 +17,8 @@
         ],
         "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
         "predicate": {
-          "nonce": "c44a0507bab47d987d1269776af6af79",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "a6b519ef6cf77012f0aed485758bdabe",
+          "recordedAt": "2024-06-01T09:00:00Z",
           "method": "observed",
           "vocabulary": "curriculum",
           "subjectKind": "program"
@@ -26,8 +26,8 @@
       },
       "signatures": [
         {
-          "keyid": "example-curriculum-u",
-          "sig": "bVB1BrVuxR2EnBNt1tnM3MKW+P13XCLgxpP0SZ2Qb4uiEQUqpFkg3bggukm3St9uxWmH5NYLvTKAngA7tUqDDw=="
+          "keyid": "example-curr-uni",
+          "sig": "EuLxXSpdVDSYUifBVDqRJXlBjW4L1wr5zJpccisDLkUbMjwllZ+NSgjjMnf3uWvkNZE1C5/WMvhJCt5chDNdDw=="
         }
       ]
     },
@@ -36,31 +36,27 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a",
+            "name": "urn:hari:sha256:93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d",
             "digest": {
-              "sha256": "0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a"
+              "sha256": "93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/curriculum/overview/v0.1",
         "predicate": {
-          "nonce": "f976eb97dfd402f2a2d848a9cf547b2e",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "74c72b8de01a580ddb05b5bc5a7ad66d",
+          "recordedAt": "2024-06-01T09:05:00Z",
           "method": "observed",
-          "title": "Bachelor of Science in Civil Engineering",
-          "code": "BS-CE-2025",
+          "title": "B.S. Civil Engineering (2024 Catalog)",
+          "level": "bachelor",
           "provider": {
-            "id": "example-curriculum-u",
+            "id": "example-curr-uni",
             "kind": "organization"
           },
-          "field": "Civil Engineering",
-          "level": "bachelor",
-          "language": "en",
-          "credits": 128,
-          "creditSystem": "US semester",
+          "summary": "Four-year accredited undergraduate civil and structural engineering program.",
           "codes": [
             {
-              "scheme": "isced-f",
+              "scheme": "isced",
               "value": "0732"
             }
           ]
@@ -68,8 +64,8 @@
       },
       "signatures": [
         {
-          "keyid": "example-curriculum-u",
-          "sig": "RKrY8yXBSi+RWRYGzu4IYno9/0zfb4PaKhs0h1JBo+hk+r9BSGnVrwUnrlv/cNx1vsk8a4t05rlBV8B3R3QRDQ=="
+          "keyid": "example-curr-uni",
+          "sig": "V9P0h49tI0VpeiBSN5Jzks42uKKCYVJ3jLOlGlfjT8kCwbM9KSsTiD0ki+RQWMMd+Ly1vFpwONMYP3E381H4Ag=="
         }
       ]
     },
@@ -78,27 +74,26 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a",
+            "name": "urn:hari:sha256:93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d",
             "digest": {
-              "sha256": "0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a"
+              "sha256": "93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/curriculum/outcome/v0.1",
         "predicate": {
-          "nonce": "3a5ccada76f0b2da4b046f4170fd07c7",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "dc70dea4affcf6dfceb653d6b62df2c5",
+          "recordedAt": "2024-06-01T09:10:00Z",
           "method": "observed",
-          "code": "SO-1",
-          "category": "competency",
-          "title": "Solve complex structural engineering problems",
-          "description": "Apply mathematics, science and mechanics to design safe civil structures."
+          "category": "skill",
+          "title": "Design safe civil structures under seismic and wind load codes",
+          "description": "Graduates apply ASCE 7 and AISC standards to structural systems."
         }
       },
       "signatures": [
         {
-          "keyid": "example-curriculum-u",
-          "sig": "SQKBif1DPtrduF7TJlN+gRGK68yjSVr3QpPxOi2ykBPXjScEG8c8myQRaRsd/Gw3jiYtT8vvmp83UA/80ENfAA=="
+          "keyid": "example-curr-uni",
+          "sig": "3Fj2FF7ajmZH71gQKxMv4vCQcjBSqAztSYmrhTmT/dErbBv6YyUc5oYy9zWjdeNjZFyUTbGY6VcRFxGV4hLdAw=="
         }
       ]
     },
@@ -107,34 +102,64 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a",
+            "name": "urn:hari:sha256:93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d",
             "digest": {
-              "sha256": "0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a"
+              "sha256": "93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/curriculum/module/v0.1",
+        "predicate": {
+          "nonce": "a94051d40a45e49bf94468ae1c76d7d0",
+          "recordedAt": "2024-06-01T09:15:00Z",
+          "method": "observed",
+          "code": "CE-410",
+          "title": "Structural Steel Design",
+          "requirement": "required",
+          "hours": 60,
+          "credits": 4,
+          "summary": "LRFD design of tension members, columns, beams, and bolted connections."
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-curr-uni",
+          "sig": "NDo1AAQeyibpDiScfU4C8IEq+LNOXRnHKXjU9A8WN13/eTtQa7zaGk95rwtDJ9GZHDUbXn/vCXaBrMjh6PhyBQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d",
+            "digest": {
+              "sha256": "93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/curriculum/material/v0.1",
         "predicate": {
-          "nonce": "ed2e17954a1f780673d36deecbf44369",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "973092f8f0a0eb8abddb615a381e3e57",
+          "recordedAt": "2024-06-01T09:20:00Z",
           "method": "observed",
           "category": "syllabus",
-          "title": "2025-2026 Program Handbook and Course Map",
-          "requirement": "required",
+          "title": "2024 Civil Engineering Program Syllabus",
           "license": "CC-BY-4.0",
           "attachments": [
             {
-              "sha256": "096c91a49b7df80c9c95b3692dc37d472bf23adedb45d4ffbdbfe280dc3e95cd",
+              "name": "ce-2024-syllabus.txt",
               "mediaType": "text/plain",
-              "name": "syllabus.txt"
+              "sha256": "c8e6c1a4643ebf9e50a6a85864810fc78a2789a683531fdfe4eea9885bb14a0c"
             }
           ]
         }
       },
       "signatures": [
         {
-          "keyid": "example-curriculum-u",
-          "sig": "GME3wr4UsOZePDklg1CdeZwd2/G1rGlj9tyDSTUARZwxh5UdUNPTj6io0PlDtX1DkV46ldKhnqiTvNBKEqznAw=="
+          "keyid": "example-curr-uni",
+          "sig": "eLRtniGkzZpc+hMb8dAf58n8xZ+H8pVHu5irNeJBjT8wFcm/VKz8L5lAb1TCI57YIkwaW9+lpf6iO4Tr/Sh5Bw=="
         }
       ]
     },
@@ -143,36 +168,151 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a",
+            "name": "urn:hari:sha256:93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d",
             "digest": {
-              "sha256": "0467c9cb0c6c4f789bc110d58c7f4e47c1261410d38685c4bc5730160a03e14a"
+              "sha256": "93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/curriculum/assessment/v0.1",
+        "predicate": {
+          "nonce": "451ef78f8971c195d59742ef4eb099e9",
+          "recordedAt": "2024-06-01T09:25:00Z",
+          "method": "observed",
+          "category": "project",
+          "title": "Senior Bridge Design Capstone",
+          "weightPercent": 30,
+          "criteria": "Stamped calculation package, seismic load analysis, and public defense."
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-curr-uni",
+          "sig": "Fhz8wkaHOlwG7P+oZuFZKn0ObbtgxtLTOshNAdroMO98L5DhhdV3kD7RDe1kOZB22LXFYcIRUE0dFRqq4PFkAg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d",
+            "digest": {
+              "sha256": "93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/curriculum/accreditation/v0.1",
         "predicate": {
-          "nonce": "da935e7c6dd71eda88d527885fcd8e42",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "777b63728cf5261f27e94d26f940660e",
+          "recordedAt": "2024-08-16T10:00:00Z",
           "method": "observed",
-          "occurredOn": "2025-08-01",
           "body": {
             "id": "example-accreditor",
             "kind": "organization"
           },
-          "standard": "Engineering Accreditation Criteria 2025",
+          "standard": "ABET EAC Criteria 2024",
           "status": "accredited",
-          "identifier": {
-            "scheme": "accred",
-            "value": "EAC-2025-0881"
-          },
-          "validUntil": "2031-09-30",
-          "statusCheck": "https://accreditor.example/programs/EAC-2025-0881"
+          "details": "Full six-year accreditation cycle with zero deficiencies.",
+          "statusCheck": "https://accreditor.example.org/programs/CE-2024",
+          "occurredOn": "2024-08-15"
         }
       },
       "signatures": [
         {
           "keyid": "example-accreditor",
-          "sig": "C4ErK30WbN3To60egU8tPOsu9vIdAYyF+BKBvokA8msvtoMfWIh+5ICr6/NURRxX7XIEt2KYOJwNHqjugo2dDg=="
+          "sig": "ijh6+NJLYriQa7xgmBVfkTolkHZH/IGAz3wBjo0UGWzcpPez4XNzHl2LY3tNSBOoDloqRNsj7C72MiUWH1blBQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d",
+            "digest": {
+              "sha256": "93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/curriculum/alignment/v0.1",
+        "predicate": {
+          "nonce": "10cb7af1c2ae9affa3a40530c2742f5b",
+          "recordedAt": "2024-08-16T10:05:00Z",
+          "method": "observed",
+          "framework": "Washington Accord",
+          "target": "WA-GA-3 Design/Development of Solutions",
+          "relation": "matches",
+          "identifier": {
+            "scheme": "iea-wa",
+            "value": "GA-3"
+          }
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-accreditor",
+          "sig": "l+99UIwGiJQOAXCiYNgzWYU32GfDMpc6cO01ax2tcnrHC9Sm28Uw4HzTK2C7BgwLFjwLjQcvM2mMBds34EgkCQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d",
+            "digest": {
+              "sha256": "93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/curriculum/revision/v0.1",
+        "predicate": {
+          "nonce": "feeb38ca320139628478b2486256a459",
+          "recordedAt": "2025-03-02T09:00:00Z",
+          "method": "observed",
+          "version": "2025.1",
+          "effectiveTerm": "Fall 2025",
+          "summary": "Added mandatory 2-credit lifecycle carbon accounting module.",
+          "occurredOn": "2025-03-01"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-curr-uni",
+          "sig": "3wBv4AKI+m+Y3ayRJxIQThUDu8X6vzpFSGZiq8S12gJkl1uU8XJ7yMqZPxLes6Tprjo3NRmYYFpbJkpcknSEBg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d",
+            "digest": {
+              "sha256": "93c6a936feb4ddd4d3e6b80bde3dc806a0b3e34b8a0b3f32699ac9b9bcca503d"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/curriculum/retirement/v0.1",
+        "predicate": {
+          "nonce": "e6608f81ae25afe2e38a4f82a350b831",
+          "recordedAt": "2026-10-02T09:00:00Z",
+          "method": "observed",
+          "reason": "superseded",
+          "teachOutUntil": "2029-06-01",
+          "details": "Replaced by 2027 catalog; enrolled cohorts supported through 2029.",
+          "occurredOn": "2026-10-01"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-curr-uni",
+          "sig": "ajGuFPhzg8DUxXpc6/tGbk06OgpgYO8mZnjIMiSYOHEszwOft9Qb4eAsI/cwM0Mq3/Fa/g3mUEMvyvT1Em+MBA=="
         }
       ]
     }

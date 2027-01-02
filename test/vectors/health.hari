@@ -2,7 +2,7 @@
   "$schema": "https://w3id.org/hari/record/v0.1",
   "format": "hari",
   "specVersion": "0.1",
-  "id": "urn:hari:sha256:8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93",
+  "id": "urn:hari:sha256:60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825",
   "statements": [
     {
       "statement": {
@@ -17,8 +17,8 @@
         ],
         "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
         "predicate": {
-          "nonce": "50876a4f81bf3171606dc55bdad3e69b",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "cdd369bd17f502241e8379d200503fc9",
+          "recordedAt": "2025-01-10T09:00:00Z",
           "method": "observed",
           "vocabulary": "health",
           "subjectKind": "patient"
@@ -27,7 +27,7 @@
       "signatures": [
         {
           "keyid": "example-patient",
-          "sig": "FYvD4iW5QSi0ivl40BW965MWAD10VrLmG9X+lj7z6DvkbRjWV/NmX5vf07RudBZPI+caClGDFdI7RUCmroTnAA=="
+          "sig": "dV/R9jyj0QikfMf/08nU8YXFg1LZJ1HNl9f9vop4lTz9o31mFpZRnbTyq0PBHrjxc0FSI7HQCP9Z3NWFxuqmCw=="
         }
       ]
     },
@@ -36,33 +36,33 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93",
+            "name": "urn:hari:sha256:60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825",
             "digest": {
-              "sha256": "8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93"
+              "sha256": "60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/core/party/v0.1",
         "predicate": {
-          "nonce": "341f3d93ec01d8e60f94f6cb680f6782",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "4cc4ecd89fce049dd77f76e510befac4",
+          "recordedAt": "2025-01-10T09:05:00Z",
           "method": "observed",
           "party": {
-            "id": "patient-1",
+            "id": "example-patient",
             "kind": "person"
           },
-          "name": "Sam Example",
+          "name": "Jordan Example",
           "capacity": "patient"
         }
       },
       "signatures": [
         {
           "keyid": "example-patient",
-          "sig": "TNg3aOOtKSNA2Vxl0flo6wSSwbNrfLx78RBvzoWoqJ1uyuA6g9cUtni3J6lEtrETanFI19lnyXZ4S3kFUrXWBQ=="
+          "sig": "kaBtOsNywE7dtP3KrybGt1wDiNFwXguH5qvk5U19987Eomm9V2u4Qw30vlLmJCW1hQmUpBvviRHwBiQ9mEr0DA=="
         },
         {
           "keyid": "example-clinician",
-          "sig": "289+x+mvhpKFbCl5Xfo0tg+FOvQKaELZ8q1Wl2FEbHB3lHxncCvrBTAsQNQ/VOgq2JwrUsa4vGsdLBCsBLjtAw=="
+          "sig": "gnbENPMKUCyBM53CkINzBtTZmJ/Nn1xjQsqU8zdYh/ON6c1uHJjUx85lQGCPmA7vnul7ftrjqCGpTF3un9hiBw=="
         }
       ]
     },
@@ -71,38 +71,34 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93",
+            "name": "urn:hari:sha256:60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825",
             "digest": {
-              "sha256": "8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93"
+              "sha256": "60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825"
             }
           }
         ],
-        "predicateType": "https://w3id.org/hari/health/allergy/v0.1",
+        "predicateType": "https://w3id.org/hari/health/condition/v0.1",
         "predicate": {
-          "nonce": "3a0679ae34526821bf6cfc0c61b57402",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "70e9d54ba69da8a0734c228506d5a96f",
+          "recordedAt": "2025-01-10T09:10:00Z",
           "method": "observed",
-          "substance": "Penicillin",
-          "category": "medication",
-          "criticality": "high",
-          "reaction": "Generalized hives and wheezing",
-          "status": "active",
+          "title": "Essential primary hypertension",
+          "clinicalStatus": "active",
+          "verificationStatus": "confirmed",
+          "severity": "mild",
+          "onsetOn": "2023-06-01",
           "codes": [
             {
               "scheme": "snomedct",
-              "value": "91936005"
+              "value": "59621000"
             }
-          ],
-          "holderCommitment": {
-            "alg": "sha256",
-            "value": "3f7948e518e1458b13a2d38d74f2a0621332c31221b66304b2e4752e24ef1b55"
-          }
+          ]
         }
       },
       "signatures": [
         {
           "keyid": "example-clinician",
-          "sig": "iAnL/1rEauIUeVwyqiOiyHUMu2hjqwAOXyMjvNyyLDeHzPRv/NQZiHvLRNlCu/AZjP91X00iSBed6NfCsaJMDw=="
+          "sig": "3LGb6/R/NU0R41r/svSsKfHe9Km2stgG85APr+QXwBi+MerXR+75Jjmq+9WG8pXiu57g0K6SUKGqKmRVAs2XBA=="
         }
       ]
     },
@@ -111,45 +107,76 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93",
+            "name": "urn:hari:sha256:60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825",
             "digest": {
-              "sha256": "8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93"
+              "sha256": "60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/health/allergy/v0.1",
+        "predicate": {
+          "nonce": "b7b945422c97acabbff945f5197ec4bf",
+          "recordedAt": "2025-01-10T09:15:00Z",
+          "method": "observed",
+          "category": "medication",
+          "substance": "Penicillin G",
+          "criticality": "high",
+          "reaction": "Urticaria and angioedema",
+          "holderCommitment": {
+            "alg": "sha256",
+            "value": "be8ff5a7e84eb95c357329e466f24e0a9605ec15b01615fe1d5ae1b5f6519130"
+          },
+          "codes": [
+            {
+              "scheme": "rxnorm",
+              "value": "7980"
+            }
+          ]
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-clinician",
+          "sig": "phwcGkRZmOuQd0dlH9SbWDi6GHg3RL1NDn1xzBTuRAuVS37WFANBFyKylvmjuh8MT/vNV1z9Og4pdimhOR+SBA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825",
+            "digest": {
+              "sha256": "60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/health/immunization/v0.1",
         "predicate": {
-          "nonce": "2c0b763309b0acfea97bea3013746d7e",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "4fbf2ca41f282ee29b3e30dc5e3fbeae",
+          "recordedAt": "2025-03-14T11:30:00Z",
           "method": "observed",
-          "occurredOn": "2026-10-05",
-          "vaccine": "Tdap (tetanus, diphtheria, acellular pertussis)",
+          "vaccine": "Tdap (Tetanus, Diphtheria, Pertussis)",
           "status": "completed",
-          "lot": "TD-2026-44",
-          "nextDueOn": "2036-10",
+          "lot": "TD-2025-441A",
+          "holderCommitment": {
+            "alg": "sha256",
+            "value": "be8ff5a7e84eb95c357329e466f24e0a9605ec15b01615fe1d5ae1b5f6519130"
+          },
           "codes": [
             {
               "scheme": "cvx",
               "value": "115"
             }
           ],
-          "holderCommitment": {
-            "alg": "sha256",
-            "value": "3f7948e518e1458b13a2d38d74f2a0621332c31221b66304b2e4752e24ef1b55"
-          },
-          "attachments": [
-            {
-              "sha256": "af5697bb2d2581a46f7ebd2eaef57834b451d26ad776112c02120764ac40eff0",
-              "mediaType": "text/plain",
-              "name": "immunization.txt"
-            }
-          ]
+          "occurredOn": "2025-03-14"
         }
       },
       "signatures": [
         {
           "keyid": "example-clinician",
-          "sig": "0KP3dJ6KXYB3upxuR8mwGLY6NAUacOJxyy51iP3Uxa2SMbjr7SZNph5R/jwrqXMskwKx3Ns0RlUdRmGVpJeABw=="
+          "sig": "qoOXH3gII1Pb6sBIqB7QL48o3zucVBk14zfhmm7jLnGNdz++9uIRrUVJAPgBf3JrGKTSMRMwoClRUfn/HLy3Dg=="
         }
       ]
     },
@@ -158,40 +185,213 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93",
+            "name": "urn:hari:sha256:60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825",
             "digest": {
-              "sha256": "8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93"
+              "sha256": "60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825"
             }
           }
         ],
-        "predicateType": "https://w3id.org/hari/health/observation/v0.1",
+        "predicateType": "https://w3id.org/hari/health/medication/v0.1",
         "predicate": {
-          "nonce": "a21d02b2bb8e481ae57011c7384072ab",
-          "recordedAt": "2027-01-01T12:00:00Z",
-          "method": "laboratory",
-          "occurredOn": "2026-10-06",
-          "category": "laboratory",
-          "title": "Hemoglobin A1c",
-          "result": "5.3 %",
-          "referenceRange": "4.0 - 5.6 %",
-          "interpretation": "normal",
+          "nonce": "3e1239ece43aa952ecc7d5ffcb15da29",
+          "recordedAt": "2025-01-10T09:20:00Z",
+          "method": "observed",
+          "name": "Lisinopril 10 mg oral tablet",
+          "status": "active",
+          "dosage": "10 mg once daily",
+          "reason": "Blood pressure control",
+          "startedOn": "2023-06-05",
           "codes": [
             {
-              "scheme": "loinc",
-              "value": "4548-4"
+              "scheme": "rxnorm",
+              "value": "314076"
             }
           ]
         }
       },
       "signatures": [
         {
-          "keyid": "example-clinlab",
-          "sig": "EEEFV5jJh+rEtgO8zrrmROEUxHt9bZ/Bgs4YCCq1aGhgMsnBT0p2bU8t8e5W8boroB1ilU/6kvAKq+WGQ/I5DA=="
+          "keyid": "example-clinician",
+          "sig": "SXJO9hKJ5S7zBkyeamLdsN/6wbC2oK4aGgoMNbh5FQh/SgvyywsnEDEYQUcKjWTaqsbgpA9diCBsibUN9jxlCg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825",
+            "digest": {
+              "sha256": "60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/health/procedure/v0.1",
+        "predicate": {
+          "nonce": "eea2489216ba75f2f5d0487770823027",
+          "recordedAt": "2025-09-12T15:00:00Z",
+          "method": "observed",
+          "category": "diagnostic",
+          "title": "12-lead resting electrocardiogram",
+          "status": "completed",
+          "bodySite": "Cardiac",
+          "outcome": "Normal sinus rhythm, rate 68 bpm",
+          "facility": {
+            "id": "example-clinic",
+            "kind": "organization"
+          },
+          "occurredOn": "2025-09-12"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-clinician",
+          "sig": "2L8xBqUg8naSYWT1JUECRWy2y3ZpQrNrTrRpIQoXI14ySPDUtiKSs9+tajYfHafFS7c4UsfgmFciEFbXi7iRCQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825",
+            "digest": {
+              "sha256": "60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/health/observation/v0.1",
+        "predicate": {
+          "nonce": "f989d6547ab82fefe1c8e550db91045f",
+          "recordedAt": "2026-01-16T08:00:00Z",
+          "method": "observed",
+          "category": "laboratory",
+          "title": "Hemoglobin A1c",
+          "result": "5.4 %",
+          "codes": [
+            {
+              "scheme": "loinc",
+              "value": "4548-4"
+            }
+          ],
+          "attachments": [
+            {
+              "name": "a1c-lab-report.txt",
+              "mediaType": "text/plain",
+              "sha256": "ae55bad6100f9ee1acb548ede1b42fc2f823fe5e7de406f72fa15eb793eaeaec"
+            }
+          ],
+          "occurredOn": "2026-01-15"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-clinical-lab",
+          "sig": "oeWuTdRbnDovGQmWa+HksSW4nLzwDjP7TdXgGsB7VgMnUC4c/c17tfPq4IROqM1vKZ4syF+5R7b3Hv3r5AcQDA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825",
+            "digest": {
+              "sha256": "60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/health/encounter/v0.1",
+        "predicate": {
+          "nonce": "e119eadacf5b13fba5405bf5c481359b",
+          "recordedAt": "2026-01-15T16:00:00Z",
+          "method": "observed",
+          "category": "outpatient",
+          "facility": {
+            "id": "example-clinic",
+            "kind": "organization"
+          },
+          "reason": "Annual preventive physical and hypertension follow-up",
+          "startedOn": "2026-01-15",
+          "endedOn": "2026-01-15",
+          "summary": "BP 122/78 mmHg on Lisinopril; continue current regimen."
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-clinician",
+          "sig": "OkfLe7+otpn2YbaPoa3+R9kAL10wFpU2Co35cgLWiBvS0gV/NskJ3q/N5CR1I3uWfVSjuc2wdfNoEH3R4aW5DA=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825",
+            "digest": {
+              "sha256": "60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/health/care_plan/v0.1",
+        "predicate": {
+          "nonce": "34951c2173ccc20d6555aab10d4ba7ff",
+          "recordedAt": "2026-01-15T16:10:00Z",
+          "method": "observed",
+          "title": "Cardiovascular preventive maintenance plan",
+          "status": "active",
+          "validUntil": "2027-01-15",
+          "details": "Home BP log weekly, annual metabolic panel and lipid profile."
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-clinician",
+          "sig": "znGGosjHNPEPd6ZgFulDkFxeQFQfgYetgE8ZgzkNhYweSTxCMXcK+hOCbgR47yRhiCnvpIsdfZQON0xVeUDlAg=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825",
+            "digest": {
+              "sha256": "60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/health/directive/v0.1",
+        "predicate": {
+          "nonce": "f66597572bb30ba00cd3c14924ed25be",
+          "recordedAt": "2025-05-02T10:00:00Z",
+          "method": "observed",
+          "category": "healthcare_proxy",
+          "status": "active",
+          "proxy": {
+            "id": "example-proxy-party",
+            "kind": "person"
+          },
+          "statusCheck": "https://directives.example.org/status/DIR-8841",
+          "summary": "Durable power of attorney for healthcare registered on file.",
+          "occurredOn": "2025-05-01"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-health-registry",
+          "sig": "2qqxxWJc6E5A+mH6TB2+YLNYkM2dQe5lwcer5D6XA1PVXjoKUW7jV9ETKheMMpsmuUt9x2ugpqhEacaIaOCpBQ=="
         }
       ]
     }
   ],
   "withheld": [
-    "1179330e56692f2de5e3fdc11891a21a781deb93dfa72acc7d7cc783a802542d"
+    "c25e8f6168463d158b85c762515b0cdcc4747c69ebc835ab1e57b297e14ef7b1"
   ]
 }

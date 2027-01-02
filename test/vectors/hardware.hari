@@ -2,7 +2,7 @@
   "$schema": "https://w3id.org/hari/record/v0.1",
   "format": "hari",
   "specVersion": "0.1",
-  "id": "urn:hari:sha256:986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525",
+  "id": "urn:hari:sha256:9a602cfc9c6b3e35d6d829c32b1b1944dcdcfa538bdd58d600f1764bd70da857",
   "statements": [
     {
       "statement": {
@@ -17,8 +17,8 @@
         ],
         "predicateType": "https://w3id.org/hari/core/genesis/v0.1",
         "predicate": {
-          "nonce": "0edc2349ba380f65c373985b9080c6f4",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "f66aa5078f5688cad6e2a06e8d8e8a41",
+          "recordedAt": "2025-05-01T08:00:00Z",
           "method": "observed",
           "vocabulary": "hardware",
           "subjectKind": "hsm"
@@ -26,8 +26,8 @@
       },
       "signatures": [
         {
-          "keyid": "example-hw-vendor",
-          "sig": "zxTAb/hVZfRNT6Ttaiw27f6zKq7IP73BWwj5q8A6ovU3Oa/3i99tgki074upqmBATML6X916tHTKBEPLLR0/BA=="
+          "keyid": "example-hsm-oem",
+          "sig": "l0YKbS/4a//FBdwpTbulGXcAsP7CiP5kupN3+efnGY+Zwu/Ar+ao79o8wg50kUd+vbz+gQfNN6BxnDAf2a7PDA=="
         }
       ]
     },
@@ -36,37 +36,37 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525",
+            "name": "urn:hari:sha256:9a602cfc9c6b3e35d6d829c32b1b1944dcdcfa538bdd58d600f1764bd70da857",
             "digest": {
-              "sha256": "986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525"
+              "sha256": "9a602cfc9c6b3e35d6d829c32b1b1944dcdcfa538bdd58d600f1764bd70da857"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/hardware/build/v0.1",
         "predicate": {
-          "nonce": "feaef82e0e9fdaaf1016cbc55076ad31",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "5930681c7738d00d414a136ca336997e",
+          "recordedAt": "2025-05-01T08:05:00Z",
           "method": "observed",
-          "category": "hsm",
-          "make": "Example Crypto Hardware",
-          "model": "Vault-H3",
-          "revision": "Rev C",
-          "builtOn": "2026-02",
-          "originCountry": "US",
-          "sbomSha256": "236ce0a99ae35507a4f7079f337fc93f5a76c98f3573522ea13025002ac52d80",
+          "make": "VaultCore Security",
+          "model": "VC-HSM-400",
+          "revision": "Rev B",
+          "builtOn": "2025-04-28",
+          "originCountry": "DE",
+          "sbomSha256": "68ca8f81596e8a858f70247e69777066d1ac7f8e2385ee84571e53cdde5f5bd5",
+          "summary": "Network-attached PCIe FIPS 140-3 Level 3 hardware security module.",
           "attachments": [
             {
-              "sha256": "236ce0a99ae35507a4f7079f337fc93f5a76c98f3573522ea13025002ac52d80",
+              "name": "hsm-hbom-cdx.json",
               "mediaType": "application/json",
-              "name": "hbom.cdx.json"
+              "sha256": "68ca8f81596e8a858f70247e69777066d1ac7f8e2385ee84571e53cdde5f5bd5"
             }
           ]
         }
       },
       "signatures": [
         {
-          "keyid": "example-hw-vendor",
-          "sig": "TB5O/OGgCXVd8otFhW0R1n6Lf+7bG+GfFJL5CtiSusNDhu4G00y37DNhPTrhIND6WqJuDlVXIeF+Cx2fLJc2BQ=="
+          "keyid": "example-hsm-oem",
+          "sig": "ugyMRSsWVsHXSg6aW6PpFX+1yZ5jo2ka3v2fW/P7ns7laSIBRusiJK+RFCJ8ToYbF25RcQfv1HyGJRl2fjqoDg=="
         }
       ]
     },
@@ -75,27 +75,28 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525",
+            "name": "urn:hari:sha256:9a602cfc9c6b3e35d6d829c32b1b1944dcdcfa538bdd58d600f1764bd70da857",
             "digest": {
-              "sha256": "986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525"
+              "sha256": "9a602cfc9c6b3e35d6d829c32b1b1944dcdcfa538bdd58d600f1764bd70da857"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/hardware/attestation/v0.1",
         "predicate": {
-          "nonce": "db6c5956fd2c1d67a181eb6157293ba3",
-          "recordedAt": "2027-01-01T12:00:00Z",
-          "method": "laboratory",
-          "occurredOn": "2026-03-10",
+          "nonce": "9ba0279515a8376b3b9514cd58345afb",
+          "recordedAt": "2025-05-12T12:00:00Z",
+          "method": "observed",
           "category": "hsm_fips",
           "standard": "FIPS 140-3 Level 3",
-          "verdict": "verified"
+          "verdict": "verified",
+          "details": "Tamper-responsive enclosure and DRBG entropy validation passed.",
+          "occurredOn": "2025-05-10"
         }
       },
       "signatures": [
         {
           "keyid": "example-fips-lab",
-          "sig": "dnMuv5sHi6RIN4lCpT97eZiifK8Y1Dn66kgnwjJDi/FXLXPaK5zRt21NIgBSaUOGvvFt//Wxb2so9ywmgTDNBw=="
+          "sig": "anl7oDL31mMnxbE/0ngbtr6EWurqJmbCDDEqzVdN9UL/mSzelNO4KYBDbWTSgDAUjoFvjPd15vBvOAOtQwSWAQ=="
         }
       ]
     },
@@ -104,28 +105,28 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525",
+            "name": "urn:hari:sha256:9a602cfc9c6b3e35d6d829c32b1b1944dcdcfa538bdd58d600f1764bd70da857",
             "digest": {
-              "sha256": "986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525"
+              "sha256": "9a602cfc9c6b3e35d6d829c32b1b1944dcdcfa538bdd58d600f1764bd70da857"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/hardware/firmware/v0.1",
         "predicate": {
-          "nonce": "fdaaaf7d42e7c34a89fc8e078059b92a",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "a760694605d1b0761a729f8b3f115586",
+          "recordedAt": "2025-05-15T10:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-03-12",
-          "version": "2.4.1",
-          "imageSha256": "e8bdf1769cd501ce89bb4a38242c72c4d760581bb7bf29bc2e3ce5704e855122",
+          "version": "4.2.1-signed",
+          "imageSha256": "bd1745c97768dda9f7c742279b78a8fe0ef68bb1cca0f3cee4e575a34350d97d",
           "signedByVendor": true,
-          "status": "verified"
+          "status": "verified",
+          "occurredOn": "2025-05-15"
         }
       },
       "signatures": [
         {
-          "keyid": "example-hw-vendor",
-          "sig": "zd+cC+Sl+rhuWB9rWcuAgk0qMlz/5KMt/YRPfEtcAPOwKFaQiUfWleaR+uEnzpKfMPpEaOjiqziUJfWo+z3+Dw=="
+          "keyid": "example-hsm-oem",
+          "sig": "7Rgb0K3MpWsJVvIWilz8bzjYB2zfjEAhF1VW6f2XHU+pY0g34PNTsau1dfqmJQ1GeMLwun2kdxnAPdkJ8QNXDw=="
         }
       ]
     },
@@ -134,28 +135,28 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525",
+            "name": "urn:hari:sha256:9a602cfc9c6b3e35d6d829c32b1b1944dcdcfa538bdd58d600f1764bd70da857",
             "digest": {
-              "sha256": "986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525"
+              "sha256": "9a602cfc9c6b3e35d6d829c32b1b1944dcdcfa538bdd58d600f1764bd70da857"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/hardware/seal/v0.1",
         "predicate": {
-          "nonce": "24c0e8186dec0865f1eee3b4e3ef3a72",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "ba269c06788f01c41bbbf4c5f9e8ae9c",
+          "recordedAt": "2025-05-20T14:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-03-15",
-          "action": "applied",
-          "sealId": "HSM-SEAL-9912",
+          "action": "inspected",
+          "sealId": "SEAL-TAMPER-88412",
           "intact": true,
-          "location": "chassis-lid"
+          "location": "Top chassis bezel",
+          "occurredOn": "2025-05-20"
         }
       },
       "signatures": [
         {
-          "keyid": "example-hw-vendor",
-          "sig": "l4LnlInoZMhb0ZxsxIXq6ev5ndZ30G9E62gx9Wn69Seh2sTSsBhWKKCdVDoIkvmvNd6v31QssmvpTFIPX52SAA=="
+          "keyid": "example-dc-ops",
+          "sig": "c7yIyDG1axDJ/5GqcACrRo9w16lJZdmiuy6/R0BNfsBg2tL0itltfVD4Wpzpbx1oA1uJOLJ2ZVNOV3a/eTa6CQ=="
         }
       ]
     },
@@ -164,32 +165,97 @@
         "_type": "https://in-toto.io/Statement/v1",
         "subject": [
           {
-            "name": "urn:hari:sha256:986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525",
+            "name": "urn:hari:sha256:9a602cfc9c6b3e35d6d829c32b1b1944dcdcfa538bdd58d600f1764bd70da857",
             "digest": {
-              "sha256": "986f959449c9787081355b800a4e3ee440c5abfe3ca3242460a9f6daaf9ca525"
+              "sha256": "9a602cfc9c6b3e35d6d829c32b1b1944dcdcfa538bdd58d600f1764bd70da857"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/hardware/custody/v0.1",
+        "predicate": {
+          "nonce": "3c6bdb8f43bec169ba2b9145dbed6a1c",
+          "recordedAt": "2025-05-21T11:00:00Z",
+          "method": "observed",
+          "event": "vaulted",
+          "from": {
+            "id": "example-hsm-oem",
+            "kind": "organization"
+          },
+          "to": {
+            "id": "example-dc-ops",
+            "kind": "organization"
+          },
+          "location": "Tier-IV Cage 14, Rack B2",
+          "sealId": "SEAL-TAMPER-88412",
+          "occurredOn": "2025-05-21"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-dc-ops",
+          "sig": "JQcybUcIO4WNIJ59NpGu+x+kvEj6sdW25q3JThSjZ1Q+JGbT8gvrmPC/fTeeoAAFlekuQw7rLEWb7Y/g8AhCDw=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:9a602cfc9c6b3e35d6d829c32b1b1944dcdcfa538bdd58d600f1764bd70da857",
+            "digest": {
+              "sha256": "9a602cfc9c6b3e35d6d829c32b1b1944dcdcfa538bdd58d600f1764bd70da857"
             }
           }
         ],
         "predicateType": "https://w3id.org/hari/hardware/vulnerability/v0.1",
         "predicate": {
-          "nonce": "058804334f95d7fed6e27f825d557fc2",
-          "recordedAt": "2027-01-01T12:00:00Z",
+          "nonce": "480b38c708843576feee236cebab9af7",
+          "recordedAt": "2026-03-03T09:00:00Z",
           "method": "observed",
-          "occurredOn": "2026-10-01",
           "identifier": {
             "scheme": "cve",
-            "value": "CVE-2026-00001"
+            "value": "CVE-2026-10422"
           },
           "severity": "medium",
-          "status": "not_affected",
-          "mitigation": "Vault-H3 Rev C uses unaffected silicon stepping.",
-          "statusCheck": "https://security.example/advisories/CVE-2026-00001"
+          "status": "patched",
+          "mitigation": "Patched in firmware 4.2.2; non-exploitable when PKCS#11 v2 wrap is disabled.",
+          "statusCheck": "https://security.example.com/vex/CVE-2026-10422",
+          "occurredOn": "2026-03-02"
         }
       },
       "signatures": [
         {
-          "keyid": "example-hw-vendor",
-          "sig": "mCQA6K5kzjA1Syof3jI5y1XMW1w+MYO+ghG6J6PcQCiV00VwSJGYwhbTI6imqJ+fvjCCZ6nJmPd0oBAnOa0fAA=="
+          "keyid": "example-hsm-oem",
+          "sig": "GbU5KVzJPw18LTfFg/RaAUXUKgyUGoFF31nlyqVuhDEo0RbpZIhfZpZ2jwXDmqPdvIfHQZ44eJ70jtw4JsfiCQ=="
+        }
+      ]
+    },
+    {
+      "statement": {
+        "_type": "https://in-toto.io/Statement/v1",
+        "subject": [
+          {
+            "name": "urn:hari:sha256:9a602cfc9c6b3e35d6d829c32b1b1944dcdcfa538bdd58d600f1764bd70da857",
+            "digest": {
+              "sha256": "9a602cfc9c6b3e35d6d829c32b1b1944dcdcfa538bdd58d600f1764bd70da857"
+            }
+          }
+        ],
+        "predicateType": "https://w3id.org/hari/hardware/decommission/v0.1",
+        "predicate": {
+          "nonce": "71c91910337dca72ede746e67354fb19",
+          "recordedAt": "2026-11-30T17:00:00Z",
+          "method": "zeroized_reused",
+          "zeroized": true,
+          "details": "Cryptographic zeroization triggered and verified prior to RMA retirement.",
+          "occurredOn": "2026-11-30"
+        }
+      },
+      "signatures": [
+        {
+          "keyid": "example-dc-ops",
+          "sig": "44oq3MFrabnNRcb9E2DD+vNuNQWe4+BEJpNUpov1CxGbMVoPojNMe27phQ1chIMP7Ujd/wEKiChGYV2/BFdSDg=="
         }
       ]
     }

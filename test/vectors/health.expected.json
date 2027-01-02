@@ -1,14 +1,14 @@
 {
-  "id": "urn:hari:sha256:8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93",
+  "id": "urn:hari:sha256:60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825",
   "vocabulary": "health",
   "withheld": 1,
   "attachments": [
-    "af5697bb2d2581a46f7ebd2eaef57834b451d26ad776112c02120764ac40eff0"
+    "ae55bad6100f9ee1acb548ede1b42fc2f823fe5e7de406f72fa15eb793eaeaec"
   ],
   "facts": [
     {
       "kind": "core/genesis",
-      "digest": "8e7f446bc5a7131a477039bcec6954ab7dab49671ac4409635584a399a981b93",
+      "digest": "60b4ef0a0d2f22c1153416724d21d6deb0471d4f22798ae4ef7a5731d66fe825",
       "level": 1,
       "signedBy": [
         "example-patient"
@@ -18,7 +18,7 @@
     },
     {
       "kind": "core/party",
-      "digest": "67232706ef57f983ca55dd2effda8b6eca8d0bb3e8a44a09012f15160c953e16",
+      "digest": "3aae27848da8efd532fd7668e8e0e002f36b90983ce571e4862071387bbd2c1a",
       "level": 2,
       "signedBy": [
         "example-patient",
@@ -28,8 +28,18 @@
       "isRetracted": false
     },
     {
+      "kind": "health/condition",
+      "digest": "4797ec5c01810fba58d7484a86bc9f9daa93e8fc7ee1dba576a1fd210891c08e",
+      "level": 3,
+      "signedBy": [
+        "example-clinician"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
       "kind": "health/allergy",
-      "digest": "4e4ea816abebdbaf17f460f39e57e2009eca7e8e286b9511c61b9a1e51e31025",
+      "digest": "75b8917e39400f8ce9c288d750c1ee407d8415ee78d873eaddbddd047a44492a",
       "level": 3,
       "signedBy": [
         "example-clinician"
@@ -39,7 +49,27 @@
     },
     {
       "kind": "health/immunization",
-      "digest": "bc69ede33b8e730a0524a5f276ba3287956d2a9b1e66fccd344f09e12b736383",
+      "digest": "1fbae6e732d258f80aa05d0acd63a91520dc0f11c65c4d279dc05ae38bcefa3c",
+      "level": 3,
+      "signedBy": [
+        "example-clinician"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "health/medication",
+      "digest": "05e1e67bcd42ff33533cdc47d6dbd737f938e03edfc7c6fec1e794e50d8aefb2",
+      "level": 3,
+      "signedBy": [
+        "example-clinician"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "health/procedure",
+      "digest": "eebd97c583e8c203b1dce37fa12dd556196c192e3ef924be2c54a4d17c9e3c7a",
       "level": 3,
       "signedBy": [
         "example-clinician"
@@ -49,10 +79,40 @@
     },
     {
       "kind": "health/observation",
-      "digest": "dc862160eec25e2da6e48b3b2ce66e69281c8dde26434d3ffbb948118253b4cd",
+      "digest": "da34da64bf15df98a26b115af9bdc84227fda181d325cac21c24d4c1bede50e7",
       "level": 3,
       "signedBy": [
-        "example-clinlab"
+        "example-clinical-lab"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "health/encounter",
+      "digest": "4a8407fe4bd13cfa741f16f9ca5ebe60b7c582e27ad1ad83cf9b5007648e3500",
+      "level": 3,
+      "signedBy": [
+        "example-clinician"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "health/care_plan",
+      "digest": "43f8c0bcd4b2c48dde62d0e917509fb5881f0cedb3a8a87f872057ea416e140f",
+      "level": 3,
+      "signedBy": [
+        "example-clinician"
+      ],
+      "isDisputed": false,
+      "isRetracted": false
+    },
+    {
+      "kind": "health/directive",
+      "digest": "69470c2d01e51561bb24ab560c7142616a8c3df49b2db01c99202b5a7a2183b6",
+      "level": 3,
+      "signedBy": [
+        "example-health-registry"
       ],
       "isDisputed": false,
       "isRetracted": false
